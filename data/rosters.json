@@ -10,7 +10,7 @@
       "avatar": "https://sleepercdn.com/avatars/thumbs/e7af4deab0289b4f5505646424895246",
       "starters": [
         "7523",
-        "12495",
+        "7611",
         "12527",
         "8146",
         "7564",
@@ -37,7 +37,7 @@
           "pos": "TE",
           "team": "LV",
           "age": 23,
-          "injury": "Questionable",
+          "injury": "Out",
           "starter": false,
           "season_pts": 149.8
         },
@@ -47,8 +47,8 @@
           "pos": "RB",
           "team": "MIA",
           "age": 22,
-          "injury": null,
-          "starter": true,
+          "injury": "Questionable",
+          "starter": false,
           "season_pts": 88.6
         },
         {
@@ -128,7 +128,7 @@
           "team": "NE",
           "age": 28,
           "injury": null,
-          "starter": false,
+          "starter": true,
           "season_pts": 115.2
         },
         {
@@ -249,7 +249,7 @@
           "pos": "WR",
           "team": "SF",
           "age": 33,
-          "injury": "Questionable",
+          "injury": null,
           "starter": true,
           "season_pts": 111.9
         },
@@ -329,7 +329,7 @@
           "pos": "RB",
           "team": "LAR",
           "age": 26,
-          "injury": null,
+          "injury": "Questionable",
           "starter": true,
           "season_pts": 164.3
         },
@@ -411,7 +411,7 @@
           "pos": "RB",
           "team": "NYG",
           "age": 24,
-          "injury": null,
+          "injury": "Questionable",
           "starter": true,
           "season_pts": 103.4
         },
@@ -713,7 +713,7 @@
           "pos": "RB",
           "team": "SEA",
           "age": 25,
-          "injury": null,
+          "injury": "Questionable",
           "starter": false,
           "season_pts": 24.9
         },
@@ -845,7 +845,7 @@
           "pos": "WR",
           "team": "SF",
           "age": 30,
-          "injury": null,
+          "injury": "Questionable",
           "starter": false,
           "season_pts": 94.0
         },
@@ -997,7 +997,7 @@
           "pos": "WR",
           "team": "CAR",
           "age": 23,
-          "injury": "Questionable",
+          "injury": null,
           "starter": true,
           "season_pts": 150.1
         },
@@ -1047,7 +1047,7 @@
           "pos": "WR",
           "team": "NE",
           "age": 29,
-          "injury": "Out",
+          "injury": "IR",
           "starter": false,
           "season_pts": 23.8
         },
@@ -1189,7 +1189,7 @@
           "pos": "QB",
           "team": "CIN",
           "age": 29,
-          "injury": null,
+          "injury": "Questionable",
           "starter": true,
           "season_pts": 252.2
         },
@@ -1293,7 +1293,7 @@
       "handle": "Pipemaster3000",
       "avatar": "https://sleepercdn.com/avatars/thumbs/f0edbf4278f53f9425db175073df6584",
       "starters": [
-        "8183",
+        "1373",
         "11584",
         "8138",
         "8137",
@@ -1346,11 +1346,21 @@
           "season_pts": 15.1
         },
         {
+          "id": "1373",
+          "name": "Geno Smith",
+          "pos": "QB",
+          "team": "NYJ",
+          "age": 36,
+          "injury": null,
+          "starter": true,
+          "season_pts": 0
+        },
+        {
           "id": "2449",
           "name": "Stefon Diggs",
           "pos": "WR",
           "team": "WAS",
-          "age": 32,
+          "age": 33,
           "injury": null,
           "starter": false,
           "season_pts": 119.1
@@ -1361,7 +1371,7 @@
           "pos": "WR",
           "team": "CIN",
           "age": 27,
-          "injury": "Questionable",
+          "injury": "Out",
           "starter": true,
           "season_pts": 183.7
         },
@@ -1431,8 +1441,8 @@
           "pos": "QB",
           "team": "SF",
           "age": 26,
-          "injury": "Questionable",
-          "starter": true,
+          "injury": "Out",
+          "starter": false,
           "season_pts": 204.06
         },
         {
@@ -1451,19 +1461,9 @@
           "pos": "TE",
           "team": "JAX",
           "age": 25,
-          "injury": null,
+          "injury": "Out",
           "starter": false,
           "season_pts": 34.6
-        },
-        {
-          "id": "9502",
-          "name": "Tank Dell",
-          "pos": "WR",
-          "team": "HOU",
-          "age": 27,
-          "injury": null,
-          "starter": false,
-          "season_pts": 10.8
         },
         {
           "id": "SF",

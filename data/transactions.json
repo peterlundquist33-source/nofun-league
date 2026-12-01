@@ -4,6 +4,21 @@
     {
       "week": 12,
       "type": "free_agent",
+      "created": 1795830140944,
+      "teams": [
+        "Noah Pieper"
+      ],
+      "adds": {
+        "1373": "Noah Pieper"
+      },
+      "drops": {
+        "9502": "Noah Pieper"
+      },
+      "faab": null
+    },
+    {
+      "week": 12,
+      "type": "free_agent",
       "created": 1795631729983,
       "teams": [
         "Dan Hataaja"

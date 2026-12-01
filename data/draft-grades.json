@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-27T22:24:12+00:00",
+  "generated": "2026-12-01T04:28:37+00:00",
   "seasons": [
     2026,
     2025,
@@ -11,8 +11,8 @@
     {
       "user_id": "1002735718667612160",
       "picks": 58,
-      "value": 1148.7,
-      "value_per_pick": 19.81,
+      "value": 1139.5,
+      "value_per_pick": 19.65,
       "hit_rate": 60,
       "best": {
         "season": 2025,
@@ -44,9 +44,9 @@
     {
       "user_id": "995562801747910656",
       "picks": 59,
-      "value": 647.9,
-      "value_per_pick": 10.98,
-      "hit_rate": 51,
+      "value": 676.0,
+      "value_per_pick": 11.46,
+      "hit_rate": 53,
       "best": {
         "season": 2024,
         "round": 12,
@@ -77,21 +77,21 @@
     {
       "user_id": "1002721050507005952",
       "picks": 59,
-      "value": 231.5,
-      "value_per_pick": 3.92,
+      "value": 280.5,
+      "value_per_pick": 4.75,
       "hit_rate": 53,
       "best": {
-        "season": 2024,
-        "round": 12,
-        "pick": 89,
+        "season": 2026,
+        "round": 9,
+        "pick": 71,
         "user_id": "1002721050507005952",
         "team": "Noah Pieper",
-        "player_id": "9488",
-        "name": "Jaxon Smith-Njigba",
-        "pos": "WR",
-        "pts": 229.3,
-        "round_median": 67.7,
-        "value": 161.6
+        "player_id": "7594",
+        "name": "Chuba Hubbard",
+        "pos": "RB",
+        "pts": 250.8,
+        "round_median": 72.7,
+        "value": 178.2
       },
       "worst": {
         "season": 2023,
@@ -110,9 +110,9 @@
     {
       "user_id": "998002547333902336",
       "picks": 59,
-      "value": 44.4,
-      "value_per_pick": 0.75,
-      "hit_rate": 56,
+      "value": 100.4,
+      "value_per_pick": 1.7,
+      "hit_rate": 54,
       "best": {
         "season": 2023,
         "round": 12,
@@ -143,8 +143,8 @@
     {
       "user_id": "1002383170941161472",
       "picks": 59,
-      "value": -153.0,
-      "value_per_pick": -2.59,
+      "value": -151.7,
+      "value_per_pick": -2.57,
       "hit_rate": 41,
       "best": {
         "season": 2024,
@@ -176,8 +176,8 @@
     {
       "user_id": "1002716154072240128",
       "picks": 58,
-      "value": -152.4,
-      "value_per_pick": -2.63,
+      "value": -178.8,
+      "value_per_pick": -3.08,
       "hit_rate": 47,
       "best": {
         "season": 2025,
@@ -209,8 +209,8 @@
     {
       "user_id": "1002764857709608960",
       "picks": 59,
-      "value": -250.3,
-      "value_per_pick": -4.24,
+      "value": -227.9,
+      "value_per_pick": -3.86,
       "hit_rate": 49,
       "best": {
         "season": 2023,
@@ -242,8 +242,8 @@
     {
       "user_id": "1002720184680955904",
       "picks": 61,
-      "value": -540.1,
-      "value_per_pick": -8.85,
+      "value": -536.6,
+      "value_per_pick": -8.8,
       "hit_rate": 39,
       "best": {
         "season": 2023,
@@ -351,6 +351,19 @@
       "pts": 266.9,
       "round_median": 80.2,
       "value": 186.6
+    },
+    {
+      "season": 2026,
+      "round": 9,
+      "pick": 71,
+      "user_id": "1002721050507005952",
+      "team": "Noah Pieper",
+      "player_id": "7594",
+      "name": "Chuba Hubbard",
+      "pos": "RB",
+      "pts": 250.8,
+      "round_median": 72.7,
+      "value": 178.2
     },
     {
       "season": 2024,
@@ -481,19 +494,6 @@
       "pts": 240.9,
       "round_median": 95.3,
       "value": 145.6
-    },
-    {
-      "season": 2026,
-      "round": 2,
-      "pick": 12,
-      "user_id": "1002735718667612160",
-      "team": "CJ Woda",
-      "player_id": "7588",
-      "name": "Javonte Williams",
-      "pos": "RB",
-      "pts": 224.7,
-      "round_median": 84.9,
-      "value": 139.8
     },
     {
       "season": 2025,
@@ -706,6 +706,32 @@
       "value": -134.6
     },
     {
+      "season": 2026,
+      "round": 13,
+      "pick": 103,
+      "user_id": "1002721050507005952",
+      "team": "Noah Pieper",
+      "player_id": "PHI",
+      "name": "Philadelphia Eagles",
+      "pos": "DEF",
+      "pts": 14.0,
+      "round_median": 147.5,
+      "value": -133.5
+    },
+    {
+      "season": 2026,
+      "round": 1,
+      "pick": 4,
+      "user_id": "998002547333902336",
+      "team": "Dillon Knaggs",
+      "player_id": "9226",
+      "name": "De'Von Achane",
+      "pos": "RB",
+      "pts": 24.6,
+      "round_median": 154.1,
+      "value": -129.5
+    },
+    {
       "season": 2023,
       "round": 10,
       "pick": 77,
@@ -734,15 +760,15 @@
     {
       "season": 2026,
       "round": 13,
-      "pick": 103,
-      "user_id": "1002721050507005952",
-      "team": "Noah Pieper",
-      "player_id": "PHI",
-      "name": "Philadelphia Eagles",
-      "pos": "DEF",
-      "pts": 14.0,
-      "round_median": 136.5,
-      "value": -122.5
+      "pick": 101,
+      "user_id": "1002735718667612160",
+      "team": "CJ Woda",
+      "player_id": "8408",
+      "name": "Jordan Mason",
+      "pos": "RB",
+      "pts": 26.9,
+      "round_median": 147.5,
+      "value": -120.6
     },
     {
       "season": 2025,
@@ -769,32 +795,6 @@
       "pts": 80.4,
       "round_median": 199.4,
       "value": -119.0
-    },
-    {
-      "season": 2025,
-      "round": 8,
-      "pick": 60,
-      "user_id": "1002383170941161472",
-      "team": "Brian Christensen",
-      "player_id": "12501",
-      "name": "Matthew Golden",
-      "pos": "WR",
-      "pts": 3.6,
-      "round_median": 122.4,
-      "value": -118.8
-    },
-    {
-      "season": 2026,
-      "round": 1,
-      "pick": 4,
-      "user_id": "998002547333902336",
-      "team": "Dillon Knaggs",
-      "player_id": "9226",
-      "name": "De'Von Achane",
-      "pos": "RB",
-      "pts": 24.6,
-      "round_median": 140.5,
-      "value": -115.9
     }
   ]
 }

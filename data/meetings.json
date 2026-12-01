@@ -642,12 +642,12 @@
       "playoff": false,
       "a": "1002383170941161472",
       "a_team": "Brian Christensen",
-      "a_pts": 70.76,
+      "a_pts": 137.46,
       "b": "1002764857709608960",
       "b_team": "Dan Hataaja",
-      "b_pts": 11.0,
-      "winner": "1002383170941161472",
-      "margin": 59.76
+      "b_pts": 163.54,
+      "winner": "1002764857709608960",
+      "margin": 26.08
     },
     {
       "season": 2026,
@@ -655,12 +655,12 @@
       "playoff": false,
       "a": "998002547333902336",
       "a_team": "Dillon Knaggs",
-      "a_pts": 0,
+      "a_pts": 138.32,
       "b": "1002716154072240128",
       "b_team": "Zach Johansen",
-      "b_pts": 78.4,
-      "winner": "1002716154072240128",
-      "margin": 78.4
+      "b_pts": 133.14,
+      "winner": "998002547333902336",
+      "margin": 5.18
     },
     {
       "season": 2026,
@@ -668,12 +668,12 @@
       "playoff": false,
       "a": "1002735718667612160",
       "a_team": "CJ Woda",
-      "a_pts": 88.84,
+      "a_pts": 130.04,
       "b": "1002721050507005952",
       "b_team": "Noah Pieper",
-      "b_pts": 74.2,
-      "winner": "1002735718667612160",
-      "margin": 14.64
+      "b_pts": 202.32,
+      "winner": "1002721050507005952",
+      "margin": 72.28
     },
     {
       "season": 2026,
@@ -681,12 +681,12 @@
       "playoff": false,
       "a": "1002720184680955904",
       "a_team": "Seth Halvorsen",
-      "a_pts": 117.14,
+      "a_pts": 185.34,
       "b": "995562801747910656",
       "b_team": "Timmy Thurston",
-      "b_pts": 16.5,
+      "b_pts": 108.44,
       "winner": "1002720184680955904",
-      "margin": 100.64
+      "margin": 76.9
     },
     {
       "season": 2025,
