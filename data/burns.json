@@ -1,38 +1,38 @@
 {
-  "generated": "2026-12-01T04:28:39+00:00",
+  "generated": "2026-12-02T12:01:00+00:00",
   "season": 2026,
-  "through_week": 11,
+  "through_week": 12,
   "disclaimer": "Every line is generated from this league's Sleeper stats. Fantasy football only.",
   "items": [
     {
       "tag": "cellar",
       "title": "Basement Dweller",
-      "line": "Zach Johansen sits 2-9 and is the only reason anyone else feels good about their season."
+      "line": "2-10. Zach Johansen has turned every Sunday into a formality for the opponent."
     },
     {
       "tag": "skid",
       "title": "Active Skid",
-      "line": "Zach Johansen has lost 3 straight. The streak is now the most consistent thing about this team."
+      "line": "Zach Johansen: 4-game skid and counting. The lineup changes, the result doesn't."
     },
     {
       "tag": "bench",
       "title": "Points Left On The Bench",
-      "line": "Timmy Thurston has stranded 326.94 points on the bench \u2014 29.72 a week of pure lineup malpractice."
+      "line": "368.74 points watched from the bench in Timmy Thurston's honor. Setting a lineup is part of the game."
     },
     {
       "tag": "lucky",
       "title": "Luckiest Team Alive",
-      "line": "Dan Hataaja should be 4.57 wins by all-play. Instead: 6-5. Enjoy it while the calendar allows."
+      "line": "Nobody has been handed more than Dan Hataaja \u2014 7-5 on 37-47 play."
     },
     {
       "tag": "unlucky",
       "title": "Robbed Weekly",
-      "line": "Zach Johansen: good enough to beat most of the league most weeks, and 2-9 anyway."
+      "line": "Zach Johansen would be 3.57 wins against an average slate. The bracket won't care."
     },
     {
       "tag": "floor",
       "title": "Lowest Score Of The Season",
-      "line": "90.0 points, Week 2, Brian Christensen. That's not a bad week, that's a forfeit with extra steps."
+      "line": "Week 2: Brian Christensen managed 90.0. The league average that week was 135.54."
     },
     {
       "tag": "blowout",
@@ -42,32 +42,27 @@
     {
       "tag": "pa",
       "title": "Punching Bag",
-      "line": "CJ Woda has absorbed 1596.78 points against \u2014 the most in the league, by a wide margin."
+      "line": "1799.1 points allowed. CJ Woda is the league's favorite week on the schedule."
     },
     {
       "tag": "coinflip",
       "title": "Can't Win Close",
-      "line": "3 losses by single digits for Zach Johansen. The margins are cruel and the lineup isn't helping."
+      "line": "Zach Johansen keeps it close and loses anyway: 0-3 in coin-flip games."
     },
     {
       "tag": "bust",
       "title": "Draft Day Regret",
-      "line": "De'Von Achane in round 1 was Dillon Knaggs's big swing. 24.6 points later, it's a cautionary tale."
+      "line": "Dillon Knaggs spent a round 1 pick on De'Von Achane and has 24.6 points to show for it."
     },
     {
       "tag": "gem",
       "title": "Actually A Good Pick",
-      "line": "Jahmyr Gibbs has 281.2 points after going in round 16 to Seth Halvorsen. Credit where it's due, and nowhere else."
-    },
-    {
-      "tag": "ceiling",
-      "title": "Best Roster, Worst Manager",
-      "line": "158.1 points available per week, 135.4 actually used. Dillon Knaggs is beating itself."
+      "line": "Jahmyr Gibbs has 329.4 points after going in round 16 to Seth Halvorsen. Credit where it's due, and nowhere else."
     },
     {
       "tag": "volatile",
       "title": "Pick A Lane",
-      "line": "202.46 one week, 90.0 another. Brian Christensen is a coin with a hole in it."
+      "line": "Seth Halvorsen's standard deviation is 31.45. That's not a team, that's a weather pattern."
     },
     {
       "tag": "lowwin",

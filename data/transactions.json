@@ -3,6 +3,92 @@
   "rows": [
     {
       "week": 12,
+      "type": "waiver",
+      "created": 1796133542656,
+      "teams": [
+        "CJ Woda"
+      ],
+      "adds": {
+        "12533": "CJ Woda"
+      },
+      "drops": {
+        "6803": "CJ Woda"
+      },
+      "faab": null
+    },
+    {
+      "week": 12,
+      "type": "waiver",
+      "created": 1796124595187,
+      "teams": [
+        "Dillon Knaggs"
+      ],
+      "adds": {
+        "8408": "Dillon Knaggs"
+      },
+      "drops": {
+        "5022": "Dillon Knaggs"
+      },
+      "faab": null
+    },
+    {
+      "week": 12,
+      "type": "waiver",
+      "created": 1796124539181,
+      "teams": [
+        "Dillon Knaggs"
+      ],
+      "adds": {
+        "7526": "Dillon Knaggs"
+      },
+      "drops": {
+        "8110": "Dillon Knaggs"
+      },
+      "faab": null
+    },
+    {
+      "week": 12,
+      "type": "waiver",
+      "created": 1796124463522,
+      "teams": [
+        "Dillon Knaggs"
+      ],
+      "adds": {
+        "BUF": "Dillon Knaggs"
+      },
+      "drops": {
+        "NYJ": "Dillon Knaggs"
+      },
+      "faab": null
+    },
+    {
+      "week": 12,
+      "type": "waiver",
+      "created": 1796081341512,
+      "teams": [
+        "Zach Johansen"
+      ],
+      "adds": {
+        "11655": "Zach Johansen"
+      },
+      "drops": {},
+      "faab": null
+    },
+    {
+      "week": 12,
+      "type": "waiver",
+      "created": 1796052391168,
+      "teams": [
+        "Zach Johansen"
+      ],
+      "adds": {
+        "10219": "Zach Johansen"
+      },
+      "drops": {},
+      "faab": null
+    },
+    {
+      "week": 12,
       "type": "free_agent",
       "created": 1795830140944,
       "teams": [
