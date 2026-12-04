@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T12:01:00+00:00",
+  "generated": "2026-12-04T21:42:57+00:00",
   "season": 2026,
   "through_week": 12,
   "allplay": [
@@ -500,12 +500,12 @@
       "margin": 4.94
     },
     "low_win": {
-      "week": 2,
-      "winner": "Timmy Thurston",
-      "loser": "Brian Christensen",
-      "win_pts": 109.28,
-      "lose_pts": 90.0,
-      "margin": 19.28
+      "week": 13,
+      "winner": "Brian Christensen",
+      "loser": "Dillon Knaggs",
+      "win_pts": 15.7,
+      "lose_pts": 0,
+      "margin": 15.7
     }
   },
   "weekly_board": [

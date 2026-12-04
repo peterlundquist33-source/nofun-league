@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T12:00:57+00:00",
+  "generated": "2026-12-04T21:42:54+00:00",
   "seasons": [
     2026,
     2025,
@@ -11,8 +11,8 @@
     {
       "user_id": "1002735718667612160",
       "picks": 58,
-      "value": 1139.5,
-      "value_per_pick": 19.65,
+      "value": 1131.0,
+      "value_per_pick": 19.5,
       "hit_rate": 60,
       "best": {
         "season": 2025,
@@ -44,8 +44,8 @@
     {
       "user_id": "995562801747910656",
       "picks": 59,
-      "value": 676.0,
-      "value_per_pick": 11.46,
+      "value": 671.5,
+      "value_per_pick": 11.38,
       "hit_rate": 53,
       "best": {
         "season": 2024,
@@ -77,8 +77,8 @@
     {
       "user_id": "1002721050507005952",
       "picks": 59,
-      "value": 280.5,
-      "value_per_pick": 4.75,
+      "value": 272.0,
+      "value_per_pick": 4.61,
       "hit_rate": 53,
       "best": {
         "season": 2026,
@@ -110,8 +110,8 @@
     {
       "user_id": "998002547333902336",
       "picks": 59,
-      "value": 100.4,
-      "value_per_pick": 1.7,
+      "value": 91.9,
+      "value_per_pick": 1.56,
       "hit_rate": 54,
       "best": {
         "season": 2023,
@@ -143,8 +143,8 @@
     {
       "user_id": "1002383170941161472",
       "picks": 59,
-      "value": -151.7,
-      "value_per_pick": -2.57,
+      "value": -144.6,
+      "value_per_pick": -2.45,
       "hit_rate": 41,
       "best": {
         "season": 2024,
@@ -176,8 +176,8 @@
     {
       "user_id": "1002716154072240128",
       "picks": 58,
-      "value": -178.8,
-      "value_per_pick": -3.08,
+      "value": -168.0,
+      "value_per_pick": -2.9,
       "hit_rate": 47,
       "best": {
         "season": 2025,
@@ -209,8 +209,8 @@
     {
       "user_id": "1002764857709608960",
       "picks": 59,
-      "value": -227.9,
-      "value_per_pick": -3.86,
+      "value": -236.4,
+      "value_per_pick": -4.01,
       "hit_rate": 49,
       "best": {
         "season": 2023,
@@ -242,8 +242,8 @@
     {
       "user_id": "1002720184680955904",
       "picks": 61,
-      "value": -536.6,
-      "value_per_pick": -8.8,
+      "value": -545.1,
+      "value_per_pick": -8.94,
       "hit_rate": 39,
       "best": {
         "season": 2023,

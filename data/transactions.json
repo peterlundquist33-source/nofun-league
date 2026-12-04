@@ -2,6 +2,127 @@
   "season": 2026,
   "rows": [
     {
+      "week": 13,
+      "type": "free_agent",
+      "created": 1796343049939,
+      "teams": [
+        "Noah Pieper"
+      ],
+      "adds": {
+        "1433": "Noah Pieper"
+      },
+      "drops": {
+        "1373": "Noah Pieper"
+      },
+      "faab": null
+    },
+    {
+      "week": 13,
+      "type": "free_agent",
+      "created": 1796240040552,
+      "teams": [
+        "Seth Halvorsen"
+      ],
+      "adds": {},
+      "drops": {
+        "12491": "Seth Halvorsen"
+      },
+      "faab": null
+    },
+    {
+      "week": 13,
+      "type": "free_agent",
+      "created": 1796237850064,
+      "teams": [
+        "Zach Johansen"
+      ],
+      "adds": {
+        "13968": "Zach Johansen"
+      },
+      "drops": {},
+      "faab": null
+    },
+    {
+      "week": 13,
+      "type": "free_agent",
+      "created": 1796237824261,
+      "teams": [
+        "Zach Johansen"
+      ],
+      "adds": {},
+      "drops": {
+        "6650": "Zach Johansen"
+      },
+      "faab": null
+    },
+    {
+      "week": 13,
+      "type": "free_agent",
+      "created": 1796237778450,
+      "teams": [
+        "Zach Johansen"
+      ],
+      "adds": {},
+      "drops": {
+        "11655": "Zach Johansen"
+      },
+      "faab": null
+    },
+    {
+      "week": 13,
+      "type": "free_agent",
+      "created": 1796237759461,
+      "teams": [
+        "Zach Johansen"
+      ],
+      "adds": {},
+      "drops": {
+        "SEA": "Zach Johansen"
+      },
+      "faab": null
+    },
+    {
+      "week": 13,
+      "type": "free_agent",
+      "created": 1796237737838,
+      "teams": [
+        "Zach Johansen"
+      ],
+      "adds": {
+        "TB": "Zach Johansen"
+      },
+      "drops": {},
+      "faab": null
+    },
+    {
+      "week": 13,
+      "type": "free_agent",
+      "created": 1796237717837,
+      "teams": [
+        "Zach Johansen"
+      ],
+      "adds": {},
+      "drops": {
+        "JAX": "Zach Johansen"
+      },
+      "faab": null
+    },
+    {
+      "week": 13,
+      "type": "free_agent",
+      "created": 1796219277199,
+      "teams": [
+        "Brian Christensen"
+      ],
+      "adds": {
+        "GB": "Brian Christensen"
+      },
+      "drops": {
+        "NE": "Brian Christensen"
+      },
+      "faab": null
+    },
+    {
       "week": 12,
       "type": "waiver",
       "created": 1796133542656,
