@@ -9,7 +9,7 @@
       "handle": "BigStickin032",
       "avatar": "https://sleepercdn.com/avatars/thumbs/e7af4deab0289b4f5505646424895246",
       "starters": [
-        "7523",
+        "11566",
         "7611",
         "5967",
         "8112",
@@ -27,8 +27,8 @@
           "pos": "QB",
           "team": "WAS",
           "age": 25,
-          "injury": null,
-          "starter": false,
+          "injury": "Out",
+          "starter": true,
           "season_pts": 160.12
         },
         {
@@ -47,7 +47,7 @@
           "pos": "RB",
           "team": "MIA",
           "age": 22,
-          "injury": null,
+          "injury": "Questionable",
           "starter": true,
           "season_pts": 106.9
         },
@@ -98,7 +98,7 @@
           "team": "JAX",
           "age": 27,
           "injury": null,
-          "starter": true,
+          "starter": false,
           "season_pts": 203.12
         },
         {
@@ -137,7 +137,7 @@
           "pos": "WR",
           "team": "ATL",
           "age": 25,
-          "injury": null,
+          "injury": "Questionable",
           "starter": true,
           "season_pts": 155.3
         },
@@ -249,7 +249,7 @@
           "pos": "WR",
           "team": "SF",
           "age": 33,
-          "injury": "Questionable",
+          "injury": null,
           "starter": true,
           "season_pts": 117.8
         },
@@ -319,7 +319,7 @@
           "pos": "WR",
           "team": "DET",
           "age": 25,
-          "injury": null,
+          "injury": "Questionable",
           "starter": true,
           "season_pts": 148.0
         },
@@ -329,7 +329,7 @@
           "pos": "RB",
           "team": "LAR",
           "age": 26,
-          "injury": null,
+          "injury": "Questionable",
           "starter": true,
           "season_pts": 180.8
         },
@@ -373,7 +373,7 @@
       "handle": "Zjohansen0",
       "avatar": "https://sleepercdn.com/uploads/26944055d5c38a49ce5e76f745907734.jpg",
       "starters": [
-        "9758",
+        "3163",
         "12507",
         "11586",
         "8167",
@@ -436,16 +436,6 @@
           "season_pts": 115.9
         },
         {
-          "id": "13281",
-          "name": "Jordyn Tyson",
-          "pos": "WR",
-          "team": "NO",
-          "age": 22,
-          "injury": null,
-          "starter": false,
-          "season_pts": 8.8
-        },
-        {
           "id": "13968",
           "name": "Drew Stevens",
           "pos": "K",
@@ -472,7 +462,7 @@
           "team": "DET",
           "age": 32,
           "injury": null,
-          "starter": false,
+          "starter": true,
           "season_pts": 157.74
         },
         {
@@ -501,7 +491,7 @@
           "pos": "WR",
           "team": "GB",
           "age": 27,
-          "injury": "Questionable",
+          "injury": null,
           "starter": true,
           "season_pts": 200.1
         },
@@ -522,7 +512,7 @@
           "team": "HOU",
           "age": 25,
           "injury": null,
-          "starter": true,
+          "starter": false,
           "season_pts": 81.96
         },
         {
@@ -551,7 +541,7 @@
         "6786",
         "8144",
         "8130",
-        "12517",
+        "9753",
         "7543",
         "11786",
         "KC"
@@ -563,7 +553,7 @@
           "pos": "QB",
           "team": "CHI",
           "age": 25,
-          "injury": null,
+          "injury": "Questionable",
           "starter": false,
           "season_pts": 149.98
         },
@@ -594,7 +584,7 @@
           "team": "CHI",
           "age": 22,
           "injury": "Out",
-          "starter": true,
+          "starter": false,
           "season_pts": 94.7
         },
         {
@@ -633,7 +623,7 @@
           "pos": "RB",
           "team": "HOU",
           "age": 29,
-          "injury": "Questionable",
+          "injury": null,
           "starter": false,
           "season_pts": 67.8
         },
@@ -693,7 +683,7 @@
           "pos": "RB",
           "team": "DET",
           "age": 24,
-          "injury": null,
+          "injury": "Questionable",
           "starter": true,
           "season_pts": 329.4
         },
@@ -704,7 +694,7 @@
           "team": "SEA",
           "age": 25,
           "injury": null,
-          "starter": false,
+          "starter": true,
           "season_pts": 34.9
         },
         {
@@ -785,7 +775,7 @@
           "pos": "WR",
           "team": "TEN",
           "age": 21,
-          "injury": "Questionable",
+          "injury": null,
           "starter": true,
           "season_pts": 113.2
         },
@@ -977,7 +967,7 @@
           "pos": "RB",
           "team": "CLE",
           "age": 23,
-          "injury": null,
+          "injury": "Questionable",
           "starter": true,
           "season_pts": 116.8
         },
@@ -1027,7 +1017,7 @@
           "pos": "RB",
           "team": "GB",
           "age": 28,
-          "injury": "Questionable",
+          "injury": null,
           "starter": true,
           "season_pts": 43.8
         },
@@ -1102,13 +1092,13 @@
       "avatar": "https://sleepercdn.com/avatars/thumbs/4f4090e5e9c3941414db40a871e3e909",
       "starters": [
         "6770",
-        "6813",
+        "8132",
         "9224",
         "7569",
         "11632",
         "8131",
         "4983",
-        "12490",
+        "12514",
         "11792",
         "LAR"
       ],
@@ -1119,7 +1109,7 @@
           "pos": "WR",
           "team": "NYG",
           "age": 23,
-          "injury": "Questionable",
+          "injury": null,
           "starter": true,
           "season_pts": 167.4
         },
@@ -1140,7 +1130,7 @@
           "team": "JAX",
           "age": 23,
           "injury": "Out",
-          "starter": true,
+          "starter": false,
           "season_pts": 155.8
         },
         {
@@ -1150,7 +1140,7 @@
           "team": "TB",
           "age": 24,
           "injury": null,
-          "starter": false,
+          "starter": true,
           "season_pts": 102.2
         },
         {
@@ -1179,7 +1169,7 @@
           "pos": "QB",
           "team": "CIN",
           "age": 29,
-          "injury": "Questionable",
+          "injury": null,
           "starter": true,
           "season_pts": 271.34
         },
@@ -1200,7 +1190,7 @@
           "team": "IND",
           "age": 27,
           "injury": null,
-          "starter": true,
+          "starter": false,
           "season_pts": 205.5
         },
         {
@@ -1230,7 +1220,7 @@
           "team": "ARI",
           "age": 26,
           "injury": null,
-          "starter": false,
+          "starter": true,
           "season_pts": 89.6
         },
         {
@@ -1287,10 +1277,10 @@
         "8151",
         "8138",
         "8137",
-        "6801",
+        "7525",
         "12506",
         "7594",
-        "7525",
+        "11584",
         "1433",
         "SF"
       ],
@@ -1302,7 +1292,7 @@
           "team": "TB",
           "age": 24,
           "injury": null,
-          "starter": false,
+          "starter": true,
           "season_pts": 207.8
         },
         {
@@ -1321,7 +1311,7 @@
           "pos": "TE",
           "team": "CLE",
           "age": 22,
-          "injury": "Questionable",
+          "injury": null,
           "starter": true,
           "season_pts": 129.3
         },
@@ -1361,8 +1351,8 @@
           "pos": "WR",
           "team": "CIN",
           "age": 27,
-          "injury": "Questionable",
-          "starter": true,
+          "injury": "Out",
+          "starter": false,
           "season_pts": 183.7
         },
         {
@@ -1371,7 +1361,7 @@
           "pos": "WR",
           "team": "PHI",
           "age": 28,
-          "injury": "Questionable",
+          "injury": null,
           "starter": true,
           "season_pts": 121.1
         },
@@ -1384,16 +1374,6 @@
           "injury": null,
           "starter": true,
           "season_pts": 250.8
-        },
-        {
-          "id": "8121",
-          "name": "Romeo Doubs",
-          "pos": "WR",
-          "team": "NE",
-          "age": 26,
-          "injury": "IR",
-          "starter": false,
-          "season_pts": 58.1
         },
         {
           "id": "8137",

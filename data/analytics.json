@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T21:42:57+00:00",
+  "generated": "2026-12-08T03:22:31+00:00",
   "season": 2026,
   "through_week": 12,
   "allplay": [
@@ -366,17 +366,17 @@
       "losses": 0
     },
     {
+      "team": "Brian Christensen",
+      "wins": 2,
+      "losses": 1
+    },
+    {
       "team": "Noah Pieper",
       "wins": 2,
       "losses": 3
     },
     {
       "team": "Seth Halvorsen",
-      "wins": 1,
-      "losses": 1
-    },
-    {
-      "team": "Brian Christensen",
       "wins": 1,
       "losses": 1
     },
@@ -388,7 +388,7 @@
     {
       "team": "Dillon Knaggs",
       "wins": 1,
-      "losses": 3
+      "losses": 4
     },
     {
       "team": "Zach Johansen",
@@ -440,6 +440,14 @@
   ],
   "nailbiters": [
     {
+      "week": 13,
+      "winner": "Brian Christensen",
+      "loser": "Dillon Knaggs",
+      "win_pts": 107.9,
+      "lose_pts": 107.0,
+      "margin": 0.9
+    },
+    {
       "week": 6,
       "winner": "Timmy Thurston",
       "loser": "Noah Pieper",
@@ -470,14 +478,6 @@
       "win_pts": 167.92,
       "lose_pts": 163.22,
       "margin": 4.7
-    },
-    {
-      "week": 5,
-      "winner": "Seth Halvorsen",
-      "loser": "Timmy Thurston",
-      "win_pts": 132.34,
-      "lose_pts": 127.6,
-      "margin": 4.74
     }
   ],
   "records": {
@@ -503,9 +503,9 @@
       "week": 13,
       "winner": "Brian Christensen",
       "loser": "Dillon Knaggs",
-      "win_pts": 15.7,
-      "lose_pts": 0,
-      "margin": 15.7
+      "win_pts": 107.9,
+      "lose_pts": 107.0,
+      "margin": 0.9
     }
   },
   "weekly_board": [

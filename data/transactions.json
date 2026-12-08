@@ -4,6 +4,32 @@
     {
       "week": 13,
       "type": "free_agent",
+      "created": 1796607480590,
+      "teams": [
+        "Zach Johansen"
+      ],
+      "adds": {},
+      "drops": {
+        "13281": "Zach Johansen"
+      },
+      "faab": null
+    },
+    {
+      "week": 13,
+      "type": "free_agent",
+      "created": 1796524502598,
+      "teams": [
+        "Noah Pieper"
+      ],
+      "adds": {},
+      "drops": {
+        "8121": "Noah Pieper"
+      },
+      "faab": null
+    },
+    {
+      "week": 13,
+      "type": "free_agent",
       "created": 1796343049939,
       "teams": [
         "Noah Pieper"
