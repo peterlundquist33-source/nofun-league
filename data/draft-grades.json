@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T03:22:28+00:00",
+  "generated": "2026-12-09T00:24:12+00:00",
   "seasons": [
     2026,
     2025,
@@ -11,8 +11,8 @@
     {
       "user_id": "1002735718667612160",
       "picks": 58,
-      "value": 1139.4,
-      "value_per_pick": 19.64,
+      "value": 1143.1,
+      "value_per_pick": 19.71,
       "hit_rate": 62,
       "best": {
         "season": 2025,
@@ -242,8 +242,8 @@
     {
       "user_id": "1002720184680955904",
       "picks": 61,
-      "value": -568.7,
-      "value_per_pick": -9.32,
+      "value": -570.9,
+      "value_per_pick": -9.36,
       "hit_rate": 39,
       "best": {
         "season": 2023,
@@ -496,6 +496,19 @@
       "value": 145.6
     },
     {
+      "season": 2026,
+      "round": 2,
+      "pick": 12,
+      "user_id": "1002735718667612160",
+      "team": "CJ Woda",
+      "player_id": "7588",
+      "name": "Javonte Williams",
+      "pos": "RB",
+      "pts": 232.3,
+      "round_median": 92.5,
+      "value": 139.8
+    },
+    {
       "season": 2025,
       "round": 8,
       "pick": 57,
@@ -520,19 +533,6 @@
       "pts": 285.7,
       "round_median": 148.6,
       "value": 137.1
-    },
-    {
-      "season": 2024,
-      "round": 1,
-      "pick": 3,
-      "user_id": "998002547333902336",
-      "team": "Dillon Knaggs",
-      "player_id": "7564",
-      "name": "Ja'Marr Chase",
-      "pos": "WR",
-      "pts": 403.0,
-      "round_median": 266.5,
-      "value": 136.5
     }
   ],
   "busts": [

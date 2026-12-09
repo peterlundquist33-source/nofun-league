@@ -4,6 +4,19 @@
     {
       "week": 13,
       "type": "free_agent",
+      "created": 1796749370110,
+      "teams": [
+        "Zach Johansen"
+      ],
+      "adds": {},
+      "drops": {
+        "10219": "Zach Johansen"
+      },
+      "faab": null
+    },
+    {
+      "week": 13,
+      "type": "free_agent",
       "created": 1796607480590,
       "teams": [
         "Zach Johansen"

@@ -879,7 +879,7 @@
           "a": {
             "roster_id": 5,
             "team": "CJ Woda",
-            "points": 125.18
+            "points": 128.88
           },
           "b": {
             "roster_id": 6,
@@ -887,7 +887,7 @@
             "points": 156.68
           },
           "played": true,
-          "margin": 31.5,
+          "margin": 27.8,
           "winner": "Dan Hataaja"
         },
         {
@@ -900,10 +900,10 @@
           "b": {
             "roster_id": 4,
             "team": "Seth Halvorsen",
-            "points": 134.62
+            "points": 133.72
           },
           "played": true,
-          "margin": 14.6,
+          "margin": 13.7,
           "winner": "Seth Halvorsen"
         },
         {
@@ -916,10 +916,10 @@
           "b": {
             "roster_id": 8,
             "team": "Noah Pieper",
-            "points": 135.32
+            "points": 139.02
           },
           "played": true,
-          "margin": 29.88,
+          "margin": 33.58,
           "winner": "Noah Pieper"
         }
       ],
