@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T00:24:12+00:00",
+  "generated": "2026-12-12T06:49:39+00:00",
   "seasons": [
     2026,
     2025,
@@ -44,8 +44,8 @@
     {
       "user_id": "995562801747910656",
       "picks": 59,
-      "value": 666.8,
-      "value_per_pick": 11.3,
+      "value": 671.8,
+      "value_per_pick": 11.39,
       "hit_rate": 51,
       "best": {
         "season": 2024,
@@ -77,8 +77,8 @@
     {
       "user_id": "1002721050507005952",
       "picks": 59,
-      "value": 299.3,
-      "value_per_pick": 5.07,
+      "value": 288.2,
+      "value_per_pick": 4.88,
       "hit_rate": 53,
       "best": {
         "season": 2026,
@@ -103,15 +103,15 @@
         "name": "Philadelphia Eagles",
         "pos": "DEF",
         "pts": 14.0,
-        "round_median": 159.8,
-        "value": -145.8
+        "round_median": 166.3,
+        "value": -152.3
       }
     },
     {
       "user_id": "998002547333902336",
       "picks": 59,
-      "value": 69.5,
-      "value_per_pick": 1.18,
+      "value": 65.9,
+      "value_per_pick": 1.12,
       "hit_rate": 54,
       "best": {
         "season": 2023,
@@ -143,8 +143,8 @@
     {
       "user_id": "1002383170941161472",
       "picks": 59,
-      "value": -171.5,
-      "value_per_pick": -2.91,
+      "value": -182.7,
+      "value_per_pick": -3.1,
       "hit_rate": 39,
       "best": {
         "season": 2024,
@@ -176,8 +176,8 @@
     {
       "user_id": "1002764857709608960",
       "picks": 59,
-      "value": -202.4,
-      "value_per_pick": -3.43,
+      "value": -185.2,
+      "value_per_pick": -3.14,
       "hit_rate": 51,
       "best": {
         "season": 2023,
@@ -209,8 +209,8 @@
     {
       "user_id": "1002716154072240128",
       "picks": 58,
-      "value": -230.4,
-      "value_per_pick": -3.97,
+      "value": -241.5,
+      "value_per_pick": -4.16,
       "hit_rate": 47,
       "best": {
         "season": 2025,
@@ -242,8 +242,8 @@
     {
       "user_id": "1002720184680955904",
       "picks": 61,
-      "value": -570.9,
-      "value_per_pick": -9.36,
+      "value": -582.0,
+      "value_per_pick": -9.54,
       "hit_rate": 39,
       "best": {
         "season": 2023,
@@ -676,8 +676,8 @@
       "name": "De'Von Achane",
       "pos": "RB",
       "pts": 24.6,
-      "round_median": 176.8,
-      "value": -152.2
+      "round_median": 177.7,
+      "value": -153.1
     },
     {
       "season": 2026,
@@ -689,8 +689,8 @@
       "name": "Philadelphia Eagles",
       "pos": "DEF",
       "pts": 14.0,
-      "round_median": 159.8,
-      "value": -145.8
+      "round_median": 166.3,
+      "value": -152.3
     },
     {
       "season": 2023,
@@ -758,19 +758,6 @@
       "value": -123.4
     },
     {
-      "season": 2026,
-      "round": 13,
-      "pick": 101,
-      "user_id": "1002735718667612160",
-      "team": "CJ Woda",
-      "player_id": "8408",
-      "name": "Jordan Mason",
-      "pos": "RB",
-      "pts": 38.4,
-      "round_median": 159.8,
-      "value": -121.4
-    },
-    {
       "season": 2025,
       "round": 9,
       "pick": 67,
@@ -795,6 +782,19 @@
       "pts": 80.4,
       "round_median": 199.4,
       "value": -119.0
+    },
+    {
+      "season": 2025,
+      "round": 8,
+      "pick": 60,
+      "user_id": "1002383170941161472",
+      "team": "Brian Christensen",
+      "player_id": "12501",
+      "name": "Matthew Golden",
+      "pos": "WR",
+      "pts": 3.6,
+      "round_median": 122.4,
+      "value": -118.8
     }
   ]
 }

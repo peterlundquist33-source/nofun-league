@@ -2,6 +2,159 @@
   "season": 2026,
   "rows": [
     {
+      "week": 14,
+      "type": "free_agent",
+      "created": 1796904185089,
+      "teams": [
+        "Dillon Knaggs"
+      ],
+      "adds": {
+        "DET": "Dillon Knaggs"
+      },
+      "drops": {
+        "BUF": "Dillon Knaggs"
+      },
+      "faab": null
+    },
+    {
+      "week": 14,
+      "type": "free_agent",
+      "created": 1796861415648,
+      "teams": [
+        "Seth Halvorsen"
+      ],
+      "adds": {
+        "11729": "Seth Halvorsen"
+      },
+      "drops": {
+        "12492": "Seth Halvorsen"
+      },
+      "faab": null
+    },
+    {
+      "week": 14,
+      "type": "free_agent",
+      "created": 1796861318343,
+      "teams": [
+        "Seth Halvorsen"
+      ],
+      "adds": {
+        "2505": "Seth Halvorsen"
+      },
+      "drops": {
+        "7002": "Seth Halvorsen"
+      },
+      "faab": null
+    },
+    {
+      "week": 14,
+      "type": "free_agent",
+      "created": 1796861204202,
+      "teams": [
+        "Seth Halvorsen"
+      ],
+      "adds": {
+        "12492": "Seth Halvorsen"
+      },
+      "drops": {},
+      "faab": null
+    },
+    {
+      "week": 14,
+      "type": "free_agent",
+      "created": 1796861192915,
+      "teams": [
+        "Seth Halvorsen"
+      ],
+      "adds": {
+        "12489": "Seth Halvorsen"
+      },
+      "drops": {},
+      "faab": null
+    },
+    {
+      "week": 14,
+      "type": "free_agent",
+      "created": 1796861160180,
+      "teams": [
+        "Seth Halvorsen"
+      ],
+      "adds": {},
+      "drops": {
+        "5892": "Seth Halvorsen"
+      },
+      "faab": null
+    },
+    {
+      "week": 14,
+      "type": "free_agent",
+      "created": 1796823468527,
+      "teams": [
+        "Zach Johansen"
+      ],
+      "adds": {},
+      "drops": {
+        "TB": "Zach Johansen"
+      },
+      "faab": null
+    },
+    {
+      "week": 14,
+      "type": "free_agent",
+      "created": 1796822595739,
+      "teams": [
+        "CJ Woda"
+      ],
+      "adds": {
+        "2747": "CJ Woda"
+      },
+      "drops": {
+        "8210": "CJ Woda"
+      },
+      "faab": null
+    },
+    {
+      "week": 14,
+      "type": "free_agent",
+      "created": 1796818076207,
+      "teams": [
+        "Brian Christensen"
+      ],
+      "adds": {
+        "JAX": "Brian Christensen"
+      },
+      "drops": {
+        "GB": "Brian Christensen"
+      },
+      "faab": null
+    },
+    {
+      "week": 13,
+      "type": "waiver",
+      "created": 1796749388467,
+      "teams": [
+        "Zach Johansen"
+      ],
+      "adds": {
+        "SEA": "Zach Johansen"
+      },
+      "drops": {},
+      "faab": null
+    },
+    {
+      "week": 13,
+      "type": "waiver",
+      "created": 1796749386046,
+      "teams": [
+        "Zach Johansen"
+      ],
+      "adds": {
+        "CHI": "Zach Johansen"
+      },
+      "drops": {},
+      "faab": null
+    },
+    {
       "week": 13,
       "type": "free_agent",
       "created": 1796749370110,

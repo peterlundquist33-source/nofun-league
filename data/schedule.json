@@ -927,55 +927,55 @@
     },
     {
       "week": 14,
-      "played": false,
+      "played": true,
       "games": [
         {
           "matchup_id": 1,
           "a": {
             "roster_id": 2,
             "team": "Brian Christensen",
-            "points": 0
+            "points": 9.7
           },
           "b": {
             "roster_id": 5,
             "team": "CJ Woda",
             "points": 0
           },
-          "played": false,
-          "margin": null,
-          "winner": null
+          "played": true,
+          "margin": 9.7,
+          "winner": "Brian Christensen"
         },
         {
           "matchup_id": 2,
           "a": {
             "roster_id": 1,
             "team": "Dillon Knaggs",
-            "points": 0
+            "points": 7.5
           },
           "b": {
             "roster_id": 4,
             "team": "Seth Halvorsen",
             "points": 0
           },
-          "played": false,
-          "margin": null,
-          "winner": null
+          "played": true,
+          "margin": 7.5,
+          "winner": "Dillon Knaggs"
         },
         {
           "matchup_id": 3,
           "a": {
             "roster_id": 6,
             "team": "Dan Hataaja",
-            "points": 0
+            "points": 42.64
           },
           "b": {
             "roster_id": 7,
             "team": "Timmy Thurston",
-            "points": 0
+            "points": 6.0
           },
-          "played": false,
-          "margin": null,
-          "winner": null
+          "played": true,
+          "margin": 36.64,
+          "winner": "Dan Hataaja"
         },
         {
           "matchup_id": 4,
@@ -990,7 +990,7 @@
             "points": 0
           },
           "played": false,
-          "margin": null,
+          "margin": 0,
           "winner": null
         }
       ],
