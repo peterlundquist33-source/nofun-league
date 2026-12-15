@@ -1,58 +1,58 @@
 {
-  "generated": "2026-12-12T06:49:43+00:00",
+  "generated": "2026-12-15T11:12:25+00:00",
   "season": 2026,
-  "through_week": 13,
+  "through_week": 14,
   "disclaimer": "Every line is generated from this league's Sleeper stats. Fantasy football only.",
   "items": [
     {
       "tag": "cellar",
       "title": "Basement Dweller",
-      "line": "2-11. Zach Johansen has turned every Sunday into a formality for the opponent."
+      "line": "Zach Johansen is 2-12. At some point that stops being bad luck and starts being a roster."
     },
     {
       "tag": "skid",
       "title": "Active Skid",
-      "line": "Zach Johansen has lost 5 straight. The streak is now the most consistent thing about this team."
+      "line": "6 losses in a row for Zach Johansen. Each one somehow a little more avoidable than the last."
     },
     {
       "tag": "bench",
       "title": "Points Left On The Bench",
-      "line": "Timmy Thurston has stranded 395.76 points on the bench \u2014 30.44 a week of pure lineup malpractice."
+      "line": "Timmy Thurston has stranded 424.96 points on the bench \u2014 30.35 a week of pure lineup malpractice."
     },
     {
       "tag": "lucky",
       "title": "Luckiest Team Alive",
-      "line": "Dan Hataaja should be 6.29 wins by all-play. Instead: 8-5. Enjoy it while the calendar allows."
+      "line": "Timmy Thurston is 6-8 but only 29-69 against the whole league. The schedule is doing the heavy lifting."
     },
     {
       "tag": "unlucky",
       "title": "Robbed Weekly",
-      "line": "Zach Johansen: good enough to beat most of the league most weeks, and 2-11 anyway."
+      "line": "Zach Johansen plays to an 33-65 all-play record and has 2-12 to show for it. Brutal schedule."
     },
     {
       "tag": "floor",
       "title": "Lowest Score Of The Season",
-      "line": "Week 2: Brian Christensen managed 90.0. The league average that week was 135.54."
+      "line": "90.0 points, Week 2, Brian Christensen. That's not a bad week, that's a forfeit with extra steps."
     },
     {
       "tag": "blowout",
       "title": "Worst Beating So Far",
-      "line": "Noah Pieper beat Brian Christensen by 88.34 in Week 10. 92.52 to 180.86 isn't a loss, it's a receipt."
+      "line": "Noah Pieper 180.86, Brian Christensen 92.52. A 88.34-point hug from Week 10."
     },
     {
       "tag": "pa",
       "title": "Punching Bag",
-      "line": "Everyone scores on CJ Woda. 1955.78 points against and counting."
+      "line": "CJ Woda has absorbed 2081.9 points against \u2014 the most in the league, by a wide margin."
     },
     {
       "tag": "coinflip",
       "title": "Can't Win Close",
-      "line": "4 losses by single digits for Dillon Knaggs. The margins are cruel and the lineup isn't helping."
+      "line": "Dillon Knaggs is 2-4 in games inside 10 points. Clutch is apparently optional."
     },
     {
       "tag": "bust",
       "title": "Draft Day Regret",
-      "line": "Dillon Knaggs spent a round 1 pick on De'Von Achane and has 24.6 points to show for it."
+      "line": "Round 1, overall pick 4: De'Von Achane. Dillon Knaggs is still waiting on delivery."
     },
     {
       "tag": "gem",
@@ -62,17 +62,17 @@
     {
       "tag": "volatile",
       "title": "Pick A Lane",
-      "line": "202.46 one week, 90.0 another. Brian Christensen is a coin with a hole in it."
+      "line": "Seth Halvorsen's standard deviation is 30.6. That's not a team, that's a weather pattern."
     },
     {
       "tag": "lowwin",
       "title": "Won With Nothing",
-      "line": "Week 14 gave us Dillon Knaggs 7.5 over Seth Halvorsen 0. Football was the real loser."
+      "line": "Week 13 gave us Brian Christensen 107.9 over Dillon Knaggs 107.0. Football was the real loser."
     },
     {
       "tag": "highloss",
       "title": "Scored Big, Lost Anyway",
-      "line": "Noah Pieper put up 168.46 in Week 5 and lost. That one stings for the rest of the season."
+      "line": "Week 5: 168.46 points from Noah Pieper, still a loss to CJ Woda. The schedule is undefeated."
     }
   ]
 }

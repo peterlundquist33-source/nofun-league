@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-12T06:49:39+00:00",
+  "generated": "2026-12-15T11:12:24+00:00",
   "seasons": [
     2026,
     2025,
     2024,
     2023
   ],
-  "total_games": 259,
+  "total_games": 260,
   "managers": [
     {
       "user_id": "1002383170941161472",
@@ -72,18 +72,18 @@
       "a_name": "Brian Christensen",
       "b_name": "CJ Woda",
       "games": 9,
-      "a_wins": 4,
-      "b_wins": 5,
+      "a_wins": 3,
+      "b_wins": 6,
       "ties": 0,
-      "a_ppg": 128.8,
-      "b_ppg": 123.0,
-      "streak_holder": "1002383170941161472",
-      "streak": 1,
+      "a_ppg": 141.7,
+      "b_ppg": 143.3,
+      "streak_holder": "1002735718667612160",
+      "streak": 2,
       "last": {
         "season": 2026,
         "week": 14,
-        "winner": "1002383170941161472",
-        "margin": 9.7
+        "winner": "1002735718667612160",
+        "margin": 56.52
       },
       "widest": {
         "season": 2023,
@@ -435,18 +435,18 @@
       "a_name": "Dan Hataaja",
       "b_name": "Timmy Thurston",
       "games": 8,
-      "a_wins": 5,
-      "b_wins": 3,
+      "a_wins": 4,
+      "b_wins": 4,
       "ties": 0,
-      "a_ppg": 120.0,
-      "b_ppg": 110.7,
-      "streak_holder": "1002764857709608960",
-      "streak": 2,
+      "a_ppg": 130.8,
+      "b_ppg": 126.7,
+      "streak_holder": "995562801747910656",
+      "streak": 1,
       "last": {
         "season": 2026,
         "week": 14,
-        "winner": "1002764857709608960",
-        "margin": 36.64
+        "winner": "995562801747910656",
+        "margin": 4.54
       },
       "widest": {
         "season": 2025,
@@ -669,15 +669,15 @@
       "a_wins": 6,
       "b_wins": 3,
       "ties": 0,
-      "a_ppg": 132.1,
-      "b_ppg": 117.0,
+      "a_ppg": 145.7,
+      "b_ppg": 130.7,
       "streak_holder": "998002547333902336",
       "streak": 1,
       "last": {
         "season": 2026,
         "week": 14,
         "winner": "998002547333902336",
-        "margin": 7.5
+        "margin": 8.42
       },
       "widest": {
         "season": 2023,
@@ -896,19 +896,19 @@
       "b": "1002721050507005952",
       "a_name": "Zach Johansen",
       "b_name": "Noah Pieper",
-      "games": 7,
+      "games": 8,
       "a_wins": 4,
-      "b_wins": 3,
+      "b_wins": 4,
       "ties": 0,
-      "a_ppg": 150.7,
-      "b_ppg": 136.4,
+      "a_ppg": 148.9,
+      "b_ppg": 137.8,
       "streak_holder": "1002721050507005952",
-      "streak": 2,
+      "streak": 3,
       "last": {
         "season": 2026,
-        "week": 7,
+        "week": 14,
         "winner": "1002721050507005952",
-        "margin": 3.6
+        "margin": 11.72
       },
       "widest": {
         "season": 2024,
@@ -999,8 +999,8 @@
       "avatar": "https://sleepercdn.com/avatars/thumbs/15d7cf259bc30eab8f6120f45f652fb6",
       "last_season": 2026,
       "all_time": {
-        "w": 38,
-        "l": 27,
+        "w": 39,
+        "l": 26,
         "ties": 0
       },
       "best": {
@@ -1035,6 +1035,16 @@
           "opp_ppg": 133.1
         },
         {
+          "opponent": "1002383170941161472",
+          "opponent_name": "Brian Christensen",
+          "w": 6,
+          "l": 3,
+          "ties": 0,
+          "games": 9,
+          "ppg": 143.3,
+          "opp_ppg": 141.7
+        },
+        {
           "opponent": "1002764857709608960",
           "opponent_name": "Dan Hataaja",
           "w": 6,
@@ -1053,16 +1063,6 @@
           "games": 10,
           "ppg": 136.3,
           "opp_ppg": 150.1
-        },
-        {
-          "opponent": "1002383170941161472",
-          "opponent_name": "Brian Christensen",
-          "w": 5,
-          "l": 4,
-          "ties": 0,
-          "games": 9,
-          "ppg": 123.0,
-          "opp_ppg": 128.8
         },
         {
           "opponent": "1002720184680955904",
@@ -1103,8 +1103,8 @@
       "avatar": "https://sleepercdn.com/uploads/2024ddb7c2246ea592bf3b7eec10b153.jpg",
       "last_season": 2026,
       "all_time": {
-        "w": 35,
-        "l": 30,
+        "w": 34,
+        "l": 31,
         "ties": 0
       },
       "best": {
@@ -1118,14 +1118,14 @@
         "opp_ppg": 140.7
       },
       "worst": {
-        "opponent": "1002720184680955904",
-        "opponent_name": "Seth Halvorsen",
+        "opponent": "1002735718667612160",
+        "opponent_name": "CJ Woda",
         "w": 3,
-        "l": 5,
+        "l": 6,
         "ties": 0,
-        "games": 8,
-        "ppg": 139.3,
-        "opp_ppg": 147.7
+        "games": 9,
+        "ppg": 141.7,
+        "opp_ppg": 143.3
       },
       "rows": [
         {
@@ -1179,16 +1179,6 @@
           "opp_ppg": 142.0
         },
         {
-          "opponent": "1002735718667612160",
-          "opponent_name": "CJ Woda",
-          "w": 4,
-          "l": 5,
-          "ties": 0,
-          "games": 9,
-          "ppg": 128.8,
-          "opp_ppg": 123.0
-        },
-        {
           "opponent": "1002720184680955904",
           "opponent_name": "Seth Halvorsen",
           "w": 3,
@@ -1197,6 +1187,16 @@
           "games": 8,
           "ppg": 139.3,
           "opp_ppg": 147.7
+        },
+        {
+          "opponent": "1002735718667612160",
+          "opponent_name": "CJ Woda",
+          "w": 3,
+          "l": 6,
+          "ties": 0,
+          "games": 9,
+          "ppg": 141.7,
+          "opp_ppg": 143.3
         }
       ]
     },
@@ -1207,7 +1207,7 @@
       "avatar": "https://sleepercdn.com/avatars/thumbs/f0edbf4278f53f9425db175073df6584",
       "last_season": 2026,
       "all_time": {
-        "w": 33,
+        "w": 34,
         "l": 31,
         "ties": 0
       },
@@ -1273,6 +1273,16 @@
           "opp_ppg": 132.3
         },
         {
+          "opponent": "1002716154072240128",
+          "opponent_name": "Zach Johansen",
+          "w": 4,
+          "l": 4,
+          "ties": 0,
+          "games": 8,
+          "ppg": 137.8,
+          "opp_ppg": 148.9
+        },
+        {
           "opponent": "998002547333902336",
           "opponent_name": "Dillon Knaggs",
           "w": 4,
@@ -1281,16 +1291,6 @@
           "games": 9,
           "ppg": 133.1,
           "opp_ppg": 139.7
-        },
-        {
-          "opponent": "1002716154072240128",
-          "opponent_name": "Zach Johansen",
-          "w": 3,
-          "l": 4,
-          "ties": 0,
-          "games": 7,
-          "ppg": 136.4,
-          "opp_ppg": 150.7
         },
         {
           "opponent": "1002383170941161472",
@@ -1305,118 +1305,14 @@
       ]
     },
     {
-      "user_id": "1002764857709608960",
-      "manager": "Dan Hataaja",
-      "team": "Dan Hataaja",
-      "avatar": "https://sleepercdn.com/avatars/thumbs/15d7cf259bc30eab8f6120f45f652fb6",
-      "last_season": 2026,
-      "all_time": {
-        "w": 32,
-        "l": 33,
-        "ties": 0
-      },
-      "best": {
-        "opponent": "998002547333902336",
-        "opponent_name": "Dillon Knaggs",
-        "w": 5,
-        "l": 3,
-        "ties": 0,
-        "games": 8,
-        "ppg": 134.8,
-        "opp_ppg": 130.9
-      },
-      "worst": {
-        "opponent": "1002716154072240128",
-        "opponent_name": "Zach Johansen",
-        "w": 4,
-        "l": 6,
-        "ties": 0,
-        "games": 10,
-        "ppg": 123.5,
-        "opp_ppg": 146.7
-      },
-      "rows": [
-        {
-          "opponent": "998002547333902336",
-          "opponent_name": "Dillon Knaggs",
-          "w": 5,
-          "l": 3,
-          "ties": 0,
-          "games": 8,
-          "ppg": 134.8,
-          "opp_ppg": 130.9
-        },
-        {
-          "opponent": "995562801747910656",
-          "opponent_name": "Timmy Thurston",
-          "w": 5,
-          "l": 3,
-          "ties": 0,
-          "games": 8,
-          "ppg": 120.0,
-          "opp_ppg": 110.7
-        },
-        {
-          "opponent": "1002720184680955904",
-          "opponent_name": "Seth Halvorsen",
-          "w": 5,
-          "l": 4,
-          "ties": 0,
-          "games": 9,
-          "ppg": 140.3,
-          "opp_ppg": 136.4
-        },
-        {
-          "opponent": "1002383170941161472",
-          "opponent_name": "Brian Christensen",
-          "w": 5,
-          "l": 6,
-          "ties": 0,
-          "games": 11,
-          "ppg": 142.0,
-          "opp_ppg": 153.8
-        },
-        {
-          "opponent": "1002721050507005952",
-          "opponent_name": "Noah Pieper",
-          "w": 4,
-          "l": 5,
-          "ties": 0,
-          "games": 9,
-          "ppg": 129.6,
-          "opp_ppg": 150.1
-        },
-        {
-          "opponent": "1002735718667612160",
-          "opponent_name": "CJ Woda",
-          "w": 4,
-          "l": 6,
-          "ties": 0,
-          "games": 10,
-          "ppg": 132.8,
-          "opp_ppg": 146.2
-        },
-        {
-          "opponent": "1002716154072240128",
-          "opponent_name": "Zach Johansen",
-          "w": 4,
-          "l": 6,
-          "ties": 0,
-          "games": 10,
-          "ppg": 123.5,
-          "opp_ppg": 146.7
-        }
-      ]
-    },
-    {
       "user_id": "995562801747910656",
       "manager": "Timmy Thurston",
       "team": "Timmy Thurston",
       "avatar": "https://sleepercdn.com/avatars/thumbs/4f4090e5e9c3941414db40a871e3e909",
       "last_season": 2026,
       "all_time": {
-        "w": 32,
-        "l": 33,
+        "w": 33,
+        "l": 32,
         "ties": 0
       },
       "best": {
@@ -1471,6 +1367,16 @@
           "opp_ppg": 128.0
         },
         {
+          "opponent": "1002764857709608960",
+          "opponent_name": "Dan Hataaja",
+          "w": 4,
+          "l": 4,
+          "ties": 0,
+          "games": 8,
+          "ppg": 126.7,
+          "opp_ppg": 130.8
+        },
+        {
           "opponent": "1002721050507005952",
           "opponent_name": "Noah Pieper",
           "w": 5,
@@ -1491,16 +1397,6 @@
           "opp_ppg": 141.7
         },
         {
-          "opponent": "1002764857709608960",
-          "opponent_name": "Dan Hataaja",
-          "w": 3,
-          "l": 5,
-          "ties": 0,
-          "games": 8,
-          "ppg": 110.7,
-          "opp_ppg": 120.0
-        },
-        {
           "opponent": "1002735718667612160",
           "opponent_name": "CJ Woda",
           "w": 2,
@@ -1513,106 +1409,106 @@
       ]
     },
     {
-      "user_id": "1002716154072240128",
-      "manager": "Zach Johansen",
-      "team": "Zach Johansen",
-      "avatar": "https://sleepercdn.com/uploads/26944055d5c38a49ce5e76f745907734.jpg",
+      "user_id": "1002764857709608960",
+      "manager": "Dan Hataaja",
+      "team": "Dan Hataaja",
+      "avatar": "https://sleepercdn.com/avatars/thumbs/15d7cf259bc30eab8f6120f45f652fb6",
       "last_season": 2026,
       "all_time": {
-        "w": 30,
+        "w": 31,
         "l": 34,
         "ties": 0
       },
       "best": {
-        "opponent": "1002764857709608960",
-        "opponent_name": "Dan Hataaja",
-        "w": 6,
-        "l": 4,
-        "ties": 0,
-        "games": 10,
-        "ppg": 146.7,
-        "opp_ppg": 123.5
-      },
-      "worst": {
         "opponent": "998002547333902336",
         "opponent_name": "Dillon Knaggs",
-        "w": 3,
+        "w": 5,
+        "l": 3,
+        "ties": 0,
+        "games": 8,
+        "ppg": 134.8,
+        "opp_ppg": 130.9
+      },
+      "worst": {
+        "opponent": "1002716154072240128",
+        "opponent_name": "Zach Johansen",
+        "w": 4,
         "l": 6,
         "ties": 0,
-        "games": 9,
-        "ppg": 137.2,
-        "opp_ppg": 146.9
+        "games": 10,
+        "ppg": 123.5,
+        "opp_ppg": 146.7
       },
       "rows": [
         {
-          "opponent": "1002764857709608960",
-          "opponent_name": "Dan Hataaja",
-          "w": 6,
-          "l": 4,
-          "ties": 0,
-          "games": 10,
-          "ppg": 146.7,
-          "opp_ppg": 123.5
-        },
-        {
-          "opponent": "1002721050507005952",
-          "opponent_name": "Noah Pieper",
-          "w": 4,
+          "opponent": "998002547333902336",
+          "opponent_name": "Dillon Knaggs",
+          "w": 5,
           "l": 3,
           "ties": 0,
-          "games": 7,
-          "ppg": 150.7,
-          "opp_ppg": 136.4
+          "games": 8,
+          "ppg": 134.8,
+          "opp_ppg": 130.9
         },
         {
           "opponent": "1002720184680955904",
           "opponent_name": "Seth Halvorsen",
-          "w": 6,
-          "l": 5,
-          "ties": 0,
-          "games": 11,
-          "ppg": 135.1,
-          "opp_ppg": 137.4
-        },
-        {
-          "opponent": "1002735718667612160",
-          "opponent_name": "CJ Woda",
-          "w": 4,
-          "l": 5,
+          "w": 5,
+          "l": 4,
           "ties": 0,
           "games": 9,
-          "ppg": 132.5,
-          "opp_ppg": 148.7
+          "ppg": 140.3,
+          "opp_ppg": 136.4
         },
         {
           "opponent": "995562801747910656",
           "opponent_name": "Timmy Thurston",
           "w": 4,
-          "l": 5,
+          "l": 4,
           "ties": 0,
-          "games": 9,
-          "ppg": 122.8,
-          "opp_ppg": 126.4
+          "games": 8,
+          "ppg": 130.8,
+          "opp_ppg": 126.7
         },
         {
           "opponent": "1002383170941161472",
           "opponent_name": "Brian Christensen",
-          "w": 3,
+          "w": 5,
           "l": 6,
           "ties": 0,
-          "games": 9,
-          "ppg": 140.7,
-          "opp_ppg": 151.2
+          "games": 11,
+          "ppg": 142.0,
+          "opp_ppg": 153.8
         },
         {
-          "opponent": "998002547333902336",
-          "opponent_name": "Dillon Knaggs",
-          "w": 3,
-          "l": 6,
+          "opponent": "1002721050507005952",
+          "opponent_name": "Noah Pieper",
+          "w": 4,
+          "l": 5,
           "ties": 0,
           "games": 9,
-          "ppg": 137.2,
-          "opp_ppg": 146.9
+          "ppg": 129.6,
+          "opp_ppg": 150.1
+        },
+        {
+          "opponent": "1002735718667612160",
+          "opponent_name": "CJ Woda",
+          "w": 4,
+          "l": 6,
+          "ties": 0,
+          "games": 10,
+          "ppg": 132.8,
+          "opp_ppg": 146.2
+        },
+        {
+          "opponent": "1002716154072240128",
+          "opponent_name": "Zach Johansen",
+          "w": 4,
+          "l": 6,
+          "ties": 0,
+          "games": 10,
+          "ppg": 123.5,
+          "opp_ppg": 146.7
         }
       ]
     },
@@ -1644,8 +1540,8 @@
         "l": 6,
         "ties": 0,
         "games": 9,
-        "ppg": 117.0,
-        "opp_ppg": 132.1
+        "ppg": 130.7,
+        "opp_ppg": 145.7
       },
       "rows": [
         {
@@ -1715,8 +1611,112 @@
           "l": 6,
           "ties": 0,
           "games": 9,
-          "ppg": 117.0,
-          "opp_ppg": 132.1
+          "ppg": 130.7,
+          "opp_ppg": 145.7
+        }
+      ]
+    },
+    {
+      "user_id": "1002716154072240128",
+      "manager": "Zach Johansen",
+      "team": "Zach Johansen",
+      "avatar": "https://sleepercdn.com/uploads/26944055d5c38a49ce5e76f745907734.jpg",
+      "last_season": 2026,
+      "all_time": {
+        "w": 30,
+        "l": 35,
+        "ties": 0
+      },
+      "best": {
+        "opponent": "1002764857709608960",
+        "opponent_name": "Dan Hataaja",
+        "w": 6,
+        "l": 4,
+        "ties": 0,
+        "games": 10,
+        "ppg": 146.7,
+        "opp_ppg": 123.5
+      },
+      "worst": {
+        "opponent": "998002547333902336",
+        "opponent_name": "Dillon Knaggs",
+        "w": 3,
+        "l": 6,
+        "ties": 0,
+        "games": 9,
+        "ppg": 137.2,
+        "opp_ppg": 146.9
+      },
+      "rows": [
+        {
+          "opponent": "1002764857709608960",
+          "opponent_name": "Dan Hataaja",
+          "w": 6,
+          "l": 4,
+          "ties": 0,
+          "games": 10,
+          "ppg": 146.7,
+          "opp_ppg": 123.5
+        },
+        {
+          "opponent": "1002720184680955904",
+          "opponent_name": "Seth Halvorsen",
+          "w": 6,
+          "l": 5,
+          "ties": 0,
+          "games": 11,
+          "ppg": 135.1,
+          "opp_ppg": 137.4
+        },
+        {
+          "opponent": "1002721050507005952",
+          "opponent_name": "Noah Pieper",
+          "w": 4,
+          "l": 4,
+          "ties": 0,
+          "games": 8,
+          "ppg": 148.9,
+          "opp_ppg": 137.8
+        },
+        {
+          "opponent": "1002735718667612160",
+          "opponent_name": "CJ Woda",
+          "w": 4,
+          "l": 5,
+          "ties": 0,
+          "games": 9,
+          "ppg": 132.5,
+          "opp_ppg": 148.7
+        },
+        {
+          "opponent": "995562801747910656",
+          "opponent_name": "Timmy Thurston",
+          "w": 4,
+          "l": 5,
+          "ties": 0,
+          "games": 9,
+          "ppg": 122.8,
+          "opp_ppg": 126.4
+        },
+        {
+          "opponent": "1002383170941161472",
+          "opponent_name": "Brian Christensen",
+          "w": 3,
+          "l": 6,
+          "ties": 0,
+          "games": 9,
+          "ppg": 140.7,
+          "opp_ppg": 151.2
+        },
+        {
+          "opponent": "998002547333902336",
+          "opponent_name": "Dillon Knaggs",
+          "w": 3,
+          "l": 6,
+          "ties": 0,
+          "games": 9,
+          "ppg": 137.2,
+          "opp_ppg": 146.9
         }
       ]
     },
@@ -1738,8 +1738,8 @@
         "l": 3,
         "ties": 0,
         "games": 9,
-        "ppg": 132.1,
-        "opp_ppg": 117.0
+        "ppg": 145.7,
+        "opp_ppg": 130.7
       },
       "worst": {
         "opponent": "1002721050507005952",
@@ -1759,8 +1759,8 @@
           "l": 3,
           "ties": 0,
           "games": 9,
-          "ppg": 132.1,
-          "opp_ppg": 117.0
+          "ppg": 145.7,
+          "opp_ppg": 130.7
         },
         {
           "opponent": "1002383170941161472",

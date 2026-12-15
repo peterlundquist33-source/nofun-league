@@ -4,6 +4,71 @@
     {
       "week": 14,
       "type": "free_agent",
+      "created": 1797313016700,
+      "teams": [
+        "Zach Johansen"
+      ],
+      "adds": {},
+      "drops": {
+        "CHI": "Zach Johansen"
+      },
+      "faab": null
+    },
+    {
+      "week": 14,
+      "type": "free_agent",
+      "created": 1797206377068,
+      "teams": [
+        "Zach Johansen"
+      ],
+      "adds": {
+        "8134": "Zach Johansen"
+      },
+      "drops": {},
+      "faab": null
+    },
+    {
+      "week": 14,
+      "type": "free_agent",
+      "created": 1797206372553,
+      "teams": [
+        "Zach Johansen"
+      ],
+      "adds": {
+        "5846": "Zach Johansen"
+      },
+      "drops": {},
+      "faab": null
+    },
+    {
+      "week": 14,
+      "type": "free_agent",
+      "created": 1797180441104,
+      "teams": [
+        "Seth Halvorsen"
+      ],
+      "adds": {
+        "8210": "Seth Halvorsen"
+      },
+      "drops": {},
+      "faab": null
+    },
+    {
+      "week": 14,
+      "type": "free_agent",
+      "created": 1797180430946,
+      "teams": [
+        "Seth Halvorsen"
+      ],
+      "adds": {},
+      "drops": {
+        "2505": "Seth Halvorsen"
+      },
+      "faab": null
+    },
+    {
+      "week": 14,
+      "type": "free_agent",
       "created": 1796904185089,
       "teams": [
         "Dillon Knaggs"
