@@ -545,14 +545,14 @@
       "handle": "DaBears2424",
       "avatar": "https://sleepercdn.com/avatars/thumbs/f0edbf4278f53f9425db175073df6584",
       "starters": [
-        "11560",
+        "3294",
         "13345",
         "9753",
-        "13298",
+        "6786",
         "8144",
-        "8210",
-        "11729",
-        "12474",
+        "8130",
+        "9221",
+        "13298",
         "11786",
         "KC"
       ],
@@ -564,18 +564,8 @@
           "team": "CHI",
           "age": 25,
           "injury": null,
-          "starter": true,
+          "starter": false,
           "season_pts": 188.02
-        },
-        {
-          "id": "11729",
-          "name": "Sione Vaki",
-          "pos": "RB",
-          "team": "DET",
-          "age": 25,
-          "injury": "Out",
-          "starter": true,
-          "season_pts": 6.4
         },
         {
           "id": "11786",
@@ -594,7 +584,7 @@
           "team": "HOU",
           "age": 25,
           "injury": null,
-          "starter": true,
+          "starter": false,
           "season_pts": 60.3
         },
         {
@@ -644,7 +634,7 @@
           "team": "DAL",
           "age": 33,
           "injury": null,
-          "starter": false,
+          "starter": true,
           "season_pts": 226.96
         },
         {
@@ -654,7 +644,7 @@
           "team": "DAL",
           "age": 27,
           "injury": "Questionable",
-          "starter": false,
+          "starter": true,
           "season_pts": 293.5
         },
         {
@@ -674,7 +664,7 @@
           "team": "ARI",
           "age": 27,
           "injury": null,
-          "starter": false,
+          "starter": true,
           "season_pts": 218.4
         },
         {
@@ -694,7 +684,7 @@
           "team": "WAS",
           "age": 27,
           "injury": null,
-          "starter": true,
+          "starter": false,
           "season_pts": 24.8
         },
         {
@@ -704,7 +694,7 @@
           "team": "DET",
           "age": 24,
           "injury": "Out",
-          "starter": false,
+          "starter": true,
           "season_pts": 352.9
         },
         {
@@ -739,13 +729,13 @@
       "starters": [
         "4984",
         "3198",
-        "12533",
+        "7588",
         "12519",
         "9488",
         "9484",
         "12501",
         "13279",
-        "2747",
+        "11533",
         "DEN"
       ],
       "players": [
@@ -756,7 +746,7 @@
           "team": "DAL",
           "age": 31,
           "injury": null,
-          "starter": false,
+          "starter": true,
           "season_pts": 112.0
         },
         {
@@ -786,7 +776,7 @@
           "team": "WAS",
           "age": 25,
           "injury": null,
-          "starter": true,
+          "starter": false,
           "season_pts": 58.6
         },
         {
@@ -830,16 +820,6 @@
           "season_pts": 102.0
         },
         {
-          "id": "2747",
-          "name": "Jason Myers",
-          "pos": "K",
-          "team": "SEA",
-          "age": 35,
-          "injury": null,
-          "starter": true,
-          "season_pts": 38.0
-        },
-        {
           "id": "3198",
           "name": "Derrick Henry",
           "pos": "RB",
@@ -876,7 +856,7 @@
           "team": "DAL",
           "age": 26,
           "injury": "Questionable",
-          "starter": false,
+          "starter": true,
           "season_pts": 232.3
         },
         {

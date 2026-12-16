@@ -4,6 +4,32 @@
     {
       "week": 14,
       "type": "free_agent",
+      "created": 1797359223178,
+      "teams": [
+        "Seth Halvorsen"
+      ],
+      "adds": {},
+      "drops": {
+        "11729": "Seth Halvorsen"
+      },
+      "faab": null
+    },
+    {
+      "week": 14,
+      "type": "free_agent",
+      "created": 1797342214067,
+      "teams": [
+        "CJ Woda"
+      ],
+      "adds": {},
+      "drops": {
+        "2747": "CJ Woda"
+      },
+      "faab": null
+    },
+    {
+      "week": 14,
+      "type": "free_agent",
       "created": 1797313016700,
       "teams": [
         "Zach Johansen"
