@@ -998,23 +998,23 @@
     },
     {
       "week": 15,
-      "played": false,
+      "played": true,
       "games": [
         {
           "matchup_id": 1,
           "a": {
             "roster_id": 2,
             "team": "Brian Christensen",
-            "points": 0
+            "points": 29.4
           },
           "b": {
             "roster_id": 4,
             "team": "Seth Halvorsen",
             "points": 0
           },
-          "played": false,
-          "margin": null,
-          "winner": null
+          "played": true,
+          "margin": 29.4,
+          "winner": "Brian Christensen"
         },
         {
           "matchup_id": 2,
@@ -1029,7 +1029,7 @@
             "points": 0
           },
           "played": false,
-          "margin": null,
+          "margin": 0,
           "winner": null
         },
         {
@@ -1042,27 +1042,27 @@
           "b": {
             "roster_id": 8,
             "team": "Noah Pieper",
-            "points": 0
+            "points": 32.58
           },
-          "played": false,
-          "margin": null,
-          "winner": null
+          "played": true,
+          "margin": 32.58,
+          "winner": "Noah Pieper"
         },
         {
           "matchup_id": 4,
           "a": {
             "roster_id": 3,
             "team": "Zach Johansen",
-            "points": 0
+            "points": 4.3
           },
           "b": {
             "roster_id": 6,
             "team": "Dan Hataaja",
-            "points": 0
+            "points": 28.2
           },
-          "played": false,
-          "margin": null,
-          "winner": null
+          "played": true,
+          "margin": 23.9,
+          "winner": "Dan Hataaja"
         }
       ],
       "playoff": false

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T06:49:26+00:00",
+  "generated": "2026-12-18T18:28:31+00:00",
   "season": 2026,
   "through_week": 14,
   "allplay": [
@@ -516,12 +516,12 @@
       "margin": 4.94
     },
     "low_win": {
-      "week": 13,
-      "winner": "Brian Christensen",
-      "loser": "Dillon Knaggs",
-      "win_pts": 107.9,
-      "lose_pts": 107.0,
-      "margin": 0.9
+      "week": 15,
+      "winner": "Dan Hataaja",
+      "loser": "Zach Johansen",
+      "win_pts": 28.2,
+      "lose_pts": 4.3,
+      "margin": 23.9
     }
   },
   "weekly_board": [

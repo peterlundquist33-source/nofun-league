@@ -793,6 +793,45 @@
       "margin": 11.72
     },
     {
+      "season": 2026,
+      "week": 15,
+      "playoff": false,
+      "a": "1002383170941161472",
+      "a_team": "Brian Christensen",
+      "a_pts": 29.4,
+      "b": "1002720184680955904",
+      "b_team": "Seth Halvorsen",
+      "b_pts": 0,
+      "winner": "1002383170941161472",
+      "margin": 29.4
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "playoff": false,
+      "a": "998002547333902336",
+      "a_team": "Dillon Knaggs",
+      "a_pts": 0,
+      "b": "1002721050507005952",
+      "b_team": "Noah Pieper",
+      "b_pts": 32.58,
+      "winner": "1002721050507005952",
+      "margin": 32.58
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "playoff": false,
+      "a": "1002716154072240128",
+      "a_team": "Zach Johansen",
+      "a_pts": 4.3,
+      "b": "1002764857709608960",
+      "b_team": "Dan Hataaja",
+      "b_pts": 28.2,
+      "winner": "1002764857709608960",
+      "margin": 23.9
+    },
+    {
       "season": 2025,
       "week": 1,
       "playoff": false,

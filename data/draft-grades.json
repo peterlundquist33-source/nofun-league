@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T06:49:25+00:00",
+  "generated": "2026-12-18T18:28:28+00:00",
   "seasons": [
     2026,
     2025,
@@ -11,8 +11,8 @@
     {
       "user_id": "1002735718667612160",
       "picks": 58,
-      "value": 1114.1,
-      "value_per_pick": 19.21,
+      "value": 1106.4,
+      "value_per_pick": 19.08,
       "hit_rate": 62,
       "best": {
         "season": 2025,
@@ -44,8 +44,8 @@
     {
       "user_id": "995562801747910656",
       "picks": 59,
-      "value": 666.8,
-      "value_per_pick": 11.3,
+      "value": 659.0,
+      "value_per_pick": 11.17,
       "hit_rate": 53,
       "best": {
         "season": 2024,
@@ -77,8 +77,8 @@
     {
       "user_id": "1002721050507005952",
       "picks": 59,
-      "value": 294.8,
-      "value_per_pick": 5.0,
+      "value": 287.1,
+      "value_per_pick": 4.87,
       "hit_rate": 53,
       "best": {
         "season": 2026,
@@ -110,8 +110,8 @@
     {
       "user_id": "998002547333902336",
       "picks": 59,
-      "value": 44.1,
-      "value_per_pick": 0.75,
+      "value": 36.3,
+      "value_per_pick": 0.62,
       "hit_rate": 56,
       "best": {
         "season": 2023,
@@ -143,8 +143,8 @@
     {
       "user_id": "1002383170941161472",
       "picks": 59,
-      "value": -159.1,
-      "value_per_pick": -2.7,
+      "value": -123.7,
+      "value_per_pick": -2.1,
       "hit_rate": 39,
       "best": {
         "season": 2024,
@@ -176,8 +176,8 @@
     {
       "user_id": "1002764857709608960",
       "picks": 59,
-      "value": -213.2,
-      "value_per_pick": -3.61,
+      "value": -220.9,
+      "value_per_pick": -3.74,
       "hit_rate": 51,
       "best": {
         "season": 2023,
@@ -209,8 +209,8 @@
     {
       "user_id": "1002716154072240128",
       "picks": 58,
-      "value": -256.0,
-      "value_per_pick": -4.41,
+      "value": -255.1,
+      "value_per_pick": -4.4,
       "hit_rate": 45,
       "best": {
         "season": 2025,
@@ -242,8 +242,8 @@
     {
       "user_id": "1002720184680955904",
       "picks": 61,
-      "value": -612.8,
-      "value_per_pick": -10.05,
+      "value": -620.5,
+      "value_per_pick": -10.17,
       "hit_rate": 38,
       "best": {
         "season": 2023,
@@ -268,8 +268,8 @@
         "name": "Brian Thomas Jr.",
         "pos": "WR",
         "pts": 25.5,
-        "round_median": 148.6,
-        "value": -123.1
+        "round_median": 156.3,
+        "value": -130.8
       }
     }
   ],
@@ -719,6 +719,19 @@
       "value": -136.3
     },
     {
+      "season": 2026,
+      "round": 8,
+      "pick": 64,
+      "user_id": "1002716154072240128",
+      "team": "Zach Johansen",
+      "player_id": "12529",
+      "name": "TreVeyon Henderson",
+      "pos": "RB",
+      "pts": 21.7,
+      "round_median": 156.3,
+      "value": -134.7
+    },
+    {
       "season": 2024,
       "round": 7,
       "pick": 56,
@@ -734,15 +747,28 @@
     {
       "season": 2026,
       "round": 8,
-      "pick": 64,
-      "user_id": "1002716154072240128",
-      "team": "Zach Johansen",
-      "player_id": "12529",
-      "name": "TreVeyon Henderson",
-      "pos": "RB",
-      "pts": 21.7,
-      "round_median": 148.6,
-      "value": -126.9
+      "pick": 59,
+      "user_id": "1002720184680955904",
+      "team": "Seth Halvorsen",
+      "player_id": "11631",
+      "name": "Brian Thomas Jr.",
+      "pos": "WR",
+      "pts": 25.5,
+      "round_median": 156.3,
+      "value": -130.8
+    },
+    {
+      "season": 2026,
+      "round": 8,
+      "pick": 63,
+      "user_id": "1002764857709608960",
+      "team": "Dan Hataaja",
+      "player_id": "7553",
+      "name": "Kyle Pitts Sr.",
+      "pos": "TE",
+      "pts": 26.9,
+      "round_median": 156.3,
+      "value": -129.4
     },
     {
       "season": 2026,
@@ -769,32 +795,6 @@
       "pts": 50.2,
       "round_median": 175.9,
       "value": -125.7
-    },
-    {
-      "season": 2023,
-      "round": 10,
-      "pick": 74,
-      "user_id": "1002735718667612160",
-      "team": "CJ Woda",
-      "player_id": "5937",
-      "name": "Diontae Johnson",
-      "pos": "WR",
-      "pts": 52.5,
-      "round_median": 175.9,
-      "value": -123.4
-    },
-    {
-      "season": 2026,
-      "round": 8,
-      "pick": 59,
-      "user_id": "1002720184680955904",
-      "team": "Seth Halvorsen",
-      "player_id": "11631",
-      "name": "Brian Thomas Jr.",
-      "pos": "WR",
-      "pts": 25.5,
-      "round_median": 148.6,
-      "value": -123.1
     }
   ]
 }
