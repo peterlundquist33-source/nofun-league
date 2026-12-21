@@ -9,7 +9,7 @@
       "handle": "BigStickin032",
       "avatar": "https://sleepercdn.com/avatars/thumbs/e7af4deab0289b4f5505646424895246",
       "starters": [
-        "7523",
+        "11566",
         "7611",
         "5967",
         "8112",
@@ -27,8 +27,8 @@
           "pos": "QB",
           "team": "WAS",
           "age": 26,
-          "injury": null,
-          "starter": false,
+          "injury": "Questionable",
+          "starter": true,
           "season_pts": 175.18
         },
         {
@@ -37,7 +37,7 @@
           "pos": "TE",
           "team": "LV",
           "age": 24,
-          "injury": "Questionable",
+          "injury": null,
           "starter": true,
           "season_pts": 158.3
         },
@@ -47,7 +47,7 @@
           "pos": "RB",
           "team": "MIA",
           "age": 22,
-          "injury": "Questionable",
+          "injury": "Out",
           "starter": false,
           "season_pts": 112.5
         },
@@ -98,7 +98,7 @@
           "team": "JAX",
           "age": 27,
           "injury": "Out",
-          "starter": true,
+          "starter": false,
           "season_pts": 220.88
         },
         {
@@ -127,7 +127,7 @@
           "pos": "RB",
           "team": "NE",
           "age": 28,
-          "injury": "Questionable",
+          "injury": null,
           "starter": true,
           "season_pts": 180.3
         },
@@ -137,7 +137,7 @@
           "pos": "WR",
           "team": "ATL",
           "age": 25,
-          "injury": null,
+          "injury": "Out",
           "starter": true,
           "season_pts": 204.7
         },
@@ -349,7 +349,7 @@
           "pos": "RB",
           "team": "ATL",
           "age": 24,
-          "injury": null,
+          "injury": "Questionable",
           "starter": true,
           "season_pts": 253.6
         },
@@ -431,7 +431,7 @@
           "pos": "K",
           "team": "WAS",
           "age": 23,
-          "injury": null,
+          "injury": "Out",
           "starter": false,
           "season_pts": 19.0
         },
@@ -456,16 +456,6 @@
           "season_pts": 198.9
         },
         {
-          "id": "4866",
-          "name": "Saquon Barkley",
-          "pos": "RB",
-          "team": "PHI",
-          "age": 29,
-          "injury": null,
-          "starter": false,
-          "season_pts": 102.8
-        },
-        {
           "id": "5119",
           "name": "Jason Sanders",
           "pos": "K",
@@ -481,7 +471,7 @@
           "pos": "WR",
           "team": "DET",
           "age": 27,
-          "injury": null,
+          "injury": "Out",
           "starter": true,
           "season_pts": 257.0
         },
@@ -693,7 +683,7 @@
           "pos": "RB",
           "team": "DET",
           "age": 24,
-          "injury": "Questionable",
+          "injury": null,
           "starter": true,
           "season_pts": 352.9
         },
@@ -703,7 +693,7 @@
           "pos": "RB",
           "team": "SEA",
           "age": 25,
-          "injury": "Questionable",
+          "injury": "Out",
           "starter": true,
           "season_pts": 78.3
         },
@@ -742,7 +732,7 @@
         "7588",
         "12519",
         "9488",
-        "9484",
+        "7694",
         "12501",
         "13279",
         "11533",
@@ -758,6 +748,16 @@
           "injury": null,
           "starter": true,
           "season_pts": 112.0
+        },
+        {
+          "id": "12469",
+          "name": "Dylan Sampson",
+          "pos": "RB",
+          "team": "CLE",
+          "age": 22,
+          "injury": null,
+          "starter": false,
+          "season_pts": 0
         },
         {
           "id": "12501",
@@ -785,7 +785,7 @@
           "pos": "RB",
           "team": "WAS",
           "age": 25,
-          "injury": null,
+          "injury": "Questionable",
           "starter": false,
           "season_pts": 58.6
         },
@@ -795,7 +795,7 @@
           "pos": "WR",
           "team": "TEN",
           "age": 21,
-          "injury": null,
+          "injury": "Out",
           "starter": true,
           "season_pts": 167.1
         },
@@ -876,18 +876,8 @@
           "team": "CAR",
           "age": 26,
           "injury": null,
-          "starter": false,
-          "season_pts": 0
-        },
-        {
-          "id": "9484",
-          "name": "Tucker Kraft",
-          "pos": "TE",
-          "team": "GB",
-          "age": 26,
-          "injury": "IR",
           "starter": true,
-          "season_pts": 109.1
+          "season_pts": 0
         },
         {
           "id": "9488",
@@ -987,7 +977,7 @@
           "pos": "RB",
           "team": "CLE",
           "age": 23,
-          "injury": "Questionable",
+          "injury": "Out",
           "starter": false,
           "season_pts": 127.2
         },
@@ -1027,7 +1017,7 @@
           "pos": "TE",
           "team": "MIN",
           "age": 29,
-          "injury": "Questionable",
+          "injury": null,
           "starter": true,
           "season_pts": 88.7
         },
@@ -1087,7 +1077,7 @@
           "pos": "WR",
           "team": "BAL",
           "age": 26,
-          "injury": "Questionable",
+          "injury": null,
           "starter": true,
           "season_pts": 196.1
         },
@@ -1118,7 +1108,7 @@
         "11632",
         "8131",
         "4983",
-        "12514",
+        "6813",
         "11792",
         "LAR"
       ],
@@ -1149,7 +1139,7 @@
           "pos": "RB",
           "team": "JAX",
           "age": 23,
-          "injury": "Questionable",
+          "injury": null,
           "starter": true,
           "season_pts": 169.7
         },
@@ -1160,7 +1150,7 @@
           "team": "TB",
           "age": 24,
           "injury": null,
-          "starter": true,
+          "starter": false,
           "season_pts": 121.8
         },
         {
@@ -1169,7 +1159,7 @@
           "pos": "TE",
           "team": "IND",
           "age": 24,
-          "injury": null,
+          "injury": "Questionable",
           "starter": false,
           "season_pts": 108.4
         },
@@ -1210,7 +1200,7 @@
           "team": "IND",
           "age": 27,
           "injury": null,
-          "starter": false,
+          "starter": true,
           "season_pts": 229.0
         },
         {
@@ -1249,7 +1239,7 @@
           "pos": "RB",
           "team": "CIN",
           "age": 26,
-          "injury": null,
+          "injury": "Questionable",
           "starter": true,
           "season_pts": 173.6
         },
@@ -1331,7 +1321,7 @@
           "pos": "TE",
           "team": "CLE",
           "age": 22,
-          "injury": "Questionable",
+          "injury": null,
           "starter": true,
           "season_pts": 156.9
         },
@@ -1381,7 +1371,7 @@
           "pos": "WR",
           "team": "PHI",
           "age": 28,
-          "injury": null,
+          "injury": "Questionable",
           "starter": true,
           "season_pts": 137.1
         },

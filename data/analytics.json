@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T18:28:31+00:00",
+  "generated": "2026-12-21T21:57:14+00:00",
   "season": 2026,
   "through_week": 14,
   "allplay": [
@@ -373,7 +373,7 @@
   "close_games": [
     {
       "team": "CJ Woda",
-      "wins": 3,
+      "wins": 4,
       "losses": 0
     },
     {
@@ -382,29 +382,29 @@
       "losses": 1
     },
     {
+      "team": "Noah Pieper",
+      "wins": 3,
+      "losses": 3
+    },
+    {
+      "team": "Seth Halvorsen",
+      "wins": 2,
+      "losses": 2
+    },
+    {
       "team": "Brian Christensen",
       "wins": 2,
-      "losses": 1
+      "losses": 2
     },
     {
       "team": "Timmy Thurston",
       "wins": 2,
-      "losses": 1
-    },
-    {
-      "team": "Noah Pieper",
-      "wins": 2,
-      "losses": 3
+      "losses": 2
     },
     {
       "team": "Dillon Knaggs",
       "wins": 2,
-      "losses": 4
-    },
-    {
-      "team": "Seth Halvorsen",
-      "wins": 1,
-      "losses": 2
+      "losses": 5
     },
     {
       "team": "Zach Johansen",
@@ -472,6 +472,14 @@
       "margin": 2.08
     },
     {
+      "week": 15,
+      "winner": "Noah Pieper",
+      "loser": "Dillon Knaggs",
+      "win_pts": 145.98,
+      "lose_pts": 143.88,
+      "margin": 2.1
+    },
+    {
       "week": 6,
       "winner": "Brian Christensen",
       "loser": "Dillon Knaggs",
@@ -480,20 +488,12 @@
       "margin": 2.26
     },
     {
-      "week": 7,
-      "winner": "Noah Pieper",
-      "loser": "Zach Johansen",
-      "win_pts": 137.02,
-      "lose_pts": 133.42,
-      "margin": 3.6
-    },
-    {
-      "week": 14,
-      "winner": "Timmy Thurston",
-      "loser": "Dan Hataaja",
-      "win_pts": 133.98,
-      "lose_pts": 129.44,
-      "margin": 4.54
+      "week": 15,
+      "winner": "Seth Halvorsen",
+      "loser": "Brian Christensen",
+      "win_pts": 148.34,
+      "lose_pts": 145.8,
+      "margin": 2.54
     }
   ],
   "records": {
@@ -516,12 +516,12 @@
       "margin": 4.94
     },
     "low_win": {
-      "week": 15,
-      "winner": "Dan Hataaja",
-      "loser": "Zach Johansen",
-      "win_pts": 28.2,
-      "lose_pts": 4.3,
-      "margin": 23.9
+      "week": 13,
+      "winner": "Brian Christensen",
+      "loser": "Dillon Knaggs",
+      "win_pts": 107.9,
+      "lose_pts": 107.0,
+      "margin": 0.9
     }
   },
   "weekly_board": [
