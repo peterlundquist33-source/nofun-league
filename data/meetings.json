@@ -824,12 +824,12 @@
       "playoff": false,
       "a": "998002547333902336",
       "a_team": "Dillon Knaggs",
-      "a_pts": 143.88,
+      "a_pts": 160.28,
       "b": "1002721050507005952",
       "b_team": "Noah Pieper",
-      "b_pts": 145.98,
+      "b_pts": 170.78,
       "winner": "1002721050507005952",
-      "margin": 2.1
+      "margin": 10.5
     },
     {
       "season": 2026,
@@ -837,12 +837,12 @@
       "playoff": false,
       "a": "1002716154072240128",
       "a_team": "Zach Johansen",
-      "a_pts": 119.8,
+      "a_pts": 131.0,
       "b": "1002764857709608960",
       "b_team": "Dan Hataaja",
       "b_pts": 159.38,
       "winner": "1002764857709608960",
-      "margin": 39.58
+      "margin": 28.38
     },
     {
       "season": 2025,

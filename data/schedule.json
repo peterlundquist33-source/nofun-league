@@ -1037,15 +1037,15 @@
           "a": {
             "roster_id": 1,
             "team": "Dillon Knaggs",
-            "points": 143.88
+            "points": 160.28
           },
           "b": {
             "roster_id": 8,
             "team": "Noah Pieper",
-            "points": 145.98
+            "points": 170.78
           },
           "played": true,
-          "margin": 2.1,
+          "margin": 10.5,
           "winner": "Noah Pieper"
         },
         {
@@ -1053,7 +1053,7 @@
           "a": {
             "roster_id": 3,
             "team": "Zach Johansen",
-            "points": 119.8
+            "points": 131.0
           },
           "b": {
             "roster_id": 6,
@@ -1061,7 +1061,7 @@
             "points": 159.38
           },
           "played": true,
-          "margin": 39.58,
+          "margin": 28.38,
           "winner": "Dan Hataaja"
         }
       ],
