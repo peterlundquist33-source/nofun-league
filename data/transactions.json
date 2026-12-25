@@ -2,6 +2,137 @@
   "season": 2026,
   "rows": [
     {
+      "week": 16,
+      "type": "free_agent",
+      "created": 1798212781225,
+      "teams": [
+        "CJ Woda"
+      ],
+      "adds": {
+        "4018": "CJ Woda"
+      },
+      "drops": {
+        "12469": "CJ Woda"
+      },
+      "faab": null
+    },
+    {
+      "week": 16,
+      "type": "free_agent",
+      "created": 1798059651323,
+      "teams": [
+        "Seth Halvorsen"
+      ],
+      "adds": {},
+      "drops": {
+        "KC": "Seth Halvorsen"
+      },
+      "faab": null
+    },
+    {
+      "week": 16,
+      "type": "free_agent",
+      "created": 1798049372783,
+      "teams": [
+        "Dillon Knaggs"
+      ],
+      "adds": {
+        "6083": "Dillon Knaggs"
+      },
+      "drops": {
+        "3451": "Dillon Knaggs"
+      },
+      "faab": null
+    },
+    {
+      "week": 16,
+      "type": "free_agent",
+      "created": 1798049359266,
+      "teams": [
+        "Dillon Knaggs"
+      ],
+      "adds": {
+        "BAL": "Dillon Knaggs"
+      },
+      "drops": {
+        "DET": "Dillon Knaggs"
+      },
+      "faab": null
+    },
+    {
+      "week": 16,
+      "type": "free_agent",
+      "created": 1798048134532,
+      "teams": [
+        "CJ Woda"
+      ],
+      "adds": {
+        "13670": "CJ Woda"
+      },
+      "drops": {
+        "13337": "CJ Woda"
+      },
+      "faab": null
+    },
+    {
+      "week": 16,
+      "type": "free_agent",
+      "created": 1798048027319,
+      "teams": [
+        "Dan Hataaja"
+      ],
+      "adds": {
+        "13269": "Dan Hataaja"
+      },
+      "drops": {
+        "1166": "Dan Hataaja"
+      },
+      "faab": null
+    },
+    {
+      "week": 15,
+      "type": "waiver",
+      "created": 1797971471030,
+      "teams": [
+        "Seth Halvorsen"
+      ],
+      "adds": {
+        "NO": "Seth Halvorsen"
+      },
+      "drops": {
+        "GB": "Seth Halvorsen"
+      },
+      "faab": null
+    },
+    {
+      "week": 15,
+      "type": "waiver",
+      "created": 1797971405000,
+      "teams": [
+        "Seth Halvorsen"
+      ],
+      "adds": {
+        "11435": "Seth Halvorsen"
+      },
+      "drops": {
+        "12472": "Seth Halvorsen"
+      },
+      "faab": null
+    },
+    {
+      "week": 15,
+      "type": "waiver",
+      "created": 1797913522896,
+      "teams": [
+        "Zach Johansen"
+      ],
+      "adds": {
+        "12492": "Zach Johansen"
+      },
+      "drops": {},
+      "faab": null
+    },
+    {
       "week": 15,
       "type": "free_agent",
       "created": 1797913424136,

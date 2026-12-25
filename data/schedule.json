@@ -1069,55 +1069,55 @@
     },
     {
       "week": 16,
-      "played": false,
+      "played": true,
       "games": [
         {
           "matchup_id": 1,
           "a": {
-            "roster_id": 2,
-            "team": "Brian Christensen",
+            "roster_id": 6,
+            "team": "Dan Hataaja",
             "points": 0
           },
           "b": {
-            "roster_id": 7,
-            "team": "Timmy Thurston",
-            "points": 0
+            "roster_id": 8,
+            "team": "Noah Pieper",
+            "points": 7.4
           },
-          "played": false,
-          "margin": null,
-          "winner": null
+          "played": true,
+          "margin": 7.4,
+          "winner": "Noah Pieper"
         },
         {
           "matchup_id": 2,
           "a": {
             "roster_id": 4,
             "team": "Seth Halvorsen",
-            "points": 0
-          },
-          "b": {
-            "roster_id": 8,
-            "team": "Noah Pieper",
-            "points": 0
-          },
-          "played": false,
-          "margin": null,
-          "winner": null
-        },
-        {
-          "matchup_id": 3,
-          "a": {
-            "roster_id": 3,
-            "team": "Zach Johansen",
-            "points": 0
+            "points": 4.1
           },
           "b": {
             "roster_id": 5,
             "team": "CJ Woda",
-            "points": 0
+            "points": 23.8
           },
-          "played": false,
-          "margin": null,
-          "winner": null
+          "played": true,
+          "margin": 19.7,
+          "winner": "CJ Woda"
+        },
+        {
+          "matchup_id": 3,
+          "a": {
+            "roster_id": 2,
+            "team": "Brian Christensen",
+            "points": 12.4
+          },
+          "b": {
+            "roster_id": 3,
+            "team": "Zach Johansen",
+            "points": 19.86
+          },
+          "played": true,
+          "margin": 7.46,
+          "winner": "Zach Johansen"
         },
         {
           "matchup_id": 4,
@@ -1127,155 +1127,13 @@
             "points": 0
           },
           "b": {
-            "roster_id": 6,
-            "team": "Dan Hataaja",
-            "points": 0
-          },
-          "played": false,
-          "margin": null,
-          "winner": null
-        }
-      ],
-      "playoff": true
-    },
-    {
-      "week": 17,
-      "played": false,
-      "games": [
-        {
-          "matchup_id": 1,
-          "a": {
-            "roster_id": 2,
-            "team": "Brian Christensen",
-            "points": 0
-          },
-          "b": {
-            "roster_id": 8,
-            "team": "Noah Pieper",
-            "points": 0
-          },
-          "played": false,
-          "margin": null,
-          "winner": null
-        },
-        {
-          "matchup_id": 2,
-          "a": {
-            "roster_id": 3,
-            "team": "Zach Johansen",
-            "points": 0
-          },
-          "b": {
             "roster_id": 7,
             "team": "Timmy Thurston",
-            "points": 0
+            "points": 4.3
           },
-          "played": false,
-          "margin": null,
-          "winner": null
-        },
-        {
-          "matchup_id": 3,
-          "a": {
-            "roster_id": 4,
-            "team": "Seth Halvorsen",
-            "points": 0
-          },
-          "b": {
-            "roster_id": 6,
-            "team": "Dan Hataaja",
-            "points": 0
-          },
-          "played": false,
-          "margin": null,
-          "winner": null
-        },
-        {
-          "matchup_id": 4,
-          "a": {
-            "roster_id": 1,
-            "team": "Dillon Knaggs",
-            "points": 0
-          },
-          "b": {
-            "roster_id": 5,
-            "team": "CJ Woda",
-            "points": 0
-          },
-          "played": false,
-          "margin": null,
-          "winner": null
-        }
-      ],
-      "playoff": true
-    },
-    {
-      "week": 18,
-      "played": false,
-      "games": [
-        {
-          "matchup_id": 1,
-          "a": {
-            "roster_id": 2,
-            "team": "Brian Christensen",
-            "points": 0
-          },
-          "b": {
-            "roster_id": 3,
-            "team": "Zach Johansen",
-            "points": 0
-          },
-          "played": false,
-          "margin": null,
-          "winner": null
-        },
-        {
-          "matchup_id": 2,
-          "a": {
-            "roster_id": 6,
-            "team": "Dan Hataaja",
-            "points": 0
-          },
-          "b": {
-            "roster_id": 8,
-            "team": "Noah Pieper",
-            "points": 0
-          },
-          "played": false,
-          "margin": null,
-          "winner": null
-        },
-        {
-          "matchup_id": 3,
-          "a": {
-            "roster_id": 1,
-            "team": "Dillon Knaggs",
-            "points": 0
-          },
-          "b": {
-            "roster_id": 7,
-            "team": "Timmy Thurston",
-            "points": 0
-          },
-          "played": false,
-          "margin": null,
-          "winner": null
-        },
-        {
-          "matchup_id": 4,
-          "a": {
-            "roster_id": 4,
-            "team": "Seth Halvorsen",
-            "points": 0
-          },
-          "b": {
-            "roster_id": 5,
-            "team": "CJ Woda",
-            "points": 0
-          },
-          "played": false,
-          "margin": null,
-          "winner": null
+          "played": true,
+          "margin": 4.3,
+          "winner": "Timmy Thurston"
         }
       ],
       "playoff": true

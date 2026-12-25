@@ -1,7 +1,7 @@
 {
   "name": "NoFunLeague",
   "season": 2026,
-  "status": "in_season",
+  "status": "post_season",
   "teams": 8,
   "roster_positions": [
     "QB",

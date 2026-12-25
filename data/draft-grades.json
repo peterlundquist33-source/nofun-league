@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T20:03:59+00:00",
+  "generated": "2026-12-25T19:29:19+00:00",
   "seasons": [
     2026,
     2025,
@@ -11,8 +11,8 @@
     {
       "user_id": "1002735718667612160",
       "picks": 58,
-      "value": 1067.5,
-      "value_per_pick": 18.41,
+      "value": 1060.4,
+      "value_per_pick": 18.28,
       "hit_rate": 62,
       "best": {
         "season": 2025,
@@ -44,8 +44,8 @@
     {
       "user_id": "995562801747910656",
       "picks": 59,
-      "value": 692.2,
-      "value_per_pick": 11.73,
+      "value": 685.1,
+      "value_per_pick": 11.61,
       "hit_rate": 54,
       "best": {
         "season": 2024,
@@ -77,8 +77,8 @@
     {
       "user_id": "1002721050507005952",
       "picks": 59,
-      "value": 297.8,
-      "value_per_pick": 5.05,
+      "value": 305.0,
+      "value_per_pick": 5.17,
       "hit_rate": 53,
       "best": {
         "season": 2026,
@@ -110,8 +110,8 @@
     {
       "user_id": "998002547333902336",
       "picks": 59,
-      "value": 17.6,
-      "value_per_pick": 0.3,
+      "value": 16.4,
+      "value_per_pick": 0.28,
       "hit_rate": 56,
       "best": {
         "season": 2023,
@@ -143,8 +143,8 @@
     {
       "user_id": "1002383170941161472",
       "picks": 59,
-      "value": -153.2,
-      "value_per_pick": -2.6,
+      "value": -150.4,
+      "value_per_pick": -2.55,
       "hit_rate": 39,
       "best": {
         "season": 2024,
@@ -176,8 +176,8 @@
     {
       "user_id": "1002764857709608960",
       "picks": 59,
-      "value": -226.1,
-      "value_per_pick": -3.83,
+      "value": -227.6,
+      "value_per_pick": -3.86,
       "hit_rate": 51,
       "best": {
         "season": 2023,
@@ -209,8 +209,8 @@
     {
       "user_id": "1002716154072240128",
       "picks": 58,
-      "value": -295.4,
-      "value_per_pick": -5.09,
+      "value": -297.3,
+      "value_per_pick": -5.13,
       "hit_rate": 43,
       "best": {
         "season": 2025,
@@ -242,8 +242,8 @@
     {
       "user_id": "1002720184680955904",
       "picks": 61,
-      "value": -603.1,
-      "value_per_pick": -9.89,
+      "value": -601.2,
+      "value_per_pick": -9.86,
       "hit_rate": 38,
       "best": {
         "season": 2023,
@@ -518,8 +518,8 @@
       "name": "Javonte Williams",
       "pos": "RB",
       "pts": 242.1,
-      "round_median": 99.8,
-      "value": 142.3
+      "round_median": 101.8,
+      "value": 140.3
     },
     {
       "season": 2025,

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T20:04:01+00:00",
+  "generated": "2026-12-25T19:29:23+00:00",
   "season": 2026,
   "through_week": 15,
   "allplay": [
@@ -387,7 +387,17 @@
     {
       "team": "Dan Hataaja",
       "wins": 3,
-      "losses": 1
+      "losses": 2
+    },
+    {
+      "team": "Timmy Thurston",
+      "wins": 3,
+      "losses": 2
+    },
+    {
+      "team": "Noah Pieper",
+      "wins": 3,
+      "losses": 3
     },
     {
       "team": "Seth Halvorsen",
@@ -397,26 +407,16 @@
     {
       "team": "Brian Christensen",
       "wins": 2,
-      "losses": 2
-    },
-    {
-      "team": "Timmy Thurston",
-      "wins": 2,
-      "losses": 2
-    },
-    {
-      "team": "Noah Pieper",
-      "wins": 2,
       "losses": 3
     },
     {
       "team": "Dillon Knaggs",
       "wins": 2,
-      "losses": 4
+      "losses": 5
     },
     {
       "team": "Zach Johansen",
-      "wins": 0,
+      "wins": 1,
       "losses": 3
     }
   ],
@@ -524,12 +524,12 @@
       "margin": 4.94
     },
     "low_win": {
-      "week": 13,
-      "winner": "Brian Christensen",
+      "week": 16,
+      "winner": "Timmy Thurston",
       "loser": "Dillon Knaggs",
-      "win_pts": 107.9,
-      "lose_pts": 107.0,
-      "margin": 0.9
+      "win_pts": 4.3,
+      "lose_pts": 0,
+      "margin": 4.3
     }
   },
   "weekly_board": [
