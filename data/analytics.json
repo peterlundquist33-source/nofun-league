@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T19:29:23+00:00",
+  "generated": "2026-12-28T23:40:10+00:00",
   "season": 2026,
   "through_week": 15,
   "allplay": [
@@ -382,15 +382,15 @@
     {
       "team": "CJ Woda",
       "wins": 4,
-      "losses": 0
+      "losses": 1
     },
     {
-      "team": "Dan Hataaja",
+      "team": "Seth Halvorsen",
       "wins": 3,
       "losses": 2
     },
     {
-      "team": "Timmy Thurston",
+      "team": "Dan Hataaja",
       "wins": 3,
       "losses": 2
     },
@@ -400,23 +400,23 @@
       "losses": 3
     },
     {
-      "team": "Seth Halvorsen",
+      "team": "Brian Christensen",
       "wins": 2,
       "losses": 2
     },
     {
-      "team": "Brian Christensen",
+      "team": "Timmy Thurston",
       "wins": 2,
-      "losses": 3
+      "losses": 2
     },
     {
       "team": "Dillon Knaggs",
       "wins": 2,
-      "losses": 5
+      "losses": 4
     },
     {
       "team": "Zach Johansen",
-      "wins": 1,
+      "wins": 0,
       "losses": 3
     }
   ],
@@ -428,6 +428,14 @@
       "win_pts": 180.86,
       "lose_pts": 92.52,
       "margin": 88.34
+    },
+    {
+      "week": 16,
+      "winner": "Dillon Knaggs",
+      "loser": "Timmy Thurston",
+      "win_pts": 156.84,
+      "lose_pts": 72.78,
+      "margin": 84.06
     },
     {
       "week": 12,
@@ -452,14 +460,6 @@
       "win_pts": 177.38,
       "lose_pts": 104.48,
       "margin": 72.9
-    },
-    {
-      "week": 12,
-      "winner": "Noah Pieper",
-      "loser": "CJ Woda",
-      "win_pts": 202.32,
-      "lose_pts": 130.04,
-      "margin": 72.28
     }
   ],
   "nailbiters": [
@@ -496,12 +496,12 @@
       "margin": 2.54
     },
     {
-      "week": 7,
-      "winner": "Noah Pieper",
-      "loser": "Zach Johansen",
-      "win_pts": 137.02,
-      "lose_pts": 133.42,
-      "margin": 3.6
+      "week": 16,
+      "winner": "Seth Halvorsen",
+      "loser": "CJ Woda",
+      "win_pts": 111.48,
+      "lose_pts": 108.24,
+      "margin": 3.24
     }
   ],
   "records": {
@@ -524,12 +524,12 @@
       "margin": 4.94
     },
     "low_win": {
-      "week": 16,
-      "winner": "Timmy Thurston",
+      "week": 13,
+      "winner": "Brian Christensen",
       "loser": "Dillon Knaggs",
-      "win_pts": 4.3,
-      "lose_pts": 0,
-      "margin": 4.3
+      "win_pts": 107.9,
+      "lose_pts": 107.0,
+      "margin": 0.9
     }
   },
   "weekly_board": [

@@ -4,6 +4,32 @@
     {
       "week": 16,
       "type": "free_agent",
+      "created": 1798493654363,
+      "teams": [
+        "Zach Johansen"
+      ],
+      "adds": {
+        "13285": "Zach Johansen"
+      },
+      "drops": {},
+      "faab": null
+    },
+    {
+      "week": 16,
+      "type": "free_agent",
+      "created": 1798320458991,
+      "teams": [
+        "Zach Johansen"
+      ],
+      "adds": {
+        "4147": "Zach Johansen"
+      },
+      "drops": {},
+      "faab": null
+    },
+    {
+      "week": 16,
+      "type": "free_agent",
       "created": 1798212781225,
       "teams": [
         "CJ Woda"

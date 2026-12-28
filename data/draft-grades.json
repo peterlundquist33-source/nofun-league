@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T19:29:19+00:00",
+  "generated": "2026-12-28T23:40:09+00:00",
   "seasons": [
     2026,
     2025,
@@ -11,9 +11,9 @@
     {
       "user_id": "1002735718667612160",
       "picks": 58,
-      "value": 1060.4,
-      "value_per_pick": 18.28,
-      "hit_rate": 62,
+      "value": 1044.6,
+      "value_per_pick": 18.01,
+      "hit_rate": 64,
       "best": {
         "season": 2025,
         "round": 10,
@@ -28,24 +28,24 @@
         "value": 262.5
       },
       "worst": {
-        "season": 2026,
-        "round": 13,
-        "pick": 101,
+        "season": 2023,
+        "round": 10,
+        "pick": 74,
         "user_id": "1002735718667612160",
         "team": "CJ Woda",
-        "player_id": "8408",
-        "name": "Jordan Mason",
-        "pos": "RB",
-        "pts": 53.2,
-        "round_median": 179.7,
-        "value": -126.5
+        "player_id": "5937",
+        "name": "Diontae Johnson",
+        "pos": "WR",
+        "pts": 52.5,
+        "round_median": 175.9,
+        "value": -123.4
       }
     },
     {
       "user_id": "995562801747910656",
       "picks": 59,
-      "value": 685.1,
-      "value_per_pick": 11.61,
+      "value": 733.1,
+      "value_per_pick": 12.43,
       "hit_rate": 54,
       "best": {
         "season": 2024,
@@ -77,8 +77,8 @@
     {
       "user_id": "1002721050507005952",
       "picks": 59,
-      "value": 305.0,
-      "value_per_pick": 5.17,
+      "value": 290.9,
+      "value_per_pick": 4.93,
       "hit_rate": 53,
       "best": {
         "season": 2026,
@@ -89,9 +89,9 @@
         "player_id": "7594",
         "name": "Chuba Hubbard",
         "pos": "RB",
-        "pts": 329.5,
-        "round_median": 92.1,
-        "value": 237.4
+        "pts": 347.2,
+        "round_median": 98.7,
+        "value": 248.5
       },
       "worst": {
         "season": 2026,
@@ -103,28 +103,28 @@
         "name": "Philadelphia Eagles",
         "pos": "DEF",
         "pts": 14.0,
-        "round_median": 179.7,
-        "value": -165.7
+        "round_median": 183.2,
+        "value": -169.2
       }
     },
     {
       "user_id": "998002547333902336",
       "picks": 59,
-      "value": 16.4,
-      "value_per_pick": 0.28,
-      "hit_rate": 56,
+      "value": 52.0,
+      "value_per_pick": 0.88,
+      "hit_rate": 54,
       "best": {
-        "season": 2023,
-        "round": 12,
-        "pick": 92,
+        "season": 2026,
+        "round": 10,
+        "pick": 77,
         "user_id": "998002547333902336",
         "team": "Dillon Knaggs",
-        "player_id": "8154",
-        "name": "Brian Robinson Jr.",
+        "player_id": "5967",
+        "name": "Tony Pollard",
         "pos": "RB",
-        "pts": 198.1,
-        "round_median": 35.4,
-        "value": 162.8
+        "pts": 240.4,
+        "round_median": 69.1,
+        "value": 171.3
       },
       "worst": {
         "season": 2026,
@@ -136,15 +136,15 @@
         "name": "De'Von Achane",
         "pos": "RB",
         "pts": 24.6,
-        "round_median": 203.9,
-        "value": -179.3
+        "round_median": 209.2,
+        "value": -184.6
       }
     },
     {
       "user_id": "1002383170941161472",
       "picks": 59,
-      "value": -150.4,
-      "value_per_pick": -2.55,
+      "value": -156.1,
+      "value_per_pick": -2.65,
       "hit_rate": 39,
       "best": {
         "season": 2024,
@@ -176,8 +176,8 @@
     {
       "user_id": "1002764857709608960",
       "picks": 59,
-      "value": -227.6,
-      "value_per_pick": -3.86,
+      "value": -212.6,
+      "value_per_pick": -3.6,
       "hit_rate": 51,
       "best": {
         "season": 2023,
@@ -209,8 +209,8 @@
     {
       "user_id": "1002716154072240128",
       "picks": 58,
-      "value": -297.3,
-      "value_per_pick": -5.13,
+      "value": -267.9,
+      "value_per_pick": -4.62,
       "hit_rate": 43,
       "best": {
         "season": 2025,
@@ -242,8 +242,8 @@
     {
       "user_id": "1002720184680955904",
       "picks": 61,
-      "value": -601.2,
-      "value_per_pick": -9.86,
+      "value": -594.5,
+      "value_per_pick": -9.75,
       "hit_rate": 38,
       "best": {
         "season": 2023,
@@ -309,9 +309,9 @@
       "player_id": "7594",
       "name": "Chuba Hubbard",
       "pos": "RB",
-      "pts": 329.5,
-      "round_median": 92.1,
-      "value": 237.4
+      "pts": 347.2,
+      "round_median": 98.7,
+      "value": 248.5
     },
     {
       "season": 2025,
@@ -392,6 +392,19 @@
       "value": 172.2
     },
     {
+      "season": 2026,
+      "round": 10,
+      "pick": 77,
+      "user_id": "998002547333902336",
+      "team": "Dillon Knaggs",
+      "player_id": "5967",
+      "name": "Tony Pollard",
+      "pos": "RB",
+      "pts": 240.4,
+      "round_median": 69.1,
+      "value": 171.3
+    },
+    {
       "season": 2023,
       "round": 12,
       "pick": 92,
@@ -444,19 +457,6 @@
       "value": 151.2
     },
     {
-      "season": 2026,
-      "round": 10,
-      "pick": 77,
-      "user_id": "998002547333902336",
-      "team": "Dillon Knaggs",
-      "player_id": "5967",
-      "name": "Tony Pollard",
-      "pos": "RB",
-      "pts": 219.9,
-      "round_median": 69.1,
-      "value": 150.8
-    },
-    {
       "season": 2023,
       "round": 1,
       "pick": 2,
@@ -496,6 +496,19 @@
       "value": 149.1
     },
     {
+      "season": 2026,
+      "round": 7,
+      "pick": 51,
+      "user_id": "995562801747910656",
+      "team": "Timmy Thurston",
+      "player_id": "6770",
+      "name": "Joe Burrow",
+      "pos": "QB",
+      "pts": 333.9,
+      "round_median": 186.5,
+      "value": 147.4
+    },
+    {
       "season": 2024,
       "round": 11,
       "pick": 85,
@@ -517,22 +530,9 @@
       "player_id": "7588",
       "name": "Javonte Williams",
       "pos": "RB",
-      "pts": 242.1,
-      "round_median": 101.8,
-      "value": 140.3
-    },
-    {
-      "season": 2025,
-      "round": 8,
-      "pick": 57,
-      "user_id": "1002721050507005952",
-      "team": "Noah Pieper",
-      "player_id": "4892",
-      "name": "Baker Mayfield",
-      "pos": "QB",
-      "pts": 260.8,
-      "round_median": 122.4,
-      "value": 138.4
+      "pts": 248.0,
+      "round_median": 108.6,
+      "value": 139.4
     }
   ],
   "busts": [
@@ -550,6 +550,19 @@
       "value": -223.4
     },
     {
+      "season": 2026,
+      "round": 1,
+      "pick": 4,
+      "user_id": "998002547333902336",
+      "team": "Dillon Knaggs",
+      "player_id": "9226",
+      "name": "De'Von Achane",
+      "pos": "RB",
+      "pts": 24.6,
+      "round_median": 209.2,
+      "value": -184.6
+    },
+    {
       "season": 2023,
       "round": 6,
       "pick": 47,
@@ -561,19 +574,6 @@
       "pts": 44.1,
       "round_median": 225.3,
       "value": -181.2
-    },
-    {
-      "season": 2026,
-      "round": 1,
-      "pick": 4,
-      "user_id": "998002547333902336",
-      "team": "Dillon Knaggs",
-      "player_id": "9226",
-      "name": "De'Von Achane",
-      "pos": "RB",
-      "pts": 24.6,
-      "round_median": 203.9,
-      "value": -179.3
     },
     {
       "season": 2023,
@@ -615,6 +615,19 @@
       "value": -170.5
     },
     {
+      "season": 2026,
+      "round": 13,
+      "pick": 103,
+      "user_id": "1002721050507005952",
+      "team": "Noah Pieper",
+      "player_id": "PHI",
+      "name": "Philadelphia Eagles",
+      "pos": "DEF",
+      "pts": 14.0,
+      "round_median": 183.2,
+      "value": -169.2
+    },
+    {
       "season": 2023,
       "round": 8,
       "pick": 64,
@@ -626,19 +639,6 @@
       "pts": 16.0,
       "round_median": 184.9,
       "value": -168.9
-    },
-    {
-      "season": 2026,
-      "round": 13,
-      "pick": 103,
-      "user_id": "1002721050507005952",
-      "team": "Noah Pieper",
-      "player_id": "PHI",
-      "name": "Philadelphia Eagles",
-      "pos": "DEF",
-      "pts": 14.0,
-      "round_median": 179.7,
-      "value": -165.7
     },
     {
       "season": 2023,
@@ -771,19 +771,6 @@
       "value": -132.0
     },
     {
-      "season": 2026,
-      "round": 13,
-      "pick": 101,
-      "user_id": "1002735718667612160",
-      "team": "CJ Woda",
-      "player_id": "8408",
-      "name": "Jordan Mason",
-      "pos": "RB",
-      "pts": 53.2,
-      "round_median": 179.7,
-      "value": -126.5
-    },
-    {
       "season": 2023,
       "round": 10,
       "pick": 77,
@@ -795,6 +782,19 @@
       "pts": 50.2,
       "round_median": 175.9,
       "value": -125.7
+    },
+    {
+      "season": 2023,
+      "round": 10,
+      "pick": 74,
+      "user_id": "1002735718667612160",
+      "team": "CJ Woda",
+      "player_id": "5937",
+      "name": "Diontae Johnson",
+      "pos": "WR",
+      "pts": 52.5,
+      "round_median": 175.9,
+      "value": -123.4
     }
   ]
 }
