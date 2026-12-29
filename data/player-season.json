@@ -11,20 +11,20 @@
       "started": 6
     },
     "11566": {
-      "pts": 188.96,
-      "weeks": 12,
+      "pts": 202.38,
+      "weeks": 13,
       "owners": {
-        "Dillon Knaggs": 188.96
+        "Dillon Knaggs": 202.38
       },
       "started": 3
     },
     "12527": {
-      "pts": 226.4,
-      "weeks": 14,
+      "pts": 252.1,
+      "weeks": 15,
       "owners": {
-        "Dillon Knaggs": 226.4
+        "Dillon Knaggs": 252.1
       },
-      "started": 14
+      "started": 15
     },
     "5022": {
       "pts": 80.7,
@@ -42,36 +42,36 @@
       }
     },
     "5967": {
-      "pts": 219.9,
-      "weeks": 14,
+      "pts": 240.4,
+      "weeks": 15,
       "owners": {
-        "Dillon Knaggs": 219.9
+        "Dillon Knaggs": 240.4
       },
-      "started": 5
+      "started": 6
     },
     "7523": {
-      "pts": 220.88,
-      "weeks": 13,
+      "pts": 234.52,
+      "weeks": 14,
       "owners": {
-        "Dillon Knaggs": 220.88
+        "Dillon Knaggs": 234.52
       },
-      "started": 11
+      "started": 12
     },
     "7564": {
-      "pts": 275.7,
-      "weeks": 14,
+      "pts": 289.7,
+      "weeks": 15,
       "owners": {
-        "Dillon Knaggs": 275.7
+        "Dillon Knaggs": 289.7
       },
-      "started": 14
+      "started": 15
     },
     "7611": {
-      "pts": 196.7,
-      "weeks": 14,
+      "pts": 205.1,
+      "weeks": 15,
       "owners": {
-        "Dillon Knaggs": 196.7
+        "Dillon Knaggs": 205.1
       },
-      "started": 9
+      "started": 10
     },
     "8110": {
       "pts": 46.4,
@@ -90,29 +90,29 @@
       "started": 12
     },
     "8146": {
-      "pts": 174.9,
-      "weeks": 13,
-      "owners": {
-        "Dillon Knaggs": 174.9
-      },
-      "started": 13
-    },
-    "8155": {
-      "pts": 104.8,
-      "weeks": 9,
-      "owners": {
-        "Dillon Knaggs": 104.8
-      },
-      "started": 5
-    },
-    "8167": {
-      "pts": 254.8,
+      "pts": 200.5,
       "weeks": 14,
       "owners": {
-        "Dillon Knaggs": 183.6,
-        "Zach Johansen": 71.2
+        "Dillon Knaggs": 200.5
       },
-      "started": 13
+      "started": 14
+    },
+    "8155": {
+      "pts": 112.8,
+      "weeks": 10,
+      "owners": {
+        "Dillon Knaggs": 112.8
+      },
+      "started": 6
+    },
+    "8167": {
+      "pts": 264.86,
+      "weeks": 15,
+      "owners": {
+        "Dillon Knaggs": 183.6,
+        "Zach Johansen": 81.26
+      },
+      "started": 14
     },
     "9226": {
       "pts": 24.6,
@@ -134,20 +134,20 @@
       "started": 7
     },
     "10859": {
-      "pts": 136.7,
-      "weeks": 14,
+      "pts": 142.2,
+      "weeks": 15,
       "owners": {
-        "Brian Christensen": 136.7
+        "Brian Christensen": 142.2
       },
       "started": 10
     },
     "11635": {
-      "pts": 94.2,
-      "weeks": 8,
+      "pts": 104.4,
+      "weeks": 9,
       "owners": {
         "Brian Christensen": 36.3,
         "CJ Woda": 12.6,
-        "Zach Johansen": 45.3
+        "Zach Johansen": 55.5
       },
       "started": 5
     },
@@ -160,20 +160,20 @@
       "started": 5
     },
     "12481": {
-      "pts": 136.1,
-      "weeks": 11,
+      "pts": 140.4,
+      "weeks": 12,
       "owners": {
         "Brian Christensen": 103.4,
-        "Zach Johansen": 32.7
+        "Zach Johansen": 37.0
       },
       "started": 9
     },
     "12489": {
-      "pts": 94.2,
-      "weeks": 8,
+      "pts": 107.4,
+      "weeks": 9,
       "owners": {
         "Brian Christensen": 67.4,
-        "Seth Halvorsen": 26.8
+        "Seth Halvorsen": 40.0
       },
       "started": 1
     },
@@ -186,20 +186,20 @@
       "started": 10
     },
     "4046": {
-      "pts": 243.1,
-      "weeks": 14,
+      "pts": 256.94,
+      "weeks": 15,
       "owners": {
-        "Brian Christensen": 243.1
+        "Brian Christensen": 256.94
       },
       "started": 4
     },
     "4217": {
-      "pts": 199.2,
-      "weeks": 14,
+      "pts": 203.9,
+      "weeks": 15,
       "owners": {
-        "Brian Christensen": 199.2
+        "Brian Christensen": 203.9
       },
-      "started": 9
+      "started": 10
     },
     "4881": {
       "pts": 79.08,
@@ -228,20 +228,20 @@
       "started": 1
     },
     "8148": {
-      "pts": 196.7,
-      "weeks": 14,
+      "pts": 212.7,
+      "weeks": 15,
       "owners": {
-        "Brian Christensen": 196.7
-      },
-      "started": 12
-    },
-    "8150": {
-      "pts": 200.7,
-      "weeks": 14,
-      "owners": {
-        "Brian Christensen": 200.7
+        "Brian Christensen": 212.7
       },
       "started": 13
+    },
+    "8150": {
+      "pts": 211.3,
+      "weeks": 15,
+      "owners": {
+        "Brian Christensen": 211.3
+      },
+      "started": 14
     },
     "9493": {
       "pts": 173.6,
@@ -260,13 +260,13 @@
       "started": 14
     },
     "10229": {
-      "pts": 112.0,
-      "weeks": 11,
+      "pts": 131.6,
+      "weeks": 12,
       "owners": {
         "Zach Johansen": 90.7,
-        "Brian Christensen": 21.3
+        "Brian Christensen": 40.9
       },
-      "started": 10
+      "started": 11
     },
     "10232": {
       "pts": 94.78,
@@ -286,20 +286,20 @@
       "started": 7
     },
     "11586": {
-      "pts": 115.1,
-      "weeks": 7,
+      "pts": 130.6,
+      "weeks": 8,
       "owners": {
-        "Zach Johansen": 115.1
+        "Zach Johansen": 130.6
       },
-      "started": 5
+      "started": 6
     },
     "12507": {
-      "pts": 142.3,
-      "weeks": 14,
+      "pts": 153.1,
+      "weeks": 15,
       "owners": {
-        "Zach Johansen": 142.3
+        "Zach Johansen": 153.1
       },
-      "started": 8
+      "started": 9
     },
     "12508": {
       "pts": 27.4,
@@ -310,21 +310,21 @@
       "started": 1
     },
     "13287": {
-      "pts": 53.4,
-      "weeks": 6,
+      "pts": 67.2,
+      "weeks": 7,
       "owners": {
         "Zach Johansen": 51.1,
-        "CJ Woda": 2.3
+        "CJ Woda": 16.1
       },
       "started": 3
     },
     "1466": {
-      "pts": 181.4,
-      "weeks": 14,
+      "pts": 193.4,
+      "weeks": 15,
       "owners": {
-        "Zach Johansen": 181.4
+        "Zach Johansen": 193.4
       },
-      "started": 12
+      "started": 13
     },
     "5846": {
       "pts": 90.0,
@@ -335,30 +335,30 @@
       "started": 5
     },
     "6790": {
-      "pts": 214.9,
-      "weeks": 13,
+      "pts": 236.9,
+      "weeks": 14,
       "owners": {
         "Zach Johansen": 165.7,
-        "Brian Christensen": 49.2
+        "Brian Christensen": 71.2
       },
-      "started": 13
+      "started": 14
     },
     "7526": {
-      "pts": 112.7,
-      "weeks": 12,
+      "pts": 122.6,
+      "weeks": 13,
       "owners": {
         "Zach Johansen": 82.0,
-        "Dillon Knaggs": 30.7
+        "Dillon Knaggs": 40.6
       },
       "started": 3
     },
     "7547": {
-      "pts": 263.4,
-      "weeks": 14,
+      "pts": 278.8,
+      "weeks": 15,
       "owners": {
-        "Zach Johansen": 263.4
+        "Zach Johansen": 278.8
       },
-      "started": 14
+      "started": 15
     },
     "8259": {
       "pts": 3.0,
@@ -369,18 +369,18 @@
       "started": 2
     },
     "SEA": {
-      "pts": 122.0,
-      "weeks": 13,
+      "pts": 131.0,
+      "weeks": 14,
       "owners": {
-        "Zach Johansen": 122.0
+        "Zach Johansen": 131.0
       },
-      "started": 11
+      "started": 12
     },
     "11560": {
-      "pts": 220.56,
-      "weeks": 11,
+      "pts": 227.96,
+      "weeks": 12,
       "owners": {
-        "Seth Halvorsen": 220.56
+        "Seth Halvorsen": 227.96
       },
       "started": 6
     },
@@ -400,12 +400,12 @@
       }
     },
     "11786": {
-      "pts": 147.0,
-      "weeks": 14,
+      "pts": 165.0,
+      "weeks": 15,
       "owners": {
-        "Seth Halvorsen": 147.0
+        "Seth Halvorsen": 165.0
       },
-      "started": 14
+      "started": 15
     },
     "5045": {
       "pts": 38.8,
@@ -423,12 +423,12 @@
       "started": 6
     },
     "6786": {
-      "pts": 297.6,
-      "weeks": 14,
+      "pts": 308.8,
+      "weeks": 15,
       "owners": {
-        "Seth Halvorsen": 297.6
+        "Seth Halvorsen": 308.8
       },
-      "started": 14
+      "started": 15
     },
     "6806": {
       "pts": 62.5,
@@ -446,45 +446,45 @@
       "started": 4
     },
     "7543": {
-      "pts": 99.5,
-      "weeks": 9,
+      "pts": 106.2,
+      "weeks": 10,
       "owners": {
-        "Seth Halvorsen": 99.5
+        "Seth Halvorsen": 106.2
       },
       "started": 5
     },
     "8130": {
-      "pts": 231.5,
-      "weeks": 14,
+      "pts": 235.7,
+      "weeks": 15,
       "owners": {
-        "Seth Halvorsen": 231.5
+        "Seth Halvorsen": 235.7
       },
-      "started": 14
+      "started": 15
     },
     "8132": {
-      "pts": 117.8,
-      "weeks": 11,
+      "pts": 133.3,
+      "weeks": 12,
       "owners": {
         "Seth Halvorsen": 12.9,
-        "Timmy Thurston": 104.9
+        "Timmy Thurston": 120.4
       },
       "started": 4
     },
     "8144": {
-      "pts": 235.4,
-      "weeks": 14,
+      "pts": 252.3,
+      "weeks": 15,
       "owners": {
-        "Seth Halvorsen": 235.4
+        "Seth Halvorsen": 252.3
       },
-      "started": 14
+      "started": 15
     },
     "9221": {
-      "pts": 383.1,
-      "weeks": 13,
+      "pts": 407.5,
+      "weeks": 14,
       "owners": {
-        "Seth Halvorsen": 383.1
+        "Seth Halvorsen": 407.5
       },
-      "started": 13
+      "started": 14
     },
     "DET": {
       "pts": 36.0,
@@ -497,12 +497,12 @@
       "started": 4
     },
     "11533": {
-      "pts": 117.0,
-      "weeks": 14,
+      "pts": 125.0,
+      "weeks": 15,
       "owners": {
-        "CJ Woda": 117.0
+        "CJ Woda": 125.0
       },
-      "started": 14
+      "started": 15
     },
     "11583": {
       "pts": 9.3,
@@ -519,12 +519,12 @@
       }
     },
     "12519": {
-      "pts": 190.9,
-      "weeks": 14,
+      "pts": 196.1,
+      "weeks": 15,
       "owners": {
-        "CJ Woda": 190.9
+        "CJ Woda": 196.1
       },
-      "started": 12
+      "started": 13
     },
     "13279": {
       "pts": 172.2,
@@ -535,12 +535,12 @@
       "started": 5
     },
     "13298": {
-      "pts": 77.4,
-      "weeks": 7,
+      "pts": 82.9,
+      "weeks": 8,
       "owners": {
         "CJ Woda": 7.8,
         "Zach Johansen": 6.7,
-        "Seth Halvorsen": 62.9
+        "Seth Halvorsen": 68.4
       },
       "started": 2
     },
@@ -553,12 +553,12 @@
       "started": 6
     },
     "3198": {
-      "pts": 211.98,
-      "weeks": 14,
+      "pts": 212.38,
+      "weeks": 15,
       "owners": {
-        "CJ Woda": 211.98
+        "CJ Woda": 212.38
       },
-      "started": 14
+      "started": 15
     },
     "421": {
       "pts": 142.86,
@@ -578,27 +578,27 @@
       "started": 11
     },
     "4984": {
-      "pts": 328.08,
-      "weeks": 14,
+      "pts": 354.22,
+      "weeks": 15,
       "owners": {
-        "CJ Woda": 328.08
+        "CJ Woda": 354.22
       },
-      "started": 14
+      "started": 15
     },
     "7588": {
-      "pts": 242.1,
-      "weeks": 14,
+      "pts": 248.0,
+      "weeks": 15,
       "owners": {
-        "CJ Woda": 242.1
+        "CJ Woda": 248.0
       },
-      "started": 14
+      "started": 15
     },
     "8408": {
-      "pts": 53.2,
-      "weeks": 7,
+      "pts": 61.7,
+      "weeks": 8,
       "owners": {
         "CJ Woda": 26.9,
-        "Dillon Knaggs": 26.3
+        "Dillon Knaggs": 34.8
       },
       "started": 2
     },
@@ -611,58 +611,58 @@
       "started": 12
     },
     "9488": {
-      "pts": 354.76,
-      "weeks": 14,
+      "pts": 381.96,
+      "weeks": 15,
       "owners": {
-        "CJ Woda": 354.76
+        "CJ Woda": 381.96
       },
-      "started": 14
+      "started": 15
     },
     "DEN": {
-      "pts": 104.0,
-      "weeks": 14,
+      "pts": 113.0,
+      "weeks": 15,
       "owners": {
-        "CJ Woda": 104.0
+        "CJ Woda": 113.0
       },
       "started": 14
     },
     "10236": {
-      "pts": 119.5,
-      "weeks": 13,
+      "pts": 137.6,
+      "weeks": 14,
       "owners": {
-        "Dan Hataaja": 119.5
+        "Dan Hataaja": 137.6
       },
       "started": 6
     },
     "11646": {
-      "pts": 147.0,
-      "weeks": 13,
+      "pts": 161.8,
+      "weeks": 14,
       "owners": {
-        "Dan Hataaja": 147.0
+        "Dan Hataaja": 161.8
       },
       "started": 8
     },
     "12512": {
-      "pts": 127.2,
-      "weeks": 11,
+      "pts": 132.2,
+      "weeks": 12,
       "owners": {
-        "Dan Hataaja": 127.2
+        "Dan Hataaja": 132.2
       },
       "started": 8
     },
     "12526": {
-      "pts": 238.4,
-      "weeks": 14,
+      "pts": 260.1,
+      "weeks": 15,
       "owners": {
-        "Dan Hataaja": 238.4
+        "Dan Hataaja": 260.1
       },
-      "started": 12
+      "started": 13
     },
     "12534": {
-      "pts": 113.9,
-      "weeks": 9,
+      "pts": 122.2,
+      "weeks": 10,
       "owners": {
-        "Dan Hataaja": 113.9
+        "Dan Hataaja": 122.2
       },
       "started": 2
     },
@@ -676,12 +676,12 @@
       "started": 12
     },
     "4034": {
-      "pts": 312.9,
-      "weeks": 14,
+      "pts": 322.6,
+      "weeks": 15,
       "owners": {
-        "Dan Hataaja": 312.9
+        "Dan Hataaja": 322.6
       },
-      "started": 14
+      "started": 15
     },
     "4037": {
       "pts": 43.5,
@@ -701,12 +701,12 @@
       "started": 2
     },
     "6794": {
-      "pts": 216.3,
-      "weeks": 13,
+      "pts": 228.2,
+      "weeks": 14,
       "owners": {
-        "Dan Hataaja": 216.3
+        "Dan Hataaja": 228.2
       },
-      "started": 13
+      "started": 14
     },
     "6904": {
       "pts": 80.02,
@@ -717,66 +717,66 @@
       "started": 5
     },
     "9487": {
-      "pts": 164.4,
-      "weeks": 11,
-      "owners": {
-        "Dan Hataaja": 164.4
-      },
-      "started": 9
-    },
-    "9997": {
-      "pts": 206.5,
+      "pts": 165.8,
       "weeks": 12,
       "owners": {
-        "Dan Hataaja": 206.5
+        "Dan Hataaja": 165.8
+      },
+      "started": 10
+    },
+    "9997": {
+      "pts": 217.4,
+      "weeks": 13,
+      "owners": {
+        "Dan Hataaja": 217.4
+      },
+      "started": 13
+    },
+    "MIN": {
+      "pts": 159.0,
+      "weeks": 14,
+      "owners": {
+        "Dan Hataaja": 159.0
+      },
+      "started": 15
+    },
+    "11632": {
+      "pts": 213.7,
+      "weeks": 15,
+      "owners": {
+        "Timmy Thurston": 213.7
       },
       "started": 12
     },
-    "MIN": {
-      "pts": 152.0,
-      "weeks": 13,
-      "owners": {
-        "Dan Hataaja": 152.0
-      },
-      "started": 14
-    },
-    "11632": {
-      "pts": 207.1,
+    "11792": {
+      "pts": 140.0,
       "weeks": 14,
       "owners": {
-        "Timmy Thurston": 207.1
+        "Timmy Thurston": 140.0
       },
-      "started": 11
-    },
-    "11792": {
-      "pts": 134.0,
-      "weeks": 13,
-      "owners": {
-        "Timmy Thurston": 134.0
-      },
-      "started": 14
+      "started": 15
     },
     "12490": {
-      "pts": 183.6,
-      "weeks": 12,
+      "pts": 195.1,
+      "weeks": 13,
       "owners": {
-        "Timmy Thurston": 183.6
+        "Timmy Thurston": 195.1
       },
-      "started": 8
+      "started": 9
     },
     "12514": {
-      "pts": 125.9,
-      "weeks": 12,
+      "pts": 148.8,
+      "weeks": 13,
       "owners": {
-        "Timmy Thurston": 125.9
+        "Timmy Thurston": 148.8
       },
       "started": 5
     },
     "12518": {
-      "pts": 120.9,
-      "weeks": 12,
+      "pts": 142.2,
+      "weeks": 13,
       "owners": {
-        "Timmy Thurston": 120.9
+        "Timmy Thurston": 142.2
       },
       "started": 9
     },
@@ -789,28 +789,28 @@
       "started": 1
     },
     "4983": {
-      "pts": 162.3,
-      "weeks": 12,
+      "pts": 176.3,
+      "weeks": 13,
       "owners": {
-        "Timmy Thurston": 162.3
-      },
-      "started": 12
-    },
-    "6770": {
-      "pts": 312.44,
-      "weeks": 14,
-      "owners": {
-        "Timmy Thurston": 312.44
-      },
-      "started": 10
-    },
-    "6813": {
-      "pts": 238.6,
-      "weeks": 14,
-      "owners": {
-        "Timmy Thurston": 238.6
+        "Timmy Thurston": 176.3
       },
       "started": 13
+    },
+    "6770": {
+      "pts": 333.92,
+      "weeks": 15,
+      "owners": {
+        "Timmy Thurston": 333.92
+      },
+      "started": 11
+    },
+    "6813": {
+      "pts": 252.1,
+      "weeks": 15,
+      "owners": {
+        "Timmy Thurston": 252.1
+      },
+      "started": 14
     },
     "6819": {
       "pts": 15.9,
@@ -820,20 +820,20 @@
       }
     },
     "7569": {
-      "pts": 175.5,
-      "weeks": 12,
+      "pts": 179.8,
+      "weeks": 13,
       "owners": {
-        "Timmy Thurston": 175.5
+        "Timmy Thurston": 179.8
       },
-      "started": 11
+      "started": 12
     },
     "8131": {
-      "pts": 207.3,
-      "weeks": 14,
+      "pts": 229.9,
+      "weeks": 15,
       "owners": {
-        "Timmy Thurston": 207.3
+        "Timmy Thurston": 229.9
       },
-      "started": 6
+      "started": 7
     },
     "9224": {
       "pts": 184.7,
@@ -841,23 +841,23 @@
       "owners": {
         "Timmy Thurston": 184.7
       },
-      "started": 14
+      "started": 15
     },
     "9500": {
-      "pts": 124.5,
-      "weeks": 15,
+      "pts": 130.7,
+      "weeks": 16,
       "owners": {
-        "Timmy Thurston": 124.5
+        "Timmy Thurston": 130.7
       },
       "started": 6
     },
     "LAR": {
-      "pts": 104.0,
-      "weeks": 13,
+      "pts": 106.0,
+      "weeks": 14,
       "owners": {
-        "Timmy Thurston": 104.0
+        "Timmy Thurston": 106.0
       },
-      "started": 14
+      "started": 15
     },
     "10222": {
       "pts": 6.4,
@@ -875,27 +875,27 @@
       "started": 11
     },
     "11620": {
-      "pts": 166.7,
-      "weeks": 13,
-      "owners": {
-        "Noah Pieper": 60.1,
-        "Brian Christensen": 106.6
-      },
-      "started": 6
-    },
-    "12506": {
-      "pts": 175.3,
+      "pts": 176.3,
       "weeks": 14,
       "owners": {
-        "Noah Pieper": 175.3
+        "Noah Pieper": 60.1,
+        "Brian Christensen": 116.2
       },
-      "started": 12
+      "started": 7
+    },
+    "12506": {
+      "pts": 186.2,
+      "weeks": 15,
+      "owners": {
+        "Noah Pieper": 186.2
+      },
+      "started": 13
     },
     "2449": {
-      "pts": 159.9,
-      "weeks": 13,
+      "pts": 161.6,
+      "weeks": 14,
       "owners": {
-        "Noah Pieper": 159.9
+        "Noah Pieper": 161.6
       }
     },
     "2747": {
@@ -917,58 +917,58 @@
       "started": 1
     },
     "6801": {
-      "pts": 212.9,
-      "weeks": 12,
-      "owners": {
-        "Noah Pieper": 212.9
-      },
-      "started": 11
-    },
-    "7525": {
-      "pts": 157.0,
-      "weeks": 8,
-      "owners": {
-        "Noah Pieper": 157.0
-      },
-      "started": 7
-    },
-    "7594": {
-      "pts": 329.5,
-      "weeks": 14,
-      "owners": {
-        "Noah Pieper": 329.5
-      },
-      "started": 11
-    },
-    "8137": {
-      "pts": 202.6,
+      "pts": 220.2,
       "weeks": 13,
       "owners": {
-        "Noah Pieper": 202.6
-      },
-      "started": 14
-    },
-    "8138": {
-      "pts": 259.3,
-      "weeks": 14,
-      "owners": {
-        "Noah Pieper": 259.3
-      },
-      "started": 14
-    },
-    "8151": {
-      "pts": 250.7,
-      "weeks": 11,
-      "owners": {
-        "Noah Pieper": 250.7
+        "Noah Pieper": 220.2
       },
       "started": 12
     },
-    "8228": {
-      "pts": 186.4,
+    "7525": {
+      "pts": 164.4,
+      "weeks": 9,
+      "owners": {
+        "Noah Pieper": 164.4
+      },
+      "started": 8
+    },
+    "7594": {
+      "pts": 347.2,
+      "weeks": 15,
+      "owners": {
+        "Noah Pieper": 347.2
+      },
+      "started": 12
+    },
+    "8137": {
+      "pts": 233.9,
       "weeks": 14,
       "owners": {
-        "Noah Pieper": 186.4
+        "Noah Pieper": 233.9
+      },
+      "started": 15
+    },
+    "8138": {
+      "pts": 272.9,
+      "weeks": 15,
+      "owners": {
+        "Noah Pieper": 272.9
+      },
+      "started": 15
+    },
+    "8151": {
+      "pts": 267.8,
+      "weeks": 12,
+      "owners": {
+        "Noah Pieper": 267.8
+      },
+      "started": 13
+    },
+    "8228": {
+      "pts": 190.5,
+      "weeks": 15,
+      "owners": {
+        "Noah Pieper": 190.5
       },
       "started": 8
     },
@@ -981,32 +981,32 @@
       "started": 4
     },
     "SF": {
-      "pts": 80.0,
-      "weeks": 7,
+      "pts": 86.0,
+      "weeks": 8,
       "owners": {
         "Dillon Knaggs": 10.0,
         "Dan Hataaja": 5.0,
         "Brian Christensen": 21.0,
-        "Noah Pieper": 44.0
+        "Noah Pieper": 50.0
       },
-      "started": 7
+      "started": 8
     },
     "4199": {
-      "pts": 146.5,
-      "weeks": 13,
+      "pts": 159.0,
+      "weeks": 14,
       "owners": {
-        "Brian Christensen": 146.5
+        "Brian Christensen": 159.0
       },
-      "started": 7
+      "started": 8
     },
     "TB": {
-      "pts": 20.0,
-      "weeks": 3,
+      "pts": 32.0,
+      "weeks": 4,
       "owners": {
-        "Brian Christensen": 9.0,
+        "Brian Christensen": 21.0,
         "Zach Johansen": 11.0
       },
-      "started": 3
+      "started": 4
     },
     "12529": {
       "pts": 21.7,
@@ -1023,37 +1023,37 @@
       }
     },
     "12517": {
-      "pts": 94.7,
-      "weeks": 10,
+      "pts": 99.9,
+      "weeks": 11,
       "owners": {
-        "Seth Halvorsen": 94.7
+        "Seth Halvorsen": 99.9
       },
-      "started": 9
+      "started": 10
     },
     "BAL": {
-      "pts": 30.0,
-      "weeks": 4,
+      "pts": 42.0,
+      "weeks": 5,
       "owners": {
         "Seth Halvorsen": 5.0,
-        "Dillon Knaggs": 9.0,
+        "Dillon Knaggs": 21.0,
         "Brian Christensen": 16.0
       },
-      "started": 4
+      "started": 5
     },
     "12533": {
-      "pts": 60.0,
-      "weeks": 7,
+      "pts": 81.2,
+      "weeks": 8,
       "owners": {
-        "CJ Woda": 60.0
+        "CJ Woda": 81.2
       },
       "started": 2
     },
     "8134": {
-      "pts": 78.9,
-      "weeks": 6,
+      "pts": 102.2,
+      "weeks": 7,
       "owners": {
         "CJ Woda": 32.6,
-        "Zach Johansen": 46.3
+        "Zach Johansen": 69.6
       },
       "started": 2
     },
@@ -1065,10 +1065,10 @@
       }
     },
     "9756": {
-      "pts": 93.6,
-      "weeks": 9,
+      "pts": 100.8,
+      "weeks": 10,
       "owners": {
-        "Timmy Thurston": 93.6
+        "Timmy Thurston": 100.8
       },
       "started": 3
     },
@@ -1081,12 +1081,12 @@
       "started": 1
     },
     "8183": {
-      "pts": 275.44,
-      "weeks": 12,
+      "pts": 278.08,
+      "weeks": 13,
       "owners": {
-        "Noah Pieper": 275.44
+        "Noah Pieper": 278.08
       },
-      "started": 12
+      "started": 13
     },
     "12487": {
       "pts": 1.9,
@@ -1106,21 +1106,22 @@
       "started": 8
     },
     "NO": {
-      "pts": 2.0,
-      "weeks": 1,
+      "pts": 16.0,
+      "weeks": 2,
       "owners": {
-        "Brian Christensen": 2.0
+        "Brian Christensen": 2.0,
+        "Seth Halvorsen": 14.0
       },
-      "started": 1
+      "started": 2
     },
     "11604": {
-      "pts": 178.3,
-      "weeks": 10,
+      "pts": 197.3,
+      "weeks": 11,
       "owners": {
         "Zach Johansen": 149.8,
-        "Dillon Knaggs": 28.5
+        "Dillon Knaggs": 47.5
       },
-      "started": 9
+      "started": 10
     },
     "13346": {
       "pts": 39.7,
@@ -1131,10 +1132,10 @@
       "started": 1
     },
     "3163": {
-      "pts": 205.48,
-      "weeks": 12,
+      "pts": 218.48,
+      "weeks": 13,
       "owners": {
-        "Zach Johansen": 205.48
+        "Zach Johansen": 218.48
       },
       "started": 7
     },
@@ -1156,30 +1157,30 @@
       "started": 6
     },
     "9228": {
-      "pts": 108.2,
-      "weeks": 7,
+      "pts": 121.48,
+      "weeks": 8,
       "owners": {
         "Zach Johansen": 13.64,
         "Dan Hataaja": 64.06,
-        "Brian Christensen": 30.5
+        "Brian Christensen": 43.78
       },
-      "started": 6
+      "started": 7
     },
     "11435": {
-      "pts": 65.3,
-      "weeks": 5,
+      "pts": 79.2,
+      "weeks": 6,
       "owners": {
-        "Seth Halvorsen": 65.3
+        "Seth Halvorsen": 79.2
       },
-      "started": 3
+      "started": 4
     },
     "3294": {
-      "pts": 255.0,
-      "weeks": 12,
+      "pts": 274.88,
+      "weeks": 13,
       "owners": {
-        "Seth Halvorsen": 255.0
+        "Seth Halvorsen": 274.88
       },
-      "started": 9
+      "started": 10
     },
     "GB": {
       "pts": 89.0,
@@ -1191,12 +1192,12 @@
       "started": 10
     },
     "12501": {
-      "pts": 214.9,
-      "weeks": 12,
+      "pts": 231.4,
+      "weeks": 13,
       "owners": {
-        "CJ Woda": 214.9
+        "CJ Woda": 231.4
       },
-      "started": 11
+      "started": 12
     },
     "13337": {
       "pts": 99.1,
@@ -1207,29 +1208,29 @@
       "started": 3
     },
     "12495": {
-      "pts": 112.5,
-      "weeks": 9,
+      "pts": 128.3,
+      "weeks": 10,
       "owners": {
-        "Dillon Knaggs": 112.5
+        "Dillon Knaggs": 128.3
       },
       "started": 5
     },
     "11576": {
-      "pts": 140.1,
-      "weeks": 11,
+      "pts": 160.1,
+      "weeks": 12,
       "owners": {
-        "Dan Hataaja": 140.1
+        "Dan Hataaja": 160.1
       },
       "started": 4
     },
     "5844": {
-      "pts": 103.9,
-      "weeks": 9,
+      "pts": 113.3,
+      "weeks": 10,
       "owners": {
         "Dillon Knaggs": 1.7,
-        "Dan Hataaja": 102.2
+        "Dan Hataaja": 111.6
       },
-      "started": 9
+      "started": 10
     },
     "CIN": {
       "pts": 10.0,
@@ -1240,13 +1241,13 @@
       "started": 1
     },
     "HOU": {
-      "pts": 55.0,
-      "weeks": 7,
+      "pts": 65.0,
+      "weeks": 8,
       "owners": {
         "Brian Christensen": 16.0,
-        "CJ Woda": 39.0
+        "CJ Woda": 49.0
       },
-      "started": 3
+      "started": 4
     },
     "11834": {
       "pts": 13.8,
@@ -1257,13 +1258,13 @@
       }
     },
     "7839": {
-      "pts": 75.0,
-      "weeks": 8,
+      "pts": 88.0,
+      "weeks": 9,
       "owners": {
         "Zach Johansen": 7.0,
-        "Brian Christensen": 68.0
+        "Brian Christensen": 81.0
       },
-      "started": 8
+      "started": 9
     },
     "8154": {
       "pts": 1.6,
@@ -1273,12 +1274,12 @@
       }
     },
     "12185": {
-      "pts": 82.0,
-      "weeks": 10,
+      "pts": 86.0,
+      "weeks": 11,
       "owners": {
-        "Noah Pieper": 82.0
+        "Noah Pieper": 86.0
       },
-      "started": 10
+      "started": 11
     },
     "2020": {
       "pts": 42.0,
@@ -1307,21 +1308,22 @@
       "started": 7
     },
     "12474": {
-      "pts": 64.9,
-      "weeks": 8,
+      "pts": 74.8,
+      "weeks": 9,
       "owners": {
         "Zach Johansen": 19.2,
-        "Seth Halvorsen": 45.7
+        "Seth Halvorsen": 55.6
       },
       "started": 5
     },
     "6083": {
-      "pts": 45.0,
-      "weeks": 5,
+      "pts": 55.0,
+      "weeks": 6,
       "owners": {
-        "Zach Johansen": 45.0
+        "Zach Johansen": 45.0,
+        "Dillon Knaggs": 10.0
       },
-      "started": 5
+      "started": 6
     },
     "8129": {
       "pts": 26.8,
@@ -1340,18 +1342,18 @@
       "started": 1
     },
     "6804": {
-      "pts": 194.66,
-      "weeks": 9,
+      "pts": 209.86,
+      "weeks": 10,
       "owners": {
-        "Timmy Thurston": 194.66
+        "Timmy Thurston": 209.86
       },
       "started": 5
     },
     "9480": {
-      "pts": 49.4,
-      "weeks": 7,
+      "pts": 56.9,
+      "weeks": 8,
       "owners": {
-        "Noah Pieper": 49.4
+        "Noah Pieper": 56.9
       },
       "started": 3
     },
@@ -1371,18 +1373,18 @@
       }
     },
     "9758": {
-      "pts": 115.94,
-      "weeks": 7,
+      "pts": 130.0,
+      "weeks": 8,
       "owners": {
-        "Zach Johansen": 115.94
+        "Zach Johansen": 130.0
       },
-      "started": 5
+      "started": 6
     },
     "5850": {
-      "pts": 90.1,
-      "weeks": 6,
+      "pts": 95.7,
+      "weeks": 7,
       "owners": {
-        "Dan Hataaja": 90.1
+        "Dan Hataaja": 95.7
       },
       "started": 6
     },
@@ -1411,12 +1413,12 @@
       "started": 2
     },
     "13345": {
-      "pts": 134.7,
-      "weeks": 7,
+      "pts": 142.9,
+      "weeks": 8,
       "owners": {
-        "Seth Halvorsen": 134.7
+        "Seth Halvorsen": 142.9
       },
-      "started": 7
+      "started": 8
     },
     "9753": {
       "pts": 86.0,
@@ -1434,10 +1436,10 @@
       }
     },
     "4993": {
-      "pts": 27.9,
-      "weeks": 6,
+      "pts": 36.0,
+      "weeks": 7,
       "owners": {
-        "Dillon Knaggs": 27.9
+        "Dillon Knaggs": 36.0
       },
       "started": 5
     },
@@ -1503,10 +1505,10 @@
       "started": 1
     },
     "13296": {
-      "pts": 50.0,
-      "weeks": 6,
+      "pts": 76.0,
+      "weeks": 7,
       "owners": {
-        "Noah Pieper": 50.0
+        "Noah Pieper": 76.0
       }
     },
     "9502": {
@@ -1558,13 +1560,13 @@
       "started": 3
     },
     "5119": {
-      "pts": 20.0,
-      "weeks": 2,
+      "pts": 30.0,
+      "weeks": 3,
       "owners": {
         "Dan Hataaja": 11.0,
-        "Zach Johansen": 9.0
+        "Zach Johansen": 19.0
       },
-      "started": 2
+      "started": 3
     },
     "NYJ": {
       "pts": 14.0,
@@ -1583,12 +1585,12 @@
       "started": 1
     },
     "7042": {
-      "pts": 28.0,
-      "weeks": 4,
+      "pts": 34.0,
+      "weeks": 5,
       "owners": {
-        "Dan Hataaja": 28.0
+        "Dan Hataaja": 34.0
       },
-      "started": 4
+      "started": 5
     },
     "1373": {
       "pts": 13.52,
@@ -1615,10 +1617,10 @@
       "started": 2
     },
     "1433": {
-      "pts": 21.0,
-      "weeks": 3,
+      "pts": 30.0,
+      "weeks": 4,
       "owners": {
-        "Noah Pieper": 21.0
+        "Noah Pieper": 30.0
       },
       "started": 1
     },
@@ -1645,19 +1647,59 @@
       }
     },
     "7694": {
-      "pts": 17.0,
-      "weeks": 1,
+      "pts": 16.9,
+      "weeks": 2,
       "owners": {
-        "CJ Woda": 17.0
+        "CJ Woda": 16.9
+      },
+      "started": 2
+    },
+    "9506": {
+      "pts": 43.2,
+      "weeks": 2,
+      "owners": {
+        "Dan Hataaja": 43.2
       },
       "started": 1
     },
-    "9506": {
-      "pts": 21.3,
+    "12492": {
+      "pts": 27.1,
       "weeks": 1,
       "owners": {
-        "Dan Hataaja": 21.3
+        "Zach Johansen": 27.1
+      },
+      "started": 1
+    },
+    "4147": {
+      "pts": 31.6,
+      "weeks": 1,
+      "owners": {
+        "Zach Johansen": 31.6
+      },
+      "started": 1
+    },
+    "13670": {
+      "pts": 9.0,
+      "weeks": 1,
+      "owners": {
+        "CJ Woda": 9.0
+      },
+      "started": 1
+    },
+    "4018": {
+      "pts": 2.7,
+      "weeks": 1,
+      "owners": {
+        "CJ Woda": 2.7
       }
+    },
+    "13269": {
+      "pts": 11.24,
+      "weeks": 1,
+      "owners": {
+        "Dan Hataaja": 11.24
+      },
+      "started": 1
     }
   }
 }

@@ -1,54 +1,54 @@
 {
-  "generated": "2026-12-28T23:40:10+00:00",
+  "generated": "2026-12-29T20:59:08+00:00",
   "season": 2026,
-  "through_week": 15,
+  "through_week": 16,
   "allplay": [
     {
       "team": "Noah Pieper",
-      "record": "80-25",
-      "pct": 0.762,
-      "form_pct": 0.905
+      "record": "83-29",
+      "pct": 0.741,
+      "form_pct": 0.762
     },
     {
       "team": "CJ Woda",
-      "record": "68-37",
-      "pct": 0.648,
-      "form_pct": 0.619
-    },
-    {
-      "team": "Seth Halvorsen",
-      "record": "61-44",
-      "pct": 0.581,
-      "form_pct": 0.429
-    },
-    {
-      "team": "Dan Hataaja",
-      "record": "51-54",
-      "pct": 0.486,
-      "form_pct": 0.667
-    },
-    {
-      "team": "Brian Christensen",
-      "record": "50-55",
-      "pct": 0.476,
-      "form_pct": 0.286
-    },
-    {
-      "team": "Dillon Knaggs",
-      "record": "47-58",
-      "pct": 0.448,
+      "record": "69-43",
+      "pct": 0.616,
       "form_pct": 0.476
     },
     {
-      "team": "Zach Johansen",
-      "record": "34-71",
-      "pct": 0.324,
+      "team": "Seth Halvorsen",
+      "record": "66-46",
+      "pct": 0.589,
       "form_pct": 0.429
     },
     {
+      "team": "Brian Christensen",
+      "record": "54-58",
+      "pct": 0.482,
+      "form_pct": 0.381
+    },
+    {
+      "team": "Dillon Knaggs",
+      "record": "54-58",
+      "pct": 0.482,
+      "form_pct": 0.762
+    },
+    {
+      "team": "Dan Hataaja",
+      "record": "53-59",
+      "pct": 0.473,
+      "form_pct": 0.429
+    },
+    {
+      "team": "Zach Johansen",
+      "record": "40-72",
+      "pct": 0.357,
+      "form_pct": 0.571
+    },
+    {
       "team": "Timmy Thurston",
-      "record": "29-76",
-      "pct": 0.276,
+      "record": "29-83",
+      "pct": 0.259,
       "form_pct": 0.19
     }
   ],
@@ -56,66 +56,66 @@
     {
       "team": "Timmy Thurston",
       "real_pct": 0.4,
-      "allplay_pct": 0.276,
-      "allplay": "29-76",
-      "luck": 0.124,
+      "allplay_pct": 0.259,
+      "allplay": "29-83",
+      "luck": 0.141,
       "expected_wins": 4.14
     },
     {
       "team": "Dan Hataaja",
       "real_pct": 0.6,
-      "allplay_pct": 0.486,
-      "allplay": "51-54",
-      "luck": 0.114,
-      "expected_wins": 7.29
+      "allplay_pct": 0.473,
+      "allplay": "53-59",
+      "luck": 0.127,
+      "expected_wins": 7.57
     },
     {
       "team": "Seth Halvorsen",
       "real_pct": 0.667,
-      "allplay_pct": 0.581,
-      "allplay": "61-44",
-      "luck": 0.086,
-      "expected_wins": 8.71
+      "allplay_pct": 0.589,
+      "allplay": "66-46",
+      "luck": 0.077,
+      "expected_wins": 9.43
     },
     {
       "team": "CJ Woda",
       "real_pct": 0.667,
-      "allplay_pct": 0.648,
-      "allplay": "68-37",
-      "luck": 0.019,
-      "expected_wins": 9.71
+      "allplay_pct": 0.616,
+      "allplay": "69-43",
+      "luck": 0.051,
+      "expected_wins": 9.86
     },
     {
       "team": "Noah Pieper",
       "real_pct": 0.733,
-      "allplay_pct": 0.762,
-      "allplay": "80-25",
-      "luck": -0.029,
-      "expected_wins": 11.43
-    },
-    {
-      "team": "Dillon Knaggs",
-      "real_pct": 0.4,
-      "allplay_pct": 0.448,
-      "allplay": "47-58",
-      "luck": -0.048,
-      "expected_wins": 6.71
+      "allplay_pct": 0.741,
+      "allplay": "83-29",
+      "luck": -0.008,
+      "expected_wins": 11.86
     },
     {
       "team": "Brian Christensen",
       "real_pct": 0.4,
-      "allplay_pct": 0.476,
-      "allplay": "50-55",
-      "luck": -0.076,
-      "expected_wins": 7.14
+      "allplay_pct": 0.482,
+      "allplay": "54-58",
+      "luck": -0.082,
+      "expected_wins": 7.71
+    },
+    {
+      "team": "Dillon Knaggs",
+      "real_pct": 0.4,
+      "allplay_pct": 0.482,
+      "allplay": "54-58",
+      "luck": -0.082,
+      "expected_wins": 7.71
     },
     {
       "team": "Zach Johansen",
       "real_pct": 0.133,
-      "allplay_pct": 0.324,
-      "allplay": "34-71",
-      "luck": -0.19,
-      "expected_wins": 4.86
+      "allplay_pct": 0.357,
+      "allplay": "40-72",
+      "luck": -0.224,
+      "expected_wins": 5.71
     }
   ],
   "scoring": [
@@ -136,12 +136,13 @@
         202.32,
         139.02,
         148.08,
-        170.78
+        170.78,
+        117.94
       ],
-      "avg": 155.41,
+      "avg": 153.06,
       "high": 202.32,
       "low": 107.66,
-      "stdev": 23.33
+      "stdev": 24.34
     },
     {
       "team": "Seth Halvorsen",
@@ -160,12 +161,13 @@
         185.34,
         133.72,
         122.28,
-        148.34
+        148.34,
+        135.88
       ],
-      "avg": 150.26,
+      "avg": 149.36,
       "high": 212.1,
       "low": 95.32,
-      "stdev": 29.56
+      "stdev": 28.83
     },
     {
       "team": "CJ Woda",
@@ -184,12 +186,13 @@
         130.04,
         128.88,
         182.64,
-        134.94
+        134.94,
+        108.24
       ],
-      "avg": 147.27,
+      "avg": 144.83,
       "high": 186.22,
-      "low": 124.94,
-      "stdev": 19.36
+      "low": 108.24,
+      "stdev": 20.99
     },
     {
       "team": "Dan Hataaja",
@@ -208,36 +211,13 @@
         163.54,
         156.68,
         129.44,
-        159.38
+        159.38,
+        111.14
       ],
-      "avg": 138.76,
+      "avg": 137.03,
       "high": 167.92,
       "low": 97.62,
-      "stdev": 22.41
-    },
-    {
-      "team": "Brian Christensen",
-      "weeks": [
-        136.76,
-        90.0,
-        147.84,
-        177.38,
-        202.46,
-        121.7,
-        135.84,
-        117.46,
-        161.06,
-        92.52,
-        146.36,
-        137.46,
-        107.9,
-        126.12,
-        145.8
-      ],
-      "avg": 136.44,
-      "high": 202.46,
-      "low": 90.0,
-      "stdev": 28.92
+      "stdev": 22.71
     },
     {
       "team": "Dillon Knaggs",
@@ -256,12 +236,38 @@
         138.32,
         107.0,
         130.7,
-        160.28
+        160.28,
+        156.84
       ],
-      "avg": 135.02,
+      "avg": 136.38,
       "high": 165.84,
       "low": 107.0,
-      "stdev": 16.66
+      "stdev": 16.97
+    },
+    {
+      "team": "Brian Christensen",
+      "weeks": [
+        136.76,
+        90.0,
+        147.84,
+        177.38,
+        202.46,
+        121.7,
+        135.84,
+        117.46,
+        161.06,
+        92.52,
+        146.36,
+        137.46,
+        107.9,
+        126.12,
+        145.8,
+        133.28
+      ],
+      "avg": 136.25,
+      "high": 202.46,
+      "low": 90.0,
+      "stdev": 28.01
     },
     {
       "team": "Zach Johansen",
@@ -280,12 +286,13 @@
         133.14,
         120.02,
         136.36,
-        131.0
+        131.0,
+        155.52
       ],
-      "avg": 124.89,
-      "high": 148.64,
+      "avg": 126.8,
+      "high": 155.52,
       "low": 104.48,
-      "stdev": 11.96
+      "stdev": 13.75
     },
     {
       "team": "Timmy Thurston",
@@ -304,12 +311,13 @@
         108.44,
         105.44,
         133.98,
-        130.18
+        130.18,
+        101.98
       ],
-      "avg": 123.77,
+      "avg": 122.4,
       "high": 168.42,
       "low": 94.36,
-      "stdev": 18.04
+      "stdev": 18.24
     }
   ],
   "efficiency": [
@@ -319,7 +327,7 @@
       "ppts": 2384.18,
       "eff": 92.7,
       "left": 175.16,
-      "left_pg": 11.68
+      "left_pg": 10.95
     },
     {
       "team": "Noah Pieper",
@@ -327,7 +335,7 @@
       "ppts": 2562.2,
       "eff": 91.0,
       "left": 231.1,
-      "left_pg": 15.41
+      "left_pg": 14.44
     },
     {
       "team": "Seth Halvorsen",
@@ -335,7 +343,7 @@
       "ppts": 2483.88,
       "eff": 90.7,
       "left": 230.04,
-      "left_pg": 15.34
+      "left_pg": 14.38
     },
     {
       "team": "Brian Christensen",
@@ -343,7 +351,7 @@
       "ppts": 2281.92,
       "eff": 89.7,
       "left": 235.26,
-      "left_pg": 15.68
+      "left_pg": 14.7
     },
     {
       "team": "Dan Hataaja",
@@ -351,7 +359,7 @@
       "ppts": 2334.72,
       "eff": 89.2,
       "left": 253.3,
-      "left_pg": 16.89
+      "left_pg": 15.83
     },
     {
       "team": "Zach Johansen",
@@ -359,7 +367,7 @@
       "ppts": 2147.56,
       "eff": 87.2,
       "left": 274.2,
-      "left_pg": 18.28
+      "left_pg": 17.14
     },
     {
       "team": "Dillon Knaggs",
@@ -367,7 +375,7 @@
       "ppts": 2340.2,
       "eff": 86.5,
       "left": 314.94,
-      "left_pg": 21.0
+      "left_pg": 19.68
     },
     {
       "team": "Timmy Thurston",
@@ -375,19 +383,14 @@
       "ppts": 2315.96,
       "eff": 80.2,
       "left": 459.48,
-      "left_pg": 30.63
+      "left_pg": 28.72
     }
   ],
   "close_games": [
     {
       "team": "CJ Woda",
       "wins": 4,
-      "losses": 1
-    },
-    {
-      "team": "Seth Halvorsen",
-      "wins": 3,
-      "losses": 2
+      "losses": 0
     },
     {
       "team": "Dan Hataaja",
@@ -398,6 +401,11 @@
       "team": "Noah Pieper",
       "wins": 3,
       "losses": 3
+    },
+    {
+      "team": "Seth Halvorsen",
+      "wins": 2,
+      "losses": 2
     },
     {
       "team": "Brian Christensen",
@@ -430,14 +438,6 @@
       "margin": 88.34
     },
     {
-      "week": 16,
-      "winner": "Dillon Knaggs",
-      "loser": "Timmy Thurston",
-      "win_pts": 156.84,
-      "lose_pts": 72.78,
-      "margin": 84.06
-    },
-    {
       "week": 12,
       "winner": "Seth Halvorsen",
       "loser": "Timmy Thurston",
@@ -460,6 +460,14 @@
       "win_pts": 177.38,
       "lose_pts": 104.48,
       "margin": 72.9
+    },
+    {
+      "week": 12,
+      "winner": "Noah Pieper",
+      "loser": "CJ Woda",
+      "win_pts": 202.32,
+      "lose_pts": 130.04,
+      "margin": 72.28
     }
   ],
   "nailbiters": [
@@ -496,12 +504,12 @@
       "margin": 2.54
     },
     {
-      "week": 16,
-      "winner": "Seth Halvorsen",
-      "loser": "CJ Woda",
-      "win_pts": 111.48,
-      "lose_pts": 108.24,
-      "margin": 3.24
+      "week": 7,
+      "winner": "Noah Pieper",
+      "loser": "Zach Johansen",
+      "win_pts": 137.02,
+      "lose_pts": 133.42,
+      "margin": 3.6
     }
   ],
   "records": {
@@ -712,6 +720,18 @@
         "pts": 130.18
       },
       "avg": 147.59
+    },
+    {
+      "week": 16,
+      "high": {
+        "team": "Dillon Knaggs",
+        "pts": 156.84
+      },
+      "low": {
+        "team": "Timmy Thurston",
+        "pts": 101.98
+      },
+      "avg": 127.6
     }
   ],
   "top_players": [
@@ -720,79 +740,115 @@
       "name": "Jahmyr Gibbs",
       "pos": "RB",
       "nfl": "DET",
-      "pts": 383.1,
+      "pts": 407.5,
       "owner": "Seth Halvorsen",
-      "weeks": 13
+      "weeks": 14
     },
     {
       "id": "9488",
       "name": "Jaxon Smith-Njigba",
       "pos": "WR",
       "nfl": "SEA",
-      "pts": 354.76,
+      "pts": 381.96,
       "owner": "CJ Woda",
-      "weeks": 14
-    },
-    {
-      "id": "7594",
-      "name": "Chuba Hubbard",
-      "pos": "RB",
-      "nfl": "CAR",
-      "pts": 329.5,
-      "owner": "Noah Pieper",
-      "weeks": 14
+      "weeks": 15
     },
     {
       "id": "4984",
       "name": "Josh Allen",
       "pos": "QB",
       "nfl": "BUF",
-      "pts": 328.08,
+      "pts": 354.22,
       "owner": "CJ Woda",
-      "weeks": 14
+      "weeks": 15
     },
     {
-      "id": "4034",
-      "name": "Christian McCaffrey",
+      "id": "7594",
+      "name": "Chuba Hubbard",
       "pos": "RB",
-      "nfl": "SF",
-      "pts": 312.9,
-      "owner": "Dan Hataaja",
-      "weeks": 14
+      "nfl": "CAR",
+      "pts": 347.2,
+      "owner": "Noah Pieper",
+      "weeks": 15
     },
     {
       "id": "6770",
       "name": "Joe Burrow",
       "pos": "QB",
       "nfl": "CIN",
-      "pts": 312.44,
+      "pts": 333.92,
       "owner": "Timmy Thurston",
-      "weeks": 14
+      "weeks": 15
+    },
+    {
+      "id": "4034",
+      "name": "Christian McCaffrey",
+      "pos": "RB",
+      "nfl": "SF",
+      "pts": 322.6,
+      "owner": "Dan Hataaja",
+      "weeks": 15
     },
     {
       "id": "6786",
       "name": "CeeDee Lamb",
       "pos": "WR",
       "nfl": "DAL",
-      "pts": 297.6,
+      "pts": 308.8,
       "owner": "Seth Halvorsen",
-      "weeks": 14
+      "weeks": 15
     },
     {
       "id": "7564",
       "name": "Ja'Marr Chase",
       "pos": "WR",
       "nfl": "CIN",
-      "pts": 275.7,
+      "pts": 289.7,
       "owner": "Dillon Knaggs",
-      "weeks": 14
+      "weeks": 15
+    },
+    {
+      "id": "7547",
+      "name": "Amon-Ra St. Brown",
+      "pos": "WR",
+      "nfl": "DET",
+      "pts": 278.8,
+      "owner": "Zach Johansen",
+      "weeks": 15
     },
     {
       "id": "8183",
       "name": "Brock Purdy",
       "pos": "QB",
       "nfl": "SF",
-      "pts": 275.44,
+      "pts": 278.08,
+      "owner": "Noah Pieper",
+      "weeks": 13
+    },
+    {
+      "id": "3294",
+      "name": "Dak Prescott",
+      "pos": "QB",
+      "nfl": "DAL",
+      "pts": 274.88,
+      "owner": "Seth Halvorsen",
+      "weeks": 13
+    },
+    {
+      "id": "8138",
+      "name": "James Cook III",
+      "pos": "RB",
+      "nfl": "BUF",
+      "pts": 272.9,
+      "owner": "Noah Pieper",
+      "weeks": 15
+    },
+    {
+      "id": "8151",
+      "name": "Kenneth Walker III",
+      "pos": "RB",
+      "nfl": "KC",
+      "pts": 267.8,
       "owner": "Noah Pieper",
       "weeks": 12
     },
@@ -806,85 +862,76 @@
       "weeks": 14
     },
     {
-      "id": "7547",
-      "name": "Amon-Ra St. Brown",
-      "pos": "WR",
-      "nfl": "DET",
-      "pts": 263.4,
-      "owner": "Zach Johansen",
-      "weeks": 14
-    },
-    {
-      "id": "8138",
-      "name": "James Cook III",
-      "pos": "RB",
-      "nfl": "BUF",
-      "pts": 259.3,
-      "owner": "Noah Pieper",
-      "weeks": 14
-    },
-    {
-      "id": "3294",
-      "name": "Dak Prescott",
-      "pos": "QB",
-      "nfl": "DAL",
-      "pts": 255.0,
-      "owner": "Seth Halvorsen",
-      "weeks": 12
-    },
-    {
       "id": "8167",
       "name": "Christian Watson",
       "pos": "WR",
       "nfl": "GB",
-      "pts": 254.8,
+      "pts": 264.86,
       "owner": "Dillon Knaggs",
-      "weeks": 14
-    },
-    {
-      "id": "8151",
-      "name": "Kenneth Walker III",
-      "pos": "RB",
-      "nfl": "KC",
-      "pts": 250.7,
-      "owner": "Noah Pieper",
-      "weeks": 11
-    },
-    {
-      "id": "4046",
-      "name": "Patrick Mahomes",
-      "pos": "QB",
-      "nfl": "KC",
-      "pts": 243.1,
-      "owner": "Brian Christensen",
-      "weeks": 14
-    },
-    {
-      "id": "7588",
-      "name": "Javonte Williams",
-      "pos": "RB",
-      "nfl": "DAL",
-      "pts": 242.1,
-      "owner": "CJ Woda",
-      "weeks": 14
-    },
-    {
-      "id": "6813",
-      "name": "Jonathan Taylor",
-      "pos": "RB",
-      "nfl": "IND",
-      "pts": 238.6,
-      "owner": "Timmy Thurston",
-      "weeks": 14
+      "weeks": 15
     },
     {
       "id": "12526",
       "name": "Tetairoa McMillan",
       "pos": "WR",
       "nfl": "CAR",
-      "pts": 238.4,
+      "pts": 260.1,
       "owner": "Dan Hataaja",
-      "weeks": 14
+      "weeks": 15
+    },
+    {
+      "id": "4046",
+      "name": "Patrick Mahomes",
+      "pos": "QB",
+      "nfl": "KC",
+      "pts": 256.94,
+      "owner": "Brian Christensen",
+      "weeks": 15
+    },
+    {
+      "id": "8144",
+      "name": "Chris Olave",
+      "pos": "WR",
+      "nfl": "NO",
+      "pts": 252.3,
+      "owner": "Seth Halvorsen",
+      "weeks": 15
+    },
+    {
+      "id": "12527",
+      "name": "Ashton Jeanty",
+      "pos": "RB",
+      "nfl": "LV",
+      "pts": 252.1,
+      "owner": "Dillon Knaggs",
+      "weeks": 15
+    },
+    {
+      "id": "6813",
+      "name": "Jonathan Taylor",
+      "pos": "RB",
+      "nfl": "IND",
+      "pts": 252.1,
+      "owner": "Timmy Thurston",
+      "weeks": 15
+    },
+    {
+      "id": "7588",
+      "name": "Javonte Williams",
+      "pos": "RB",
+      "nfl": "DAL",
+      "pts": 248.0,
+      "owner": "CJ Woda",
+      "weeks": 15
+    },
+    {
+      "id": "5967",
+      "name": "Tony Pollard",
+      "pos": "RB",
+      "nfl": "TEN",
+      "pts": 240.4,
+      "owner": "Dillon Knaggs",
+      "weeks": 15
     },
     {
       "id": "11584",
@@ -896,12 +943,12 @@
       "weeks": 13
     },
     {
-      "id": "8144",
-      "name": "Chris Olave",
-      "pos": "WR",
-      "nfl": "NO",
-      "pts": 235.4,
-      "owner": "Seth Halvorsen",
+      "id": "6790",
+      "name": "D'Andre Swift",
+      "pos": "RB",
+      "nfl": "CHI",
+      "pts": 236.9,
+      "owner": "Zach Johansen",
       "weeks": 14
     },
     {
@@ -909,71 +956,62 @@
       "name": "Trey McBride",
       "pos": "TE",
       "nfl": "ARI",
-      "pts": 231.5,
+      "pts": 235.7,
       "owner": "Seth Halvorsen",
-      "weeks": 14
-    },
-    {
-      "id": "12527",
-      "name": "Ashton Jeanty",
-      "pos": "RB",
-      "nfl": "LV",
-      "pts": 226.4,
-      "owner": "Dillon Knaggs",
-      "weeks": 14
+      "weeks": 15
     },
     {
       "id": "7523",
       "name": "Trevor Lawrence",
       "pos": "QB",
       "nfl": "JAX",
-      "pts": 220.88,
-      "owner": "Dillon Knaggs",
-      "weeks": 13
-    },
-    {
-      "id": "11560",
-      "name": "Caleb Williams",
-      "pos": "QB",
-      "nfl": "CHI",
-      "pts": 220.56,
-      "owner": "Seth Halvorsen",
-      "weeks": 11
-    },
-    {
-      "id": "5967",
-      "name": "Tony Pollard",
-      "pos": "RB",
-      "nfl": "TEN",
-      "pts": 219.9,
+      "pts": 234.52,
       "owner": "Dillon Knaggs",
       "weeks": 14
     },
     {
-      "id": "6794",
-      "name": "Justin Jefferson",
+      "id": "8137",
+      "name": "George Pickens",
       "pos": "WR",
-      "nfl": "MIN",
-      "pts": 216.3,
-      "owner": "Dan Hataaja",
-      "weeks": 13
-    },
-    {
-      "id": "6790",
-      "name": "D'Andre Swift",
-      "pos": "RB",
-      "nfl": "CHI",
-      "pts": 214.9,
-      "owner": "Zach Johansen",
-      "weeks": 13
+      "nfl": "DAL",
+      "pts": 233.9,
+      "owner": "Noah Pieper",
+      "weeks": 14
     },
     {
       "id": "12501",
       "name": "Matthew Golden",
       "pos": "WR",
       "nfl": "GB",
-      "pts": 214.9,
+      "pts": 231.4,
       "owner": "CJ Woda",
+      "weeks": 13
+    },
+    {
+      "id": "8131",
+      "name": "Isaiah Likely",
+      "pos": "TE",
+      "nfl": "NYG",
+      "pts": 229.9,
+      "owner": "Timmy Thurston",
+      "weeks": 15
+    },
+    {
+      "id": "6794",
+      "name": "Justin Jefferson",
+      "pos": "WR",
+      "nfl": "MIN",
+      "pts": 228.2,
+      "owner": "Dan Hataaja",
+      "weeks": 14
+    },
+    {
+      "id": "11560",
+      "name": "Caleb Williams",
+      "pos": "QB",
+      "nfl": "CHI",
+      "pts": 227.96,
+      "owner": "Seth Halvorsen",
       "weeks": 12
     },
     {
@@ -981,173 +1019,155 @@
       "name": "Tee Higgins",
       "pos": "WR",
       "nfl": "CIN",
-      "pts": 212.9,
+      "pts": 220.2,
       "owner": "Noah Pieper",
-      "weeks": 12
-    },
-    {
-      "id": "3198",
-      "name": "Derrick Henry",
-      "pos": "RB",
-      "nfl": "BAL",
-      "pts": 211.98,
-      "owner": "CJ Woda",
-      "weeks": 14
-    },
-    {
-      "id": "8131",
-      "name": "Isaiah Likely",
-      "pos": "TE",
-      "nfl": "NYG",
-      "pts": 207.3,
-      "owner": "Timmy Thurston",
-      "weeks": 14
-    },
-    {
-      "id": "11632",
-      "name": "Malik Nabers",
-      "pos": "WR",
-      "nfl": "NYG",
-      "pts": 207.1,
-      "owner": "Timmy Thurston",
-      "weeks": 14
-    },
-    {
-      "id": "9997",
-      "name": "Zay Flowers",
-      "pos": "WR",
-      "nfl": "BAL",
-      "pts": 206.5,
-      "owner": "Dan Hataaja",
-      "weeks": 12
+      "weeks": 13
     },
     {
       "id": "3163",
       "name": "Jared Goff",
       "pos": "QB",
       "nfl": "DET",
-      "pts": 205.48,
+      "pts": 218.48,
       "owner": "Zach Johansen",
-      "weeks": 12
-    },
-    {
-      "id": "8112",
-      "name": "Drake London",
-      "pos": "WR",
-      "nfl": "ATL",
-      "pts": 204.7,
-      "owner": "Dillon Knaggs",
       "weeks": 13
     },
     {
-      "id": "8137",
-      "name": "George Pickens",
+      "id": "9997",
+      "name": "Zay Flowers",
       "pos": "WR",
-      "nfl": "DAL",
-      "pts": 202.6,
-      "owner": "Noah Pieper",
+      "nfl": "BAL",
+      "pts": 217.4,
+      "owner": "Dan Hataaja",
       "weeks": 13
+    },
+    {
+      "id": "11632",
+      "name": "Malik Nabers",
+      "pos": "WR",
+      "nfl": "NYG",
+      "pts": 213.7,
+      "owner": "Timmy Thurston",
+      "weeks": 15
+    },
+    {
+      "id": "8148",
+      "name": "Jameson Williams",
+      "pos": "WR",
+      "nfl": "DET",
+      "pts": 212.7,
+      "owner": "Brian Christensen",
+      "weeks": 15
+    },
+    {
+      "id": "3198",
+      "name": "Derrick Henry",
+      "pos": "RB",
+      "nfl": "BAL",
+      "pts": 212.38,
+      "owner": "CJ Woda",
+      "weeks": 15
     },
     {
       "id": "8150",
       "name": "Kyren Williams",
       "pos": "RB",
       "nfl": "LAR",
-      "pts": 200.7,
+      "pts": 211.3,
       "owner": "Brian Christensen",
-      "weeks": 14
+      "weeks": 15
     },
     {
-      "id": "4217",
-      "name": "George Kittle",
-      "pos": "TE",
-      "nfl": "SF",
-      "pts": 199.2,
-      "owner": "Brian Christensen",
-      "weeks": 14
+      "id": "6804",
+      "name": "Jordan Love",
+      "pos": "QB",
+      "nfl": "GB",
+      "pts": 209.86,
+      "owner": "Timmy Thurston",
+      "weeks": 10
     },
     {
       "id": "7611",
       "name": "Rhamondre Stevenson",
       "pos": "RB",
       "nfl": "NE",
-      "pts": 196.7,
+      "pts": 205.1,
       "owner": "Dillon Knaggs",
-      "weeks": 14
+      "weeks": 15
     }
   ],
   "position": [
     {
       "team": "Noah Pieper",
-      "QB": 343.04,
-      "RB": 1264.3,
-      "WR": 931.5,
-      "TE": 224.7,
-      "K": 131.0,
-      "DEF": 91.0
+      "QB": 345.68,
+      "RB": 1316.8,
+      "WR": 1005.2,
+      "TE": 243.1,
+      "K": 144.0,
+      "DEF": 97.0
     },
     {
       "team": "Seth Halvorsen",
-      "QB": 475.56,
-      "RB": 1067.9,
-      "WR": 669.7,
-      "TE": 415.4,
-      "K": 156.0,
-      "DEF": 127.0
+      "QB": 502.84,
+      "RB": 1144.2,
+      "WR": 703.3,
+      "TE": 424.8,
+      "K": 174.0,
+      "DEF": 141.0
     },
     {
       "team": "CJ Woda",
-      "QB": 470.94,
-      "RB": 709.98,
-      "WR": 1181.86,
-      "TE": 146.7,
-      "K": 125.0,
-      "DEF": 143.0
+      "QB": 497.08,
+      "RB": 753.98,
+      "WR": 1239.76,
+      "TE": 146.6,
+      "K": 133.0,
+      "DEF": 162.0
     },
     {
       "team": "Dan Hataaja",
-      "QB": 205.72,
-      "RB": 805.5,
-      "WR": 1035.1,
-      "TE": 248.6,
-      "K": 138.0,
-      "DEF": 157.0
+      "QB": 216.96,
+      "RB": 876.0,
+      "WR": 1095.8,
+      "TE": 276.1,
+      "K": 144.0,
+      "DEF": 164.0
     },
     {
       "team": "Brian Christensen",
-      "QB": 487.12,
-      "RB": 843.6,
-      "WR": 750.8,
-      "TE": 335.9,
-      "K": 114.0,
-      "DEF": 135.0
+      "QB": 514.24,
+      "RB": 888.7,
+      "WR": 796.0,
+      "TE": 346.1,
+      "K": 127.0,
+      "DEF": 147.0
     },
     {
       "team": "Dillon Knaggs",
-      "QB": 436.02,
-      "RB": 911.2,
-      "WR": 915.6,
-      "TE": 187.1,
-      "K": 146.0,
-      "DEF": 137.0
+      "QB": 463.08,
+      "RB": 998.1,
+      "WR": 965.1,
+      "TE": 214.2,
+      "K": 156.0,
+      "DEF": 149.0
     },
     {
       "team": "Timmy Thurston",
-      "QB": 507.1,
-      "RB": 725.8,
-      "WR": 912.0,
-      "TE": 328.2,
-      "K": 135.0,
-      "DEF": 104.0
+      "QB": 543.78,
+      "RB": 766.3,
+      "WR": 973.2,
+      "TE": 372.1,
+      "K": 141.0,
+      "DEF": 106.0
     },
     {
       "team": "Zach Johansen",
-      "QB": 398.82,
-      "RB": 699.2,
-      "WR": 857.88,
-      "TE": 340.1,
-      "K": 102.0,
-      "DEF": 146.0
+      "QB": 425.88,
+      "RB": 761.4,
+      "WR": 943.94,
+      "TE": 352.1,
+      "K": 112.0,
+      "DEF": 155.0
     }
   ],
   "draft_value": [
@@ -1157,7 +1177,7 @@
       "team": "Zach Johansen",
       "name": "Omarion Hampton",
       "pos": "RB",
-      "pts": 142.3
+      "pts": 153.1
     },
     {
       "round": 1,
@@ -1165,7 +1185,7 @@
       "team": "Dan Hataaja",
       "name": "Justin Jefferson",
       "pos": "WR",
-      "pts": 216.3
+      "pts": 228.2
     },
     {
       "round": 1,
@@ -1173,7 +1193,7 @@
       "team": "Timmy Thurston",
       "name": "Malik Nabers",
       "pos": "WR",
-      "pts": 207.1
+      "pts": 213.7
     },
     {
       "round": 1,
@@ -1189,7 +1209,7 @@
       "team": "CJ Woda",
       "name": "Derrick Henry",
       "pos": "RB",
-      "pts": 211.98
+      "pts": 212.38
     },
     {
       "round": 1,
@@ -1197,7 +1217,7 @@
       "team": "Seth Halvorsen",
       "name": "Chris Olave",
       "pos": "WR",
-      "pts": 235.4
+      "pts": 252.3
     },
     {
       "round": 1,
@@ -1205,7 +1225,7 @@
       "team": "Noah Pieper",
       "name": "DeVonta Smith",
       "pos": "WR",
-      "pts": 157.0
+      "pts": 164.4
     },
     {
       "round": 1,
@@ -1213,7 +1233,7 @@
       "team": "Brian Christensen",
       "name": "Kyren Williams",
       "pos": "RB",
-      "pts": 200.7
+      "pts": 211.3
     },
     {
       "round": 2,
@@ -1221,7 +1241,7 @@
       "team": "Brian Christensen",
       "name": "Ladd McConkey",
       "pos": "WR",
-      "pts": 94.2
+      "pts": 104.4
     },
     {
       "round": 2,
@@ -1229,7 +1249,7 @@
       "team": "Noah Pieper",
       "name": "Tee Higgins",
       "pos": "WR",
-      "pts": 212.9
+      "pts": 220.2
     },
     {
       "round": 2,
@@ -1237,7 +1257,7 @@
       "team": "Seth Halvorsen",
       "name": "Colston Loveland",
       "pos": "TE",
-      "pts": 94.7
+      "pts": 99.9
     },
     {
       "round": 2,
@@ -1245,7 +1265,7 @@
       "team": "CJ Woda",
       "name": "Javonte Williams",
       "pos": "RB",
-      "pts": 242.1
+      "pts": 248.0
     },
     {
       "round": 2,
@@ -1253,7 +1273,7 @@
       "team": "Dillon Knaggs",
       "name": "Breece Hall",
       "pos": "RB",
-      "pts": 104.8
+      "pts": 112.8
     },
     {
       "round": 2,
@@ -1261,7 +1281,7 @@
       "team": "Timmy Thurston",
       "name": "Emeka Egbuka",
       "pos": "WR",
-      "pts": 125.9
+      "pts": 148.8
     },
     {
       "round": 2,
@@ -1269,7 +1289,7 @@
       "team": "Dan Hataaja",
       "name": "Josh Jacobs",
       "pos": "RB",
-      "pts": 90.1
+      "pts": 95.7
     },
     {
       "round": 2,
@@ -1277,7 +1297,7 @@
       "team": "Zach Johansen",
       "name": "Jeremiyah Love",
       "pos": "RB",
-      "pts": 53.4
+      "pts": 67.2
     },
     {
       "round": 3,
@@ -1285,7 +1305,7 @@
       "team": "Zach Johansen",
       "name": "Rashee Rice",
       "pos": "WR",
-      "pts": 112.0
+      "pts": 131.6
     },
     {
       "round": 3,
@@ -1293,7 +1313,7 @@
       "team": "Dan Hataaja",
       "name": "Christian McCaffrey",
       "pos": "RB",
-      "pts": 312.9
+      "pts": 322.6
     },
     {
       "round": 3,
@@ -1301,7 +1321,7 @@
       "team": "Timmy Thurston",
       "name": "Jonathan Taylor",
       "pos": "RB",
-      "pts": 238.6
+      "pts": 252.1
     },
     {
       "round": 3,
@@ -1309,7 +1329,7 @@
       "team": "Dillon Knaggs",
       "name": "Ashton Jeanty",
       "pos": "RB",
-      "pts": 226.4
+      "pts": 252.1
     },
     {
       "round": 3,
@@ -1325,7 +1345,7 @@
       "team": "Seth Halvorsen",
       "name": "CeeDee Lamb",
       "pos": "WR",
-      "pts": 297.6
+      "pts": 308.8
     },
     {
       "round": 3,
@@ -1333,7 +1353,7 @@
       "team": "Noah Pieper",
       "name": "George Pickens",
       "pos": "WR",
-      "pts": 202.6
+      "pts": 233.9
     },
     {
       "round": 3,
@@ -1357,7 +1377,7 @@
       "team": "Noah Pieper",
       "name": "James Cook III",
       "pos": "RB",
-      "pts": 259.3
+      "pts": 272.9
     },
     {
       "round": 4,
@@ -1365,7 +1385,7 @@
       "team": "Seth Halvorsen",
       "name": "Trey McBride",
       "pos": "TE",
-      "pts": 231.5
+      "pts": 235.7
     },
     {
       "round": 4,
@@ -1373,7 +1393,7 @@
       "team": "CJ Woda",
       "name": "Josh Allen",
       "pos": "QB",
-      "pts": 328.08
+      "pts": 354.22
     },
     {
       "round": 4,
@@ -1381,7 +1401,7 @@
       "team": "Dillon Knaggs",
       "name": "Ja'Marr Chase",
       "pos": "WR",
-      "pts": 275.7
+      "pts": 289.7
     },
     {
       "round": 4,
@@ -1389,7 +1409,7 @@
       "team": "Timmy Thurston",
       "name": "Nico Collins",
       "pos": "WR",
-      "pts": 175.5
+      "pts": 179.8
     },
     {
       "round": 4,
@@ -1405,7 +1425,7 @@
       "team": "Zach Johansen",
       "name": "Brock Bowers",
       "pos": "TE",
-      "pts": 178.3
+      "pts": 197.3
     },
     {
       "round": 5,
@@ -1413,7 +1433,7 @@
       "team": "Zach Johansen",
       "name": "Jaylen Waddle",
       "pos": "WR",
-      "pts": 112.7
+      "pts": 122.6
     },
     {
       "round": 5,
@@ -1421,7 +1441,7 @@
       "team": "Dan Hataaja",
       "name": "Tetairoa McMillan",
       "pos": "WR",
-      "pts": 238.4
+      "pts": 260.1
     },
     {
       "round": 5,
@@ -1429,7 +1449,7 @@
       "team": "Timmy Thurston",
       "name": "Tyler Warren",
       "pos": "TE",
-      "pts": 120.9
+      "pts": 142.2
     },
     {
       "round": 5,
@@ -1437,7 +1457,7 @@
       "team": "Dillon Knaggs",
       "name": "Garrett Wilson",
       "pos": "WR",
-      "pts": 174.9
+      "pts": 200.5
     },
     {
       "round": 5,
@@ -1469,7 +1489,7 @@
       "team": "Brian Christensen",
       "name": "Cam Skattebo",
       "pos": "RB",
-      "pts": 136.1
+      "pts": 140.4
     },
     {
       "round": 6,
@@ -1477,7 +1497,7 @@
       "team": "Brian Christensen",
       "name": "Sam LaPorta",
       "pos": "TE",
-      "pts": 136.7
+      "pts": 142.2
     },
     {
       "round": 6,
@@ -1485,7 +1505,7 @@
       "team": "Noah Pieper",
       "name": "Harold Fannin Jr.",
       "pos": "TE",
-      "pts": 175.3
+      "pts": 186.2
     },
     {
       "round": 6,
@@ -1493,7 +1513,7 @@
       "team": "Seth Halvorsen",
       "name": "Travis Etienne Jr.",
       "pos": "RB",
-      "pts": 99.5
+      "pts": 106.2
     },
     {
       "round": 6,
@@ -1501,7 +1521,7 @@
       "team": "CJ Woda",
       "name": "Luther Burden III",
       "pos": "WR",
-      "pts": 190.9
+      "pts": 196.1
     },
     {
       "round": 6,
@@ -1517,7 +1537,7 @@
       "team": "Timmy Thurston",
       "name": "DJ Moore",
       "pos": "WR",
-      "pts": 162.3
+      "pts": 176.3
     },
     {
       "round": 6,
@@ -1533,7 +1553,7 @@
       "team": "Zach Johansen",
       "name": "D'Andre Swift",
       "pos": "RB",
-      "pts": 214.9
+      "pts": 236.9
     },
     {
       "round": 7,
@@ -1549,7 +1569,7 @@
       "team": "Dan Hataaja",
       "name": "Quinshon Judkins",
       "pos": "RB",
-      "pts": 127.2
+      "pts": 132.2
     },
     {
       "round": 7,
@@ -1557,7 +1577,7 @@
       "team": "Timmy Thurston",
       "name": "Joe Burrow",
       "pos": "QB",
-      "pts": 312.44
+      "pts": 333.92
     },
     {
       "round": 7,
@@ -1565,7 +1585,7 @@
       "team": "Dillon Knaggs",
       "name": "Jayden Daniels",
       "pos": "QB",
-      "pts": 188.96
+      "pts": 202.38
     },
     {
       "round": 7,
@@ -1581,7 +1601,7 @@
       "team": "Seth Halvorsen",
       "name": "Caleb Williams",
       "pos": "QB",
-      "pts": 220.56
+      "pts": 227.96
     },
     {
       "round": 7,
@@ -1589,7 +1609,7 @@
       "team": "Noah Pieper",
       "name": "Rome Odunze",
       "pos": "WR",
-      "pts": 166.7
+      "pts": 176.3
     },
     {
       "round": 7,
@@ -1597,7 +1617,7 @@
       "team": "Brian Christensen",
       "name": "Jameson Williams",
       "pos": "WR",
-      "pts": 196.7
+      "pts": 212.7
     },
     {
       "round": 8,
@@ -1613,7 +1633,7 @@
       "team": "Noah Pieper",
       "name": "Jaylen Warren",
       "pos": "RB",
-      "pts": 186.4
+      "pts": 190.5
     },
     {
       "round": 8,
@@ -1637,7 +1657,7 @@
       "team": "Dillon Knaggs",
       "name": "Christian Watson",
       "pos": "WR",
-      "pts": 254.8
+      "pts": 264.86
     },
     {
       "round": 8,
@@ -1645,7 +1665,7 @@
       "team": "Timmy Thurston",
       "name": "Bhayshul Tuten",
       "pos": "RB",
-      "pts": 183.6
+      "pts": 195.1
     },
     {
       "round": 8,
@@ -1677,7 +1697,7 @@
       "team": "Dan Hataaja",
       "name": "Parker Washington",
       "pos": "WR",
-      "pts": 164.4
+      "pts": 165.8
     },
     {
       "round": 9,
@@ -1693,7 +1713,7 @@
       "team": "Dillon Knaggs",
       "name": "Rhamondre Stevenson",
       "pos": "RB",
-      "pts": 196.7
+      "pts": 205.1
     },
     {
       "round": 9,
@@ -1717,7 +1737,7 @@
       "team": "Noah Pieper",
       "name": "Chuba Hubbard",
       "pos": "RB",
-      "pts": 329.5
+      "pts": 347.2
     },
     {
       "round": 9,
@@ -1725,7 +1745,7 @@
       "team": "Brian Christensen",
       "name": "RJ Harvey",
       "pos": "RB",
-      "pts": 94.2
+      "pts": 107.4
     },
     {
       "round": 10,
@@ -1741,7 +1761,7 @@
       "team": "Noah Pieper",
       "name": "Stefon Diggs",
       "pos": "WR",
-      "pts": 159.9
+      "pts": 161.6
     },
     {
       "round": 10,
@@ -1765,7 +1785,7 @@
       "team": "Dillon Knaggs",
       "name": "Tony Pollard",
       "pos": "RB",
-      "pts": 219.9
+      "pts": 240.4
     },
     {
       "round": 10,
@@ -1773,7 +1793,7 @@
       "team": "Timmy Thurston",
       "name": "Los Angeles Rams",
       "pos": "DEF",
-      "pts": 104.0
+      "pts": 106.0
     },
     {
       "round": 10,
@@ -1797,7 +1817,7 @@
       "team": "Zach Johansen",
       "name": "Travis Kelce",
       "pos": "TE",
-      "pts": 181.4
+      "pts": 193.4
     },
     {
       "round": 11,
@@ -1805,7 +1825,7 @@
       "team": "Dan Hataaja",
       "name": "Kyle Monangai",
       "pos": "RB",
-      "pts": 113.9
+      "pts": 122.2
     },
     {
       "round": 11,
@@ -1813,7 +1833,7 @@
       "team": "Timmy Thurston",
       "name": "Jordan Addison",
       "pos": "WR",
-      "pts": 93.6
+      "pts": 100.8
     },
     {
       "round": 11,
@@ -1829,7 +1849,7 @@
       "team": "CJ Woda",
       "name": "Brandon Aubrey",
       "pos": "K",
-      "pts": 117.0
+      "pts": 125.0
     },
     {
       "round": 11,
@@ -1853,7 +1873,7 @@
       "team": "Brian Christensen",
       "name": "George Kittle",
       "pos": "TE",
-      "pts": 199.2
+      "pts": 203.9
     },
     {
       "round": 12,
@@ -1861,7 +1881,7 @@
       "team": "Brian Christensen",
       "name": "Houston Texans",
       "pos": "DEF",
-      "pts": 55.0
+      "pts": 65.0
     },
     {
       "round": 12,
@@ -1885,7 +1905,7 @@
       "team": "CJ Woda",
       "name": "KC Concepcion Jr.",
       "pos": "WR",
-      "pts": 77.4
+      "pts": 82.9
     },
     {
       "round": 12,
@@ -1909,7 +1929,7 @@
       "team": "Dan Hataaja",
       "name": "Dalton Kincaid",
       "pos": "TE",
-      "pts": 119.5
+      "pts": 137.6
     },
     {
       "round": 12,
@@ -1917,7 +1937,7 @@
       "team": "Zach Johansen",
       "name": "Blake Corum",
       "pos": "RB",
-      "pts": 115.1
+      "pts": 130.6
     },
     {
       "round": 13,
@@ -1925,7 +1945,7 @@
       "team": "Zach Johansen",
       "name": "Seattle Seahawks",
       "pos": "DEF",
-      "pts": 122.0
+      "pts": 131.0
     },
     {
       "round": 13,
@@ -1933,7 +1953,7 @@
       "team": "Dan Hataaja",
       "name": "Minnesota Vikings",
       "pos": "DEF",
-      "pts": 152.0
+      "pts": 159.0
     },
     {
       "round": 13,
@@ -1941,7 +1961,7 @@
       "team": "Timmy Thurston",
       "name": "Isaiah Likely",
       "pos": "TE",
-      "pts": 207.3
+      "pts": 229.9
     },
     {
       "round": 13,
@@ -1949,7 +1969,7 @@
       "team": "Dillon Knaggs",
       "name": "Trevor Lawrence",
       "pos": "QB",
-      "pts": 220.88
+      "pts": 234.52
     },
     {
       "round": 13,
@@ -1957,7 +1977,7 @@
       "team": "CJ Woda",
       "name": "Jordan Mason",
       "pos": "RB",
-      "pts": 53.2
+      "pts": 61.7
     },
     {
       "round": 13,
@@ -1965,7 +1985,7 @@
       "team": "Seth Halvorsen",
       "name": "Dak Prescott",
       "pos": "QB",
-      "pts": 255.0
+      "pts": 274.88
     },
     {
       "round": 13,
@@ -1981,7 +2001,7 @@
       "team": "Brian Christensen",
       "name": "Patrick Mahomes",
       "pos": "QB",
-      "pts": 243.1
+      "pts": 256.94
     },
     {
       "round": 14,
@@ -2005,7 +2025,7 @@
       "team": "Seth Halvorsen",
       "name": "Cam Little",
       "pos": "K",
-      "pts": 147.0
+      "pts": 165.0
     },
     {
       "round": 14,
@@ -2013,7 +2033,7 @@
       "team": "CJ Woda",
       "name": "Denver Broncos",
       "pos": "DEF",
-      "pts": 104.0
+      "pts": 113.0
     },
     {
       "round": 14,
@@ -2029,7 +2049,7 @@
       "team": "Timmy Thurston",
       "name": "Will Reichard",
       "pos": "K",
-      "pts": 134.0
+      "pts": 140.0
     },
     {
       "round": 14,
@@ -2125,7 +2145,7 @@
       "team": "Noah Pieper",
       "name": "Kenneth Walker III",
       "pos": "RB",
-      "pts": 250.7
+      "pts": 267.8
     },
     {
       "round": 16,
@@ -2133,7 +2153,7 @@
       "team": "Seth Halvorsen",
       "name": "Jahmyr Gibbs",
       "pos": "RB",
-      "pts": 383.1
+      "pts": 407.5
     },
     {
       "round": 16,
@@ -2141,7 +2161,7 @@
       "team": "CJ Woda",
       "name": "Jaxon Smith-Njigba",
       "pos": "WR",
-      "pts": 354.76
+      "pts": 381.96
     },
     {
       "round": 16,
@@ -2165,7 +2185,7 @@
       "team": "Dan Hataaja",
       "name": "Zay Flowers",
       "pos": "WR",
-      "pts": 206.5
+      "pts": 217.4
     },
     {
       "round": 16,
@@ -2173,7 +2193,7 @@
       "team": "Zach Johansen",
       "name": "Amon-Ra St. Brown",
       "pos": "WR",
-      "pts": 263.4
+      "pts": 278.8
     }
   ],
   "pickups": [
@@ -2182,105 +2202,105 @@
       "team": "Noah Pieper",
       "name": "Brock Purdy",
       "pos": "QB",
-      "pts": 275.44
+      "pts": 278.08
     },
     {
       "week": 2,
       "team": "CJ Woda",
       "name": "Matthew Golden",
       "pos": "WR",
-      "pts": 214.9
+      "pts": 231.4
     },
     {
       "week": 3,
       "team": "Zach Johansen",
       "name": "Jared Goff",
       "pos": "QB",
-      "pts": 205.48
+      "pts": 218.48
     },
     {
       "week": 6,
       "team": "Timmy Thurston",
       "name": "Jordan Love",
       "pos": "QB",
-      "pts": 194.66
+      "pts": 209.86
     },
     {
       "week": 1,
       "team": "Dan Hataaja",
       "name": "Jalen Coker",
       "pos": "WR",
-      "pts": 147.0
-    },
-    {
-      "week": 2,
-      "team": "Brian Christensen",
-      "name": "Aaron Jones Sr.",
-      "pos": "RB",
-      "pts": 146.5
+      "pts": 161.8
     },
     {
       "week": 3,
       "team": "Dan Hataaja",
       "name": "Braelon Allen",
       "pos": "RB",
-      "pts": 140.1
+      "pts": 160.1
+    },
+    {
+      "week": 2,
+      "team": "Brian Christensen",
+      "name": "Aaron Jones Sr.",
+      "pos": "RB",
+      "pts": 159.0
     },
     {
       "week": 8,
       "team": "Seth Halvorsen",
       "name": "Jonah Coleman",
       "pos": "RB",
-      "pts": 134.7
+      "pts": 142.9
     },
     {
       "week": 2,
       "team": "Zach Johansen",
       "name": "Jonah Coleman",
       "pos": "RB",
-      "pts": 134.7
+      "pts": 142.9
+    },
+    {
+      "week": 6,
+      "team": "Timmy Thurston",
+      "name": "Tyler Allgeier",
+      "pos": "RB",
+      "pts": 133.3
+    },
+    {
+      "week": 6,
+      "team": "Zach Johansen",
+      "name": "Tyler Allgeier",
+      "pos": "RB",
+      "pts": 133.3
+    },
+    {
+      "week": 1,
+      "team": "Seth Halvorsen",
+      "name": "Tyler Allgeier",
+      "pos": "RB",
+      "pts": 133.3
     },
     {
       "week": 1,
       "team": "Timmy Thurston",
       "name": "Josh Downs",
       "pos": "WR",
-      "pts": 124.5
+      "pts": 130.7
     },
     {
-      "week": 11,
-      "team": "Dan Hataaja",
-      "name": "Kirk Cousins",
+      "week": 9,
+      "team": "Zach Johansen",
+      "name": "C.J. Stroud",
       "pos": "QB",
-      "pts": 120.98
+      "pts": 130.0
     },
     {
       "week": 7,
-      "team": "Noah Pieper",
-      "name": "Kirk Cousins",
-      "pos": "QB",
-      "pts": 120.98
-    },
-    {
-      "week": 6,
       "team": "Zach Johansen",
-      "name": "Kirk Cousins",
+      "name": "C.J. Stroud",
       "pos": "QB",
-      "pts": 120.98
-    },
-    {
-      "week": 6,
-      "team": "Timmy Thurston",
-      "name": "Tyler Allgeier",
-      "pos": "RB",
-      "pts": 117.8
-    },
-    {
-      "week": 6,
-      "team": "Zach Johansen",
-      "name": "Tyler Allgeier",
-      "pos": "RB",
-      "pts": 117.8
+      "pts": 130.0
     }
   ],
   "standings_rank": {

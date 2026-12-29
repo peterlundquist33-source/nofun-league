@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T23:40:09+00:00",
+  "generated": "2026-12-29T20:59:06+00:00",
   "seasons": [
     2026,
     2025,
@@ -11,8 +11,8 @@
     {
       "user_id": "1002735718667612160",
       "picks": 58,
-      "value": 1044.6,
-      "value_per_pick": 18.01,
+      "value": 1022.8,
+      "value_per_pick": 17.63,
       "hit_rate": 64,
       "best": {
         "season": 2025,
@@ -28,25 +28,25 @@
         "value": 262.5
       },
       "worst": {
-        "season": 2023,
-        "round": 10,
-        "pick": 74,
+        "season": 2026,
+        "round": 13,
+        "pick": 101,
         "user_id": "1002735718667612160",
         "team": "CJ Woda",
-        "player_id": "5937",
-        "name": "Diontae Johnson",
-        "pos": "WR",
-        "pts": 52.5,
-        "round_median": 175.9,
-        "value": -123.4
+        "player_id": "8408",
+        "name": "Jordan Mason",
+        "pos": "RB",
+        "pts": 61.7,
+        "round_median": 194.4,
+        "value": -132.8
       }
     },
     {
       "user_id": "995562801747910656",
       "picks": 59,
-      "value": 733.1,
-      "value_per_pick": 12.43,
-      "hit_rate": 54,
+      "value": 740.7,
+      "value_per_pick": 12.55,
+      "hit_rate": 56,
       "best": {
         "season": 2024,
         "round": 12,
@@ -77,8 +77,8 @@
     {
       "user_id": "1002721050507005952",
       "picks": 59,
-      "value": 290.9,
-      "value_per_pick": 4.93,
+      "value": 269.3,
+      "value_per_pick": 4.56,
       "hit_rate": 53,
       "best": {
         "season": 2026,
@@ -103,15 +103,15 @@
         "name": "Philadelphia Eagles",
         "pos": "DEF",
         "pts": 14.0,
-        "round_median": 183.2,
-        "value": -169.2
+        "round_median": 194.4,
+        "value": -180.4
       }
     },
     {
       "user_id": "998002547333902336",
       "picks": 59,
-      "value": 52.0,
-      "value_per_pick": 0.88,
+      "value": 30.3,
+      "value_per_pick": 0.51,
       "hit_rate": 54,
       "best": {
         "season": 2026,
@@ -136,16 +136,16 @@
         "name": "De'Von Achane",
         "pos": "RB",
         "pts": 24.6,
-        "round_median": 209.2,
-        "value": -184.6
+        "round_median": 211.8,
+        "value": -187.2
       }
     },
     {
       "user_id": "1002383170941161472",
       "picks": 59,
-      "value": -156.1,
-      "value_per_pick": -2.65,
-      "hit_rate": 39,
+      "value": -152.0,
+      "value_per_pick": -2.58,
+      "hit_rate": 37,
       "best": {
         "season": 2024,
         "round": 3,
@@ -176,8 +176,8 @@
     {
       "user_id": "1002764857709608960",
       "picks": 59,
-      "value": -212.6,
-      "value_per_pick": -3.6,
+      "value": -234.1,
+      "value_per_pick": -3.97,
       "hit_rate": 51,
       "best": {
         "season": 2023,
@@ -209,8 +209,8 @@
     {
       "user_id": "1002716154072240128",
       "picks": 58,
-      "value": -267.9,
-      "value_per_pick": -4.62,
+      "value": -289.5,
+      "value_per_pick": -4.99,
       "hit_rate": 43,
       "best": {
         "season": 2025,
@@ -242,8 +242,8 @@
     {
       "user_id": "1002720184680955904",
       "picks": 61,
-      "value": -594.5,
-      "value_per_pick": -9.75,
+      "value": -616.2,
+      "value_per_pick": -10.1,
       "hit_rate": 38,
       "best": {
         "season": 2023,
@@ -496,19 +496,6 @@
       "value": 149.1
     },
     {
-      "season": 2026,
-      "round": 7,
-      "pick": 51,
-      "user_id": "995562801747910656",
-      "team": "Timmy Thurston",
-      "player_id": "6770",
-      "name": "Joe Burrow",
-      "pos": "QB",
-      "pts": 333.9,
-      "round_median": 186.5,
-      "value": 147.4
-    },
-    {
       "season": 2024,
       "round": 11,
       "pick": 85,
@@ -520,6 +507,19 @@
       "pts": 240.9,
       "round_median": 95.3,
       "value": 145.6
+    },
+    {
+      "season": 2026,
+      "round": 7,
+      "pick": 51,
+      "user_id": "995562801747910656",
+      "team": "Timmy Thurston",
+      "player_id": "6770",
+      "name": "Joe Burrow",
+      "pos": "QB",
+      "pts": 333.9,
+      "round_median": 189.3,
+      "value": 144.6
     },
     {
       "season": 2026,
@@ -559,8 +559,8 @@
       "name": "De'Von Achane",
       "pos": "RB",
       "pts": 24.6,
-      "round_median": 209.2,
-      "value": -184.6
+      "round_median": 211.8,
+      "value": -187.2
     },
     {
       "season": 2023,
@@ -574,6 +574,19 @@
       "pts": 44.1,
       "round_median": 225.3,
       "value": -181.2
+    },
+    {
+      "season": 2026,
+      "round": 13,
+      "pick": 103,
+      "user_id": "1002721050507005952",
+      "team": "Noah Pieper",
+      "player_id": "PHI",
+      "name": "Philadelphia Eagles",
+      "pos": "DEF",
+      "pts": 14.0,
+      "round_median": 194.4,
+      "value": -180.4
     },
     {
       "season": 2023,
@@ -613,19 +626,6 @@
       "pts": 138.5,
       "round_median": 309.0,
       "value": -170.5
-    },
-    {
-      "season": 2026,
-      "round": 13,
-      "pick": 103,
-      "user_id": "1002721050507005952",
-      "team": "Noah Pieper",
-      "player_id": "PHI",
-      "name": "Philadelphia Eagles",
-      "pos": "DEF",
-      "pts": 14.0,
-      "round_median": 183.2,
-      "value": -169.2
     },
     {
       "season": 2023,
@@ -759,6 +759,19 @@
     },
     {
       "season": 2026,
+      "round": 13,
+      "pick": 101,
+      "user_id": "1002735718667612160",
+      "team": "CJ Woda",
+      "player_id": "8408",
+      "name": "Jordan Mason",
+      "pos": "RB",
+      "pts": 61.7,
+      "round_median": 194.4,
+      "value": -132.8
+    },
+    {
+      "season": 2026,
       "round": 8,
       "pick": 63,
       "user_id": "1002764857709608960",
@@ -782,19 +795,6 @@
       "pts": 50.2,
       "round_median": 175.9,
       "value": -125.7
-    },
-    {
-      "season": 2023,
-      "round": 10,
-      "pick": 74,
-      "user_id": "1002735718667612160",
-      "team": "CJ Woda",
-      "player_id": "5937",
-      "name": "Diontae Johnson",
-      "pos": "WR",
-      "pts": 52.5,
-      "round_median": 175.9,
-      "value": -123.4
     }
   ]
 }

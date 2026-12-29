@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-28T23:40:10+00:00",
+  "generated": "2026-12-29T20:59:08+00:00",
   "season": 2026,
-  "through_week": 15,
+  "through_week": 16,
   "disclaimer": "Every line is generated from this league's Sleeper stats. Fantasy football only.",
   "items": [
     {
@@ -17,7 +17,7 @@
     {
       "tag": "bench",
       "title": "Points Left On The Bench",
-      "line": "Timmy Thurston has stranded 459.48 points on the bench \u2014 30.63 a week of pure lineup malpractice."
+      "line": "Timmy Thurston is only 80.2% efficient. The roster is fine; the person submitting it is the problem."
     },
     {
       "tag": "lucky",
@@ -27,12 +27,12 @@
     {
       "tag": "unlucky",
       "title": "Robbed Weekly",
-      "line": "Zach Johansen would be 4.86 wins against an average slate. The bracket won't care."
+      "line": "Zach Johansen: good enough to beat most of the league most weeks, and 2-13 anyway."
     },
     {
       "tag": "floor",
       "title": "Lowest Score Of The Season",
-      "line": "Brian Christensen put up 90.0 in Week 2. A bye week would have been competitive."
+      "line": "Week 2: Brian Christensen managed 90.0. The league average that week was 135.54."
     },
     {
       "tag": "blowout",
@@ -47,22 +47,22 @@
     {
       "tag": "coinflip",
       "title": "Can't Win Close",
-      "line": "Dillon Knaggs keeps it close and loses anyway: 2-4 in coin-flip games."
+      "line": "4 losses by single digits for Dillon Knaggs. The margins are cruel and the lineup isn't helping."
     },
     {
       "tag": "bust",
       "title": "Draft Day Regret",
-      "line": "De'Von Achane in round 1 was Dillon Knaggs's big swing. 24.6 points later, it's a cautionary tale."
+      "line": "Dillon Knaggs spent a round 1 pick on De'Von Achane and has 24.6 points to show for it."
     },
     {
       "tag": "gem",
       "title": "Actually A Good Pick",
-      "line": "Jahmyr Gibbs has 383.1 points after going in round 16 to Seth Halvorsen. Credit where it's due, and nowhere else."
+      "line": "Round 16: Jahmyr Gibbs, 407.5 points, Seth Halvorsen. Broken clocks and all that."
     },
     {
       "tag": "volatile",
       "title": "Pick A Lane",
-      "line": "Seth Halvorsen swings 29.56 points week to week \u2014 high of 212.1, low of 95.32. Nobody knows what shows up."
+      "line": "212.1 one week, 95.32 another. Seth Halvorsen is a coin with a hole in it."
     },
     {
       "tag": "lowwin",
@@ -72,7 +72,7 @@
     {
       "tag": "highloss",
       "title": "Scored Big, Lost Anyway",
-      "line": "Noah Pieper put up 168.46 in Week 5 and lost. That one stings for the rest of the season."
+      "line": "Week 5: 168.46 points from Noah Pieper, still a loss to CJ Woda. The schedule is undefeated."
     }
   ]
 }

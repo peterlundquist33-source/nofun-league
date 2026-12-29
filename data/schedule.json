@@ -1092,7 +1092,7 @@
           "a": {
             "roster_id": 4,
             "team": "Seth Halvorsen",
-            "points": 111.48
+            "points": 135.88
           },
           "b": {
             "roster_id": 5,
@@ -1100,7 +1100,7 @@
             "points": 108.24
           },
           "played": true,
-          "margin": 3.24,
+          "margin": 27.64,
           "winner": "Seth Halvorsen"
         },
         {
@@ -1108,15 +1108,15 @@
           "a": {
             "roster_id": 2,
             "team": "Brian Christensen",
-            "points": 117.28
+            "points": 133.28
           },
           "b": {
             "roster_id": 3,
             "team": "Zach Johansen",
-            "points": 140.12
+            "points": 155.52
           },
           "played": true,
-          "margin": 22.84,
+          "margin": 22.24,
           "winner": "Zach Johansen"
         },
         {
@@ -1129,10 +1129,10 @@
           "b": {
             "roster_id": 7,
             "team": "Timmy Thurston",
-            "points": 72.78
+            "points": 101.98
           },
           "played": true,
-          "margin": 84.06,
+          "margin": 54.86,
           "winner": "Dillon Knaggs"
         }
       ],
