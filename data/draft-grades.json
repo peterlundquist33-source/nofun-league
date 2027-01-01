@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T20:59:06+00:00",
+  "generated": "2027-01-01T21:03:02+00:00",
   "seasons": [
     2026,
     2025,
@@ -11,8 +11,8 @@
     {
       "user_id": "1002735718667612160",
       "picks": 58,
-      "value": 1022.8,
-      "value_per_pick": 17.63,
+      "value": 1046.9,
+      "value_per_pick": 18.05,
       "hit_rate": 64,
       "best": {
         "season": 2025,
@@ -44,8 +44,8 @@
     {
       "user_id": "995562801747910656",
       "picks": 59,
-      "value": 740.7,
-      "value_per_pick": 12.55,
+      "value": 772.6,
+      "value_per_pick": 13.09,
       "hit_rate": 56,
       "best": {
         "season": 2024,
@@ -77,8 +77,8 @@
     {
       "user_id": "1002721050507005952",
       "picks": 59,
-      "value": 269.3,
-      "value_per_pick": 4.56,
+      "value": 286.2,
+      "value_per_pick": 4.85,
       "hit_rate": 53,
       "best": {
         "season": 2026,
@@ -110,8 +110,8 @@
     {
       "user_id": "998002547333902336",
       "picks": 59,
-      "value": 30.3,
-      "value_per_pick": 0.51,
+      "value": 29.6,
+      "value_per_pick": 0.5,
       "hit_rate": 54,
       "best": {
         "season": 2026,
@@ -136,15 +136,15 @@
         "name": "De'Von Achane",
         "pos": "RB",
         "pts": 24.6,
-        "round_median": 211.8,
-        "value": -187.2
+        "round_median": 212.5,
+        "value": -187.9
       }
     },
     {
       "user_id": "1002383170941161472",
       "picks": 59,
-      "value": -152.0,
-      "value_per_pick": -2.58,
+      "value": -152.7,
+      "value_per_pick": -2.59,
       "hit_rate": 37,
       "best": {
         "season": 2024,
@@ -176,8 +176,8 @@
     {
       "user_id": "1002764857709608960",
       "picks": 59,
-      "value": -234.1,
-      "value_per_pick": -3.97,
+      "value": -234.8,
+      "value_per_pick": -3.98,
       "hit_rate": 51,
       "best": {
         "season": 2023,
@@ -209,8 +209,8 @@
     {
       "user_id": "1002716154072240128",
       "picks": 58,
-      "value": -289.5,
-      "value_per_pick": -4.99,
+      "value": -290.2,
+      "value_per_pick": -5.0,
       "hit_rate": 43,
       "best": {
         "season": 2025,
@@ -242,8 +242,8 @@
     {
       "user_id": "1002720184680955904",
       "picks": 61,
-      "value": -616.2,
-      "value_per_pick": -10.1,
+      "value": -616.9,
+      "value_per_pick": -10.11,
       "hit_rate": 38,
       "best": {
         "season": 2023,
@@ -364,6 +364,19 @@
       "pts": 266.9,
       "round_median": 80.2,
       "value": 186.6
+    },
+    {
+      "season": 2026,
+      "round": 7,
+      "pick": 51,
+      "user_id": "995562801747910656",
+      "team": "Timmy Thurston",
+      "player_id": "6770",
+      "name": "Joe Burrow",
+      "pos": "QB",
+      "pts": 366.5,
+      "round_median": 189.3,
+      "value": 177.2
     },
     {
       "season": 2024,
@@ -510,19 +523,6 @@
     },
     {
       "season": 2026,
-      "round": 7,
-      "pick": 51,
-      "user_id": "995562801747910656",
-      "team": "Timmy Thurston",
-      "player_id": "6770",
-      "name": "Joe Burrow",
-      "pos": "QB",
-      "pts": 333.9,
-      "round_median": 189.3,
-      "value": 144.6
-    },
-    {
-      "season": 2026,
       "round": 2,
       "pick": 12,
       "user_id": "1002735718667612160",
@@ -559,8 +559,8 @@
       "name": "De'Von Achane",
       "pos": "RB",
       "pts": 24.6,
-      "round_median": 211.8,
-      "value": -187.2
+      "round_median": 212.5,
+      "value": -187.9
     },
     {
       "season": 2023,

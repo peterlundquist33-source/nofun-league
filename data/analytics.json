@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T20:59:08+00:00",
+  "generated": "2027-01-01T21:03:03+00:00",
   "season": 2026,
   "through_week": 16,
   "allplay": [
@@ -389,23 +389,18 @@
   "close_games": [
     {
       "team": "CJ Woda",
-      "wins": 4,
+      "wins": 5,
       "losses": 0
+    },
+    {
+      "team": "Noah Pieper",
+      "wins": 4,
+      "losses": 3
     },
     {
       "team": "Dan Hataaja",
       "wins": 3,
-      "losses": 2
-    },
-    {
-      "team": "Noah Pieper",
-      "wins": 3,
       "losses": 3
-    },
-    {
-      "team": "Seth Halvorsen",
-      "wins": 2,
-      "losses": 2
     },
     {
       "team": "Brian Christensen",
@@ -416,6 +411,11 @@
       "team": "Timmy Thurston",
       "wins": 2,
       "losses": 2
+    },
+    {
+      "team": "Seth Halvorsen",
+      "wins": 2,
+      "losses": 3
     },
     {
       "team": "Dillon Knaggs",
@@ -480,6 +480,14 @@
       "margin": 0.9
     },
     {
+      "week": 17,
+      "winner": "CJ Woda",
+      "loser": "Dan Hataaja",
+      "win_pts": 24.7,
+      "lose_pts": 22.9,
+      "margin": 1.8
+    },
+    {
       "week": 6,
       "winner": "Timmy Thurston",
       "loser": "Noah Pieper",
@@ -502,14 +510,6 @@
       "win_pts": 148.34,
       "lose_pts": 145.8,
       "margin": 2.54
-    },
-    {
-      "week": 7,
-      "winner": "Noah Pieper",
-      "loser": "Zach Johansen",
-      "win_pts": 137.02,
-      "lose_pts": 133.42,
-      "margin": 3.6
     }
   ],
   "records": {
@@ -532,12 +532,12 @@
       "margin": 4.94
     },
     "low_win": {
-      "week": 13,
-      "winner": "Brian Christensen",
-      "loser": "Dillon Knaggs",
-      "win_pts": 107.9,
-      "lose_pts": 107.0,
-      "margin": 0.9
+      "week": 17,
+      "winner": "Noah Pieper",
+      "loser": "Seth Halvorsen",
+      "win_pts": 17.6,
+      "lose_pts": 15.0,
+      "margin": 2.6
     }
   },
   "weekly_board": [

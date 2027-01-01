@@ -2,6 +2,92 @@
   "season": 2026,
   "rows": [
     {
+      "week": 17,
+      "type": "free_agent",
+      "created": 1798763062479,
+      "teams": [
+        "Seth Halvorsen"
+      ],
+      "adds": {
+        "13414": "Seth Halvorsen"
+      },
+      "drops": {
+        "3294": "Seth Halvorsen"
+      },
+      "faab": null
+    },
+    {
+      "week": 17,
+      "type": "free_agent",
+      "created": 1798655752423,
+      "teams": [
+        "Brian Christensen"
+      ],
+      "adds": {
+        "KC": "Brian Christensen"
+      },
+      "drops": {
+        "TB": "Brian Christensen"
+      },
+      "faab": null
+    },
+    {
+      "week": 17,
+      "type": "free_agent",
+      "created": 1798653153673,
+      "teams": [
+        "Zach Johansen"
+      ],
+      "adds": {},
+      "drops": {
+        "4147": "Zach Johansen"
+      },
+      "faab": null
+    },
+    {
+      "week": 17,
+      "type": "free_agent",
+      "created": 1798653122842,
+      "teams": [
+        "Zach Johansen"
+      ],
+      "adds": {
+        "PIT": "Zach Johansen"
+      },
+      "drops": {},
+      "faab": null
+    },
+    {
+      "week": 17,
+      "type": "free_agent",
+      "created": 1798640928864,
+      "teams": [
+        "Seth Halvorsen"
+      ],
+      "adds": {
+        "5995": "Seth Halvorsen"
+      },
+      "drops": {
+        "13298": "Seth Halvorsen"
+      },
+      "faab": null
+    },
+    {
+      "week": 16,
+      "type": "waiver",
+      "created": 1798571109647,
+      "teams": [
+        "Seth Halvorsen"
+      ],
+      "adds": {
+        "BUF": "Seth Halvorsen"
+      },
+      "drops": {
+        "12474": "Seth Halvorsen"
+      },
+      "faab": null
+    },
+    {
       "week": 16,
       "type": "free_agent",
       "created": 1798501834334,
@@ -25,6 +111,21 @@
         "13285": "Zach Johansen"
       },
       "drops": {},
+      "faab": null
+    },
+    {
+      "week": 16,
+      "type": "waiver",
+      "created": 1798432965440,
+      "teams": [
+        "Seth Halvorsen"
+      ],
+      "adds": {
+        "CLE": "Seth Halvorsen"
+      },
+      "drops": {
+        "NO": "Seth Halvorsen"
+      },
       "faab": null
     },
     {
